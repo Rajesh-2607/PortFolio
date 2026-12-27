@@ -1,675 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rajesh S | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rajesh S, AI engineer and backend developer</title>
+  <meta name="description" content="Rajesh S builds AI systems and the backends that run them. Projects include Cocreat Business OS, resQ Siren and the LIBA chatbot.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Rajesh S, AI engineer and backend developer">
+  <meta property="og:description" content="Rajesh S builds AI systems and the backends that run them. Projects include Cocreat Business OS, resQ Siren and the LIBA chatbot.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rajesh-2607.github.io/PortFolio/">
+  <meta property="og:image" content="https://rajesh-2607.github.io/PortFolio/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/doto.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-    <div class="cursor-dot"></div>
-
-    <!-- Background -->
-    <div class="bg-container">
-        <div class="mesh-gradient"></div>
-        <div class="grid-dots"></div>
-        <div class="floating-shapes">
-            <div class="shape"></div>
-            <div class="shape"></div>
-            <div class="shape"></div>
-        </div>
-    </div>
-
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="logo">RS</div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="top">
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <!-- Hero Section -->
-    <section class="hero" id="about">
-        <div class="hero-container">
-            <div class="hero-content">
-                <span class="hero-badge">
-                    <span class="dot"></span>
-                    Open to Work
-                </span>
-                <h1>
-                    Hi, I'm
-                    <span class="name">Rajesh S</span>
-                </h1>
-                <p class="role">Backend & AI Developer</p>
-                <p class="location">
-                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
-                        <path
-                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
-                    </svg>
-                    Chennai, Tamil Nadu
-                </p>
-                <p class="hero-description">
-                    Passionate about building things — from scalable backend systems to intelligent AI-powered
-                    applications. I love turning ideas into real, working products with clean code, thoughtful
-                    architecture, and end-to-end delivery.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path
-                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                        </svg>
-                        Let's Talk
-                    </a>
-                    <a href="#projects" class="btn btn-secondary">View Projects</a>
-                </div>
-                <div class="social-links">
-                    <a href="tel:+919790934031" class="social-link" title="Phone">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-                        </svg>
-                    </a>
-                    <a href="mailto:rajeshsv.182006@gmail.com" class="social-link" title="Email">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                        </svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/rajeshs0415/" target="_blank" class="social-link"
-                        title="LinkedIn">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                        </svg>
-                    </a>
-                    <a href="https://github.com/Rajesh-2607/" target="_blank" class="social-link" title="GitHub">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="hero-card">
-                    <div class="card-header">
-                        <div class="card-avatar">
-                            <!-- ADD YOUR IMAGE HERE: change src="profile.jpg" to your actual image file name (e.g. src="my_photo.png") -->
-                            <img src="img.jpeg" alt="Rajesh S" id="userProfileImg"
-                                onerror="this.style.display='none'; document.getElementById('fallbackInitials').style.display='flex';" />
-                            <span id="fallbackInitials" style="display: none;">RS</span>
-                        </div>
-                        <div class="card-info">
-                            <h3>Rajesh S</h3>
-                            <p>Backend & AI Developer</p>
-                        </div>
-                    </div>
-                    <div class="stat-row">
-                        <div class="stat-item">
-                            <div class="stat-value">5+</div>
-                            <div class="stat-label">Months Exp</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-value">8+</div>
-                            <div class="stat-label">Projects</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-value">1</div>
-                            <div class="stat-label">Role</div>
-                        </div>
-                    </div>
-                    <div class="tech-badges">
-                        <span class="tech-badge">Python</span>
-                        <span class="tech-badge">FastAPI</span>
-                        <span class="tech-badge">Flask</span>
-                        <span class="tech-badge">AWS</span>
-                        <span class="tech-badge">Docker</span>
-                    </div>
-                </div>
-                <div class="float-element">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                    </svg>
-                    <span>Backend APIs</span>
-                </div>
-                <div class="float-element">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                        <path
-                            d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z" />
-                    </svg>
-                    <span>Cloud Deploy</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="stats-section">
-        <div class="stats-container">
-            <div class="stat-card fade-in">
-                <div class="number" data-count="5">0</div>
-                <div class="label">Months Experience</div>
-            </div>
-            <div class="stat-card fade-in">
-                <div class="number" data-count="1">0</div>
-                <div class="label">Work Role</div>
-            </div>
-            <div class="stat-card fade-in">
-                <div class="number" data-count="8">0</div>
-                <div class="label">Projects Built</div>
-            </div>
-            <div class="stat-card fade-in">
-                <div class="number" data-count="4">0</div>
-                <div class="label">Hackathons</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <div class="skills-container">
-            <div class="section-header">
-                <span class="section-tag">Tech Stack</span>
-                <h2 class="section-title">Skills & Technologies</h2>
-                <p class="section-subtitle">Tools I use to build scalable backend and AI-powered systems</p>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                            </svg>
-                        </div>
-                        <h3>Programming Languages</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">Python</span>
-                        <span class="skill-item">Java</span>
-                        <span class="skill-item">C</span>
-                        <span class="skill-item">SQL</span>
-                        <span class="skill-item">PL/SQL</span>
-                    </div>
-                </div>
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path
-                                    d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6z" />
-                            </svg>
-                        </div>
-                        <h3>Frameworks</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">FastAPI</span>
-                        <span class="skill-item">Flask</span>
-                        <span class="skill-item">React</span>
-                        <span class="skill-item">REST APIs</span>
-                        <span class="skill-item">YOLOv8</span>
-                        <span class="skill-item">OpenCV</span>
-                    </div>
-                </div>
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path
-                                    d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
-                            </svg>
-                        </div>
-                        <h3>Tools & Technologies</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">Docker</span>
-                        <span class="skill-item">AWS</span>
-                        <span class="skill-item">Git</span>
-                        <span class="skill-item">Postman</span>
-                        <span class="skill-item">MySQL</span>
-                        <span class="skill-item">MongoDB</span>
-                    </div>
-                </div>
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path
-                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-                            </svg>
-                        </div>
-                        <h3>Soft Skills</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">Leadership</span>
-                        <span class="skill-item">Time Management</span>
-                        <span class="skill-item">Communication</span>
-                        <span class="skill-item">Growth Mindset</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience">
-        <div class="experience-container">
-            <div class="section-header">
-                <span class="section-tag">Career</span>
-                <h2 class="section-title">Work Experience</h2>
-                <p class="section-subtitle">My journey in backend and AI development</p>
-            </div>
-            <div class="exp-timeline">
-                <div class="exp-item fade-in">
-                    <div class="exp-dot"></div>
-                    <div class="exp-card">
-                        <div class="exp-header">
-                            <span class="exp-role">Backend Developer Intern</span>
-                            <span class="exp-company">Upstride</span>
-                        </div>
-                        <p class="exp-date">Nov 2025 - Jan 2026 &nbsp;·&nbsp; Chennai, India</p>
-                        <div class="exp-tech">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>Pandas</span>
-                            <span>NumPy</span>
-                            <span>Scikit-learn</span>
-                            <span>React</span>
-                            <span>REST APIs</span>
-                            <span>Docker</span>
-                        </div>
-                        <ul class="exp-points">
-                            <li>Built and maintained production-grade REST APIs using Python and FastAPI to power
-                                backend ML workflows</li>
-                            <li>Performed data preprocessing and feature engineering for real-world ML tasks including
-                                cleaning, scaling, and transformation</li>
-                            <li>Evaluated, tuned, and optimised ML models improving accuracy and reliability for
-                                deployment</li>
-                            <li>Developed React frontend components with component-based design and GenUI integration to
-                                surface model insights</li>
-                            <li>Conducted unit testing and debugging to ensure robust, production-ready backend features
-                            </li>
-                            <li>Documented data pipelines, model workflows, and API endpoints for team maintainability
-                                and reference</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="exp-item fade-in">
-                    <div class="exp-dot"></div>
-                    <div class="exp-card">
-                        <div class="exp-header">
-                            <span class="exp-role">AI Chatbot Developer</span>
-                            <span class="exp-company">Loyola Institute of Business Administration (LIBA)</span>
-                        </div>
-                        <p class="exp-date">Aug 2025 - Sep 2025 &nbsp;·&nbsp; Chennai, India</p>
-                        <div class="exp-tech">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>GPT-4o</span>
-                            <span>FAISS</span>
-                            <span>AWS EC2</span>
-                        </div>
-                        <ul class="exp-points">
-                            <li>Architected and deployed a production RAG-based FAQ chatbot on liba.edu, reducing manual query handling by ~30% through API design and cloud deployment on AWS EC2.</li>
-                            <li>Integrated GPT-4o for NLU and FAISS vector search for context retrieval; improved chatbot response accuracy by ~20% via prompt tuning and context ranking.</li>
-                            <li>Designed microservices-style query processing pipeline with fallback handling; conducted unit testing to ensure robust, production-ready responses.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="projects-container">
-            <div class="section-header">
-                <span class="section-tag">Portfolio</span>
-                <h2 class="section-title">Projects</h2>
-                <p class="section-subtitle">Real-world applications I've built</p>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                        </svg>
-                    </div>
-                    <h3>AI Smart CCTV &amp; Hazard Detection</h3>
-                    <div class="project-tech">
-                        <span>YOLOv8</span>
-                        <span>OpenCV</span>
-                        <span>FastAPI</span>
-                        <span>React</span>
-                        <span>MongoDB</span>
-                    </div>
-                    <div class="project-description">
-                        <p>End-to-end computer vision pipeline transforming smartphones into IP network cameras with
-                            zero latency AI processing</p>
-                        <p>Real-time hazard detection using YOLOv8, storing incident metadata and triggering instant
-                            Telegram bot alerts</p>
-                        <p>Features a live React dashboard for history monitoring and concurrent stream viewing</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                        </svg>
-                    </div>
-                    <h3>Enterprise Fraud Risk Intelligence Platform</h3>
-                    <div class="project-tech">
-                        <span>XGBoost</span>
-                        <span>SHAP</span>
-                        <span>Streamlit</span>
-                        <span>Scikit-learn</span>
-                        <span>SMOTE</span>
-                        <span>Python</span>
-                    </div>
-                    <div class="project-description">
-                        <p>End-to-end fraud detection system generating a Fraud Risk Score (0–100%) with explainable AI
-                            via SHAP per-transaction narratives</p>
-                        <p>Tuned XGBoost model achieving ROC-AUC 0.973, PR-AUC 0.819 using RandomizedSearchCV and early
-                            stopping</p>
-                        <p>Built drift monitoring (PSI + KS tests) and a 5-page interactive Streamlit dashboard for
-                            analysts</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                            <path
-                                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                        </svg>
-                    </div>
-                    <h3>Face Detection &amp; Clustering System</h3>
-                    <div class="project-tech">
-                        <span>MTCNN</span>
-                        <span>PyTorch</span>
-                        <span>InceptionResnetV1</span>
-                        <span>DBSCAN</span>
-                        <span>t-SNE / UMAP</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Automated pipeline detecting faces with MTCNN and clustering them into person-specific
-                            folders using 512-dim deep embeddings</p>
-                        <p>Supports DBSCAN, Hierarchical and Chinese Whispers clustering with silhouette, NMI &amp; ARI
-                            evaluation metrics</p>
-                        <p>Generates t-SNE / UMAP visualizations and a summary dashboard for result analysis</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
-                        </svg>
-                    </div>
-                    <h3>AI Voice Assistant – HR Interview System</h3>
-                    <div class="project-tech">
-                        <span>FastAPI</span>
-                        <span>Python</span>
-                        <span>Web Speech API</span>
-                        <span>Pydantic</span>
-                        <span>Uvicorn</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Voice-based HR interview simulator with adaptive question flow across Beginner, Intermediate,
-                            and Advanced difficulty levels</p>
-                        <p>Scores answers using keyword matching, STAR method structure, response length and clarity —
-                            delivering a real-time performance report</p>
-                        <p>Backend served via FastAPI; frontend uses browser-native Web Speech API for fully hands-free
-                            interaction</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" />
-                        </svg>
-                    </div>
-                    <h3>Hybrid Fake Social Media Account Detection</h3>
-                    <div class="project-tech">
-                        <span>XGBoost</span>
-                        <span>FastAPI</span>
-                        <span>React</span>
-                        <span>Scikit-learn</span>
-                        <span>Python</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Full-stack AI system detecting fake/bot social media accounts from behavioural features with
-                            a risk score and confidence level</p>
-                        <p>XGBoost classifier trained on follower ratios, engagement rate, account age, and username
-                            patterns</p>
-                        <p>Production-ready React frontend + FastAPI backend with modular, scalable architecture</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-                        </svg>
-                    </div>
-                    <h3>AI TestGen – Test Case &amp; Automation Generator</h3>
-                    <div class="project-tech">
-                        <span>LLMs (GPT-4 / Gemini)</span>
-                        <span>FastAPI</span>
-                        <span>LangChain</span>
-                        <span>React</span>
-                        <span>Selenium / Playwright</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Generative AI system that converts BRD / SRS documents into structured test cases and
-                            executable automation scripts</p>
-                        <p>Supports Selenium, Playwright, Cypress, REST Assured in Python, Java, JS/TS with Page Object
-                            Model patterns</p>
-                        <p>Presented at TN-IMPACT @ KIT (Mar 2026) — achieved 60–80% faster test preparation vs manual
-                            methods</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
-                        </svg>
-                    </div>
-                    <h3>Bank Management System</h3>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>MySQL</span>
-                        <span>HTML/CSS</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Web-based banking application with Flask backend and MySQL for secure transactional data
-                            management</p>
-                        <p>Features admin approval workflow for account creation, deposit, withdrawal, and inter-account
-                            money transfers</p>
-                        <p>Reliable handling of user data, session management and full transaction history logging</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                        </svg>
-                    </div>
-                    <h3>LIBA Website FAQ Chatbot</h3>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>GPT-4o API</span>
-                        <span>FAISS</span>
-                        <span>AWS EC2</span>
-                    </div>
-                    <div class="project-description">
-                        <p>AI-powered FAQ chatbot for the LIBA website automating responses to common queries using RAG
-                            architecture</p>
-                        <p>Integrated GPT-4o API for natural language understanding and FAISS for efficient vector-based
-                            FAQ retrieval</p>
-                        <p>Deployed on AWS EC2 in a team of 3 — live and accessible on the official LIBA website</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Academics</span>
-                <h2 class="section-title">Education</h2>
-                <p class="section-subtitle">My academic background</p>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:25px; max-width:700px; margin:0 auto;">
-                <div class="education-card fade-in">
-                    <div class="education-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path d="M12 14l9-5-9-5-9 5 9 5z" />
-                            <path
-                                d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-                        </svg>
-                    </div>
-                    <h3>Loyola College of Engineering and Technology</h3>
-                    <p class="degree">B.Tech – Artificial Intelligence and Data Science</p>
-                    <p class="duration">Jun 2024 – May 2028 &nbsp;·&nbsp; Chennai, India</p>
-                </div>
-                <div class="education-card fade-in">
-                    <div class="education-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                        </svg>
-                    </div>
-                    <h3>Madras Christian College Higher Secondary School</h3>
-                    <p class="degree">Class 6 – 12 &nbsp;·&nbsp; Science Stream</p>
-                    <p class="duration">Chennai, Tamil Nadu</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Extracurricular Section -->
-    <section id="honours">
-        <div class="honours-container">
-            <div class="section-header">
-                <span class="section-tag">Beyond Code</span>
-                <h2 class="section-title">Extracurricular</h2>
-                <p class="section-subtitle">Activities and achievements beyond academics</p>
-            </div>
-            <div class="honours-grid">
-                <div class="honour-card fade-in">
-                    <div class="honour-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                        </svg>
-                    </div>
-                    <div class="honour-content">
-                        <h4>Hackathon Enthusiast</h4>
-                        <p>Actively participated in multiple hackathons including Google Gemini Hackathon, 30Hrs
-                            Hackathon, Smart India Hackathon, and SRM Kattankulathur Hackathon (IoT domain).</p>
-                    </div>
-                </div>
-                <div class="honour-card fade-in">
-                    <div class="honour-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-                        </svg>
-                    </div>
-                    <div class="honour-content">
-                        <h4>NSS Volunteer</h4>
-                        <p>Participated in orphanage visits, village and school outreach, and community awareness
-                            campaigns</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="contact-container">
-            <div class="section-header">
-                <span class="section-tag">Connect</span>
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's build something amazing together</p>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-card fade-in">
-                    <a href="tel:+919790934031">
-                        <div class="contact-icon">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-                            </svg>
-                        </div>
-                        <h4>Phone</h4>
-                        <p>+91 9790934031</p>
-                    </a>
-                </div>
-                <div class="contact-card fade-in">
-                    <a href="mailto:rajeshsv.182006@gmail.com">
-                        <div class="contact-icon">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                            </svg>
-                        </div>
-                        <h4>Email</h4>
-                        <p>rajeshsv.182006@gmail.com</p>
-                    </a>
-                </div>
-                <div class="contact-card fade-in">
-                    <a href="https://www.linkedin.com/in/rajeshs0415/" target="_blank">
-                        <div class="contact-icon">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                            </svg>
-                        </div>
-                        <h4>LinkedIn</h4>
-                        <p>Connect with me</p>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>Crafted by <span class="brand">Rajesh S</span></p>
-    </footer>
-
-    <!-- Scroll to Top -->
-    <div class="scroll-top" id="scrollTop">
-        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M5 10l7-7m0 0l7 7m-7-7v18" />
-        </svg>
+    <div class="intro">
+      <h1>Rajesh S</h1>
+      <p>I build AI systems and the backends that run them. Third-year AI and Data Science student in Chennai, open to work.</p>
+      <div class="actions">
+        <a class="button solid" href="#work">See my work</a>
+        <a class="button" href="resume/Rajesh_S_AI_Engineer.pdf">AI engineer résumé</a>
+        <a class="button" href="resume/Rajesh_S_Developer.pdf">Developer résumé</a>
+      </div>
     </div>
+    <div class="face">
+      <canvas id="portrait" role="img" aria-label="Animated portrait of Rajesh wearing glasses, drawn in white dots"></canvas>
+      <button id="motion" type="button" hidden>Pause animation</button>
+    </div>
+  </header>
 
-    <script src="main.js"></script>
+  <main>
+  <section id="work">
+    <h2>Work</h2>
+    <article class="project">
+      <svg viewBox="0 0 25 25" aria-hidden="true"><circle cx="4.5" cy="0.5" r="0.44"/><circle cx="5.5" cy="0.5" r="0.44"/><circle cx="6.5" cy="0.5" r="0.44"/><circle cx="7.5" cy="0.5" r="0.44"/><circle cx="8.5" cy="0.5" r="0.44"/><circle cx="9.5" cy="0.5" r="0.44"/><circle cx="10.5" cy="0.5" r="0.44"/><circle cx="11.5" cy="0.5" r="0.44"/><circle cx="12.5" cy="0.5" r="0.44"/><circle cx="13.5" cy="0.5" r="0.44"/><circle cx="14.5" cy="0.5" r="0.44"/><circle cx="15.5" cy="0.5" r="0.44"/><circle cx="16.5" cy="0.5" r="0.44"/><circle cx="17.5" cy="0.5" r="0.44"/><circle cx="18.5" cy="0.5" r="0.44"/><circle cx="19.5" cy="0.5" r="0.44"/><circle cx="20.5" cy="0.5" r="0.44"/><circle cx="4.5" cy="1.5" r="0.44"/><circle cx="5.5" cy="1.5" r="0.44"/><circle cx="6.5" cy="1.5" r="0.44"/><circle cx="7.5" cy="1.5" r="0.44"/><circle cx="8.5" cy="1.5" r="0.44"/><circle cx="9.5" cy="1.5" r="0.44"/><circle cx="10.5" cy="1.5" r="0.44"/><circle cx="11.5" cy="1.5" r="0.44"/><circle cx="12.5" cy="1.5" r="0.44"/><circle cx="13.5" cy="1.5" r="0.44"/><circle cx="14.5" cy="1.5" r="0.44"/><circle cx="15.5" cy="1.5" r="0.44"/><circle cx="16.5" cy="1.5" r="0.44"/><circle cx="17.5" cy="1.5" r="0.44"/><circle cx="18.5" cy="1.5" r="0.44"/><circle cx="19.5" cy="1.5" r="0.44"/><circle cx="20.5" cy="1.5" r="0.44"/><circle cx="4.5" cy="2.5" r="0.44"/><circle cx="5.5" cy="2.5" r="0.44"/><circle cx="6.5" cy="2.5" r="0.44"/><circle cx="7.5" cy="2.5" r="0.44"/><circle cx="8.5" cy="2.5" r="0.44"/><circle cx="9.5" cy="2.5" r="0.44"/><circle cx="10.5" cy="2.5" r="0.44"/><circle cx="11.5" cy="2.5" r="0.44"/><circle cx="12.5" cy="2.5" r="0.44"/><circle cx="13.5" cy="2.5" r="0.44"/><circle cx="14.5" cy="2.5" r="0.44"/><circle cx="15.5" cy="2.5" r="0.44"/><circle cx="16.5" cy="2.5" r="0.44"/><circle cx="17.5" cy="2.5" r="0.44"/><circle cx="18.5" cy="2.5" r="0.44"/><circle cx="19.5" cy="2.5" r="0.44"/><circle cx="20.5" cy="2.5" r="0.44"/><circle cx="4.5" cy="3.5" r="0.44"/><circle cx="5.5" cy="3.5" r="0.44"/><circle cx="6.5" cy="3.5" r="0.44"/><circle cx="7.5" cy="3.5" r="0.44"/><circle cx="8.5" cy="3.5" r="0.44"/><circle cx="9.5" cy="3.5" r="0.44"/><circle cx="10.5" cy="3.5" r="0.44"/><circle cx="11.5" cy="3.5" r="0.44"/><circle cx="12.5" cy="3.5" r="0.44"/><circle cx="13.5" cy="3.5" r="0.44"/><circle cx="14.5" cy="3.5" r="0.44"/><circle cx="15.5" cy="3.5" r="0.44"/><circle cx="16.5" cy="3.5" r="0.44"/><circle cx="17.5" cy="3.5" r="0.44"/><circle cx="18.5" cy="3.5" r="0.44"/><circle cx="19.5" cy="3.5" r="0.44"/><circle cx="20.5" cy="3.5" r="0.44"/><circle cx="4.5" cy="4.5" r="0.44"/><circle cx="5.5" cy="4.5" r="0.44"/><circle cx="12.5" cy="4.5" r="0.44"/><circle cx="13.5" cy="4.5" r="0.44"/><circle cx="14.5" cy="4.5" r="0.44"/><circle cx="15.5" cy="4.5" r="0.44"/><circle cx="19.5" cy="4.5" r="0.44"/><circle cx="20.5" cy="4.5" r="0.44"/><circle cx="4.5" cy="5.5" r="0.44"/><circle cx="5.5" cy="5.5" r="0.44"/><circle cx="6.5" cy="5.5" r="0.44"/><circle cx="7.5" cy="5.5" r="0.44"/><circle cx="8.5" cy="5.5" r="0.44"/><circle cx="9.5" cy="5.5" r="0.44"/><circle cx="10.5" cy="5.5" r="0.44"/><circle cx="11.5" cy="5.5" r="0.44"/><circle cx="12.5" cy="5.5" r="0.44"/><circle cx="13.5" cy="5.5" r="0.44"/><circle cx="14.5" cy="5.5" r="0.44"/><circle cx="15.5" cy="5.5" r="0.44"/><circle cx="16.5" cy="5.5" r="0.44"/><circle cx="17.5" cy="5.5" r="0.44"/><circle cx="18.5" cy="5.5" r="0.44"/><circle cx="19.5" cy="5.5" r="0.44"/><circle cx="20.5" cy="5.5" r="0.44"/><circle cx="4.5" cy="6.5" r="0.44"/><circle cx="5.5" cy="6.5" r="0.44"/><circle cx="6.5" cy="6.5" r="0.44"/><circle cx="7.5" cy="6.5" r="0.44"/><circle cx="8.5" cy="6.5" r="0.44"/><circle cx="9.5" cy="6.5" r="0.44"/><circle cx="10.5" cy="6.5" r="0.44"/><circle cx="11.5" cy="6.5" r="0.44"/><circle cx="12.5" cy="6.5" r="0.44"/><circle cx="13.5" cy="6.5" r="0.44"/><circle cx="14.5" cy="6.5" r="0.44"/><circle cx="15.5" cy="6.5" r="0.44"/><circle cx="16.5" cy="6.5" r="0.44"/><circle cx="17.5" cy="6.5" r="0.44"/><circle cx="18.5" cy="6.5" r="0.44"/><circle cx="19.5" cy="6.5" r="0.44"/><circle cx="20.5" cy="6.5" r="0.44"/><circle cx="4.5" cy="7.5" r="0.44"/><circle cx="5.5" cy="7.5" r="0.44"/><circle cx="14.5" cy="7.5" r="0.44"/><circle cx="15.5" cy="7.5" r="0.44"/><circle cx="19.5" cy="7.5" r="0.44"/><circle cx="20.5" cy="7.5" r="0.44"/><circle cx="4.5" cy="8.5" r="0.44"/><circle cx="5.5" cy="8.5" r="0.44"/><circle cx="6.5" cy="8.5" r="0.44"/><circle cx="7.5" cy="8.5" r="0.44"/><circle cx="8.5" cy="8.5" r="0.44"/><circle cx="9.5" cy="8.5" r="0.44"/><circle cx="10.5" cy="8.5" r="0.44"/><circle cx="11.5" cy="8.5" r="0.44"/><circle cx="12.5" cy="8.5" r="0.44"/><circle cx="13.5" cy="8.5" r="0.44"/><circle cx="14.5" cy="8.5" r="0.44"/><circle cx="15.5" cy="8.5" r="0.44"/><circle cx="16.5" cy="8.5" r="0.44"/><circle cx="17.5" cy="8.5" r="0.44"/><circle cx="18.5" cy="8.5" r="0.44"/><circle cx="19.5" cy="8.5" r="0.44"/><circle cx="20.5" cy="8.5" r="0.44"/><circle cx="4.5" cy="9.5" r="0.44"/><circle cx="5.5" cy="9.5" r="0.44"/><circle cx="6.5" cy="9.5" r="0.44"/><circle cx="7.5" cy="9.5" r="0.44"/><circle cx="8.5" cy="9.5" r="0.44"/><circle cx="9.5" cy="9.5" r="0.44"/><circle cx="10.5" cy="9.5" r="0.44"/><circle cx="11.5" cy="9.5" r="0.44"/><circle cx="12.5" cy="9.5" r="0.44"/><circle cx="13.5" cy="9.5" r="0.44"/><circle cx="14.5" cy="9.5" r="0.44"/><circle cx="15.5" cy="9.5" r="0.44"/><circle cx="16.5" cy="9.5" r="0.44"/><circle cx="17.5" cy="9.5" r="0.44"/><circle cx="18.5" cy="9.5" r="0.44"/><circle cx="19.5" cy="9.5" r="0.44"/><circle cx="20.5" cy="9.5" r="0.44"/><circle cx="4.5" cy="10.5" r="0.44"/><circle cx="5.5" cy="10.5" r="0.44"/><circle cx="11.5" cy="10.5" r="0.44"/><circle cx="12.5" cy="10.5" r="0.44"/><circle cx="13.5" cy="10.5" r="0.44"/><circle cx="14.5" cy="10.5" r="0.44"/><circle cx="15.5" cy="10.5" r="0.44"/><circle cx="19.5" cy="10.5" r="0.44"/><circle cx="20.5" cy="10.5" r="0.44"/><circle cx="4.5" cy="11.5" r="0.44"/><circle cx="5.5" cy="11.5" r="0.44"/><circle cx="6.5" cy="11.5" r="0.44"/><circle cx="7.5" cy="11.5" r="0.44"/><circle cx="8.5" cy="11.5" r="0.44"/><circle cx="9.5" cy="11.5" r="0.44"/><circle cx="10.5" cy="11.5" r="0.44"/><circle cx="11.5" cy="11.5" r="0.44"/><circle cx="12.5" cy="11.5" r="0.44"/><circle cx="13.5" cy="11.5" r="0.44"/><circle cx="14.5" cy="11.5" r="0.44"/><circle cx="15.5" cy="11.5" r="0.44"/><circle cx="16.5" cy="11.5" r="0.44"/><circle cx="17.5" cy="11.5" r="0.44"/><circle cx="18.5" cy="11.5" r="0.44"/><circle cx="19.5" cy="11.5" r="0.44"/><circle cx="20.5" cy="11.5" r="0.44"/><circle cx="4.5" cy="12.5" r="0.44"/><circle cx="5.5" cy="12.5" r="0.44"/><circle cx="6.5" cy="12.5" r="0.44"/><circle cx="7.5" cy="12.5" r="0.44"/><circle cx="8.5" cy="12.5" r="0.44"/><circle cx="9.5" cy="12.5" r="0.44"/><circle cx="10.5" cy="12.5" r="0.44"/><circle cx="11.5" cy="12.5" r="0.44"/><circle cx="12.5" cy="12.5" r="0.44"/><circle cx="13.5" cy="12.5" r="0.44"/><circle cx="14.5" cy="12.5" r="0.44"/><circle cx="15.5" cy="12.5" r="0.44"/><circle cx="16.5" cy="12.5" r="0.44"/><circle cx="17.5" cy="12.5" r="0.44"/><circle cx="18.5" cy="12.5" r="0.44"/><circle cx="19.5" cy="12.5" r="0.44"/><circle cx="20.5" cy="12.5" r="0.44"/><circle cx="4.5" cy="13.5" r="0.44"/><circle cx="5.5" cy="13.5" r="0.44"/><circle cx="13.5" cy="13.5" r="0.44"/><circle cx="14.5" cy="13.5" r="0.44"/><circle cx="15.5" cy="13.5" r="0.44"/><circle cx="19.5" cy="13.5" r="0.44"/><circle cx="20.5" cy="13.5" r="0.44"/><circle cx="4.5" cy="14.5" r="0.44"/><circle cx="5.5" cy="14.5" r="0.44"/><circle cx="6.5" cy="14.5" r="0.44"/><circle cx="7.5" cy="14.5" r="0.44"/><circle cx="8.5" cy="14.5" r="0.44"/><circle cx="9.5" cy="14.5" r="0.44"/><circle cx="10.5" cy="14.5" r="0.44"/><circle cx="11.5" cy="14.5" r="0.44"/><circle cx="12.5" cy="14.5" r="0.44"/><circle cx="13.5" cy="14.5" r="0.44"/><circle cx="14.5" cy="14.5" r="0.44"/><circle cx="15.5" cy="14.5" r="0.44"/><circle cx="16.5" cy="14.5" r="0.44"/><circle cx="17.5" cy="14.5" r="0.44"/><circle cx="18.5" cy="14.5" r="0.44"/><circle cx="19.5" cy="14.5" r="0.44"/><circle cx="20.5" cy="14.5" r="0.44"/><circle cx="4.5" cy="15.5" r="0.44"/><circle cx="5.5" cy="15.5" r="0.44"/><circle cx="6.5" cy="15.5" r="0.44"/><circle cx="7.5" cy="15.5" r="0.44"/><circle cx="8.5" cy="15.5" r="0.44"/><circle cx="9.5" cy="15.5" r="0.44"/><circle cx="10.5" cy="15.5" r="0.44"/><circle cx="11.5" cy="15.5" r="0.44"/><circle cx="12.5" cy="15.5" r="0.44"/><circle cx="13.5" cy="15.5" r="0.44"/><circle cx="14.5" cy="15.5" r="0.44"/><circle cx="15.5" cy="15.5" r="0.44"/><circle cx="16.5" cy="15.5" r="0.44"/><circle cx="17.5" cy="15.5" r="0.44"/><circle cx="18.5" cy="15.5" r="0.44"/><circle cx="19.5" cy="15.5" r="0.44"/><circle cx="20.5" cy="15.5" r="0.44"/><circle cx="4.5" cy="16.5" r="0.44"/><circle cx="5.5" cy="16.5" r="0.44"/><circle cx="6.5" cy="16.5" r="0.44"/><circle cx="7.5" cy="16.5" r="0.44"/><circle cx="8.5" cy="16.5" r="0.44"/><circle cx="9.5" cy="16.5" r="0.44"/><circle cx="10.5" cy="16.5" r="0.44"/><circle cx="11.5" cy="16.5" r="0.44"/><circle cx="12.5" cy="16.5" r="0.44"/><circle cx="13.5" cy="16.5" r="0.44"/><circle cx="14.5" cy="16.5" r="0.44"/><circle cx="15.5" cy="16.5" r="0.44"/><circle cx="16.5" cy="16.5" r="0.44"/><circle cx="17.5" cy="16.5" r="0.44"/><circle cx="18.5" cy="16.5" r="0.44"/><circle cx="19.5" cy="16.5" r="0.44"/><circle cx="20.5" cy="16.5" r="0.44"/><circle cx="4.5" cy="17.5" r="0.44"/><circle cx="5.5" cy="17.5" r="0.44"/><circle cx="19.5" cy="17.5" r="0.44"/><circle cx="20.5" cy="17.5" r="0.44"/><circle cx="4.5" cy="18.5" r="0.44"/><circle cx="5.5" cy="18.5" r="0.44"/><circle cx="19.5" cy="18.5" r="0.44"/><circle cx="20.5" cy="18.5" r="0.44"/><circle cx="4.5" cy="19.5" r="0.44"/><circle cx="5.5" cy="19.5" r="0.44"/><circle cx="19.5" cy="19.5" r="0.44"/><circle cx="20.5" cy="19.5" r="0.44"/><circle cx="4.5" cy="20.5" r="0.44"/><circle cx="5.5" cy="20.5" r="0.44"/><circle cx="6.5" cy="20.5" r="0.44"/><circle cx="7.5" cy="20.5" r="0.44"/><circle cx="8.5" cy="20.5" r="0.44"/><circle cx="9.5" cy="20.5" r="0.44"/><circle cx="10.5" cy="20.5" r="0.44"/><circle cx="11.5" cy="20.5" r="0.44"/><circle cx="12.5" cy="20.5" r="0.44"/><circle cx="13.5" cy="20.5" r="0.44"/><circle cx="14.5" cy="20.5" r="0.44"/><circle cx="15.5" cy="20.5" r="0.44"/><circle cx="16.5" cy="20.5" r="0.44"/><circle cx="17.5" cy="20.5" r="0.44"/><circle cx="18.5" cy="20.5" r="0.44"/><circle cx="19.5" cy="20.5" r="0.44"/><circle cx="20.5" cy="20.5" r="0.44"/><circle cx="4.5" cy="21.5" r="0.44"/><circle cx="5.5" cy="21.5" r="0.44"/><circle cx="6.5" cy="21.5" r="0.44"/><circle cx="7.5" cy="21.5" r="0.44"/><circle cx="8.5" cy="21.5" r="0.44"/><circle cx="9.5" cy="21.5" r="0.44"/><circle cx="10.5" cy="21.5" r="0.44"/><circle cx="11.5" cy="21.5" r="0.44"/><circle cx="12.5" cy="21.5" r="0.44"/><circle cx="13.5" cy="21.5" r="0.44"/><circle cx="14.5" cy="21.5" r="0.44"/><circle cx="15.5" cy="21.5" r="0.44"/><circle cx="16.5" cy="21.5" r="0.44"/><circle cx="17.5" cy="21.5" r="0.44"/><circle cx="18.5" cy="21.5" r="0.44"/><circle cx="19.5" cy="21.5" r="0.44"/><circle cx="20.5" cy="21.5" r="0.44"/><circle cx="4.5" cy="22.5" r="0.44"/><circle cx="5.5" cy="22.5" r="0.44"/><circle cx="6.5" cy="22.5" r="0.44"/><circle cx="7.5" cy="22.5" r="0.44"/><circle cx="8.5" cy="22.5" r="0.44"/><circle cx="9.5" cy="22.5" r="0.44"/><circle cx="10.5" cy="22.5" r="0.44"/><circle cx="11.5" cy="22.5" r="0.44"/><circle cx="12.5" cy="22.5" r="0.44"/><circle cx="13.5" cy="22.5" r="0.44"/><circle cx="14.5" cy="22.5" r="0.44"/><circle cx="15.5" cy="22.5" r="0.44"/><circle cx="16.5" cy="22.5" r="0.44"/><circle cx="17.5" cy="22.5" r="0.44"/><circle cx="18.5" cy="22.5" r="0.44"/><circle cx="19.5" cy="22.5" r="0.44"/><circle cx="20.5" cy="22.5" r="0.44"/><circle cx="4.5" cy="23.5" r="0.44"/><circle cx="5.5" cy="23.5" r="0.44"/><circle cx="8.5" cy="23.5" r="0.44"/><circle cx="9.5" cy="23.5" r="0.44"/><circle cx="12.5" cy="23.5" r="0.44"/><circle cx="13.5" cy="23.5" r="0.44"/><circle cx="16.5" cy="23.5" r="0.44"/><circle cx="17.5" cy="23.5" r="0.44"/><circle cx="20.5" cy="23.5" r="0.44"/><circle cx="4.5" cy="24.5" r="0.44"/><circle cx="5.5" cy="24.5" r="0.44"/><circle cx="8.5" cy="24.5" r="0.44"/><circle cx="9.5" cy="24.5" r="0.44"/><circle cx="12.5" cy="24.5" r="0.44"/><circle cx="13.5" cy="24.5" r="0.44"/><circle cx="16.5" cy="24.5" r="0.44"/><circle cx="17.5" cy="24.5" r="0.44"/><circle cx="20.5" cy="24.5" r="0.44"/></svg>
+      <div>
+        <h3>Cocreat Business OS</h3>
+        <p>Billing, stock and ledgers for wholesale traders in Chennai’s markets, on the phones they already use, in Tamil or English.</p>
+        <p>Each trader’s data is walled off inside PostgreSQL itself. If a weak connection makes the app send a sale twice, it is still recorded once.</p>
+        <div class="links"><a href="https://cocreat.onrender.com">Open the app</a> <a href="https://github.com/Rajesh-2607/Coceat_App">View the code</a></div>
+      </div>
+      <p class="stack">Python, FastAPI, async SQLAlchemy, PostgreSQL 16, React, TypeScript</p>
+    </article>
+    <article class="project">
+      <svg viewBox="0 0 25 25" aria-hidden="true"><circle cx="4.5" cy="4.5" r="0.44"/><circle cx="5.5" cy="4.5" r="0.44"/><circle cx="6.5" cy="4.5" r="0.44"/><circle cx="7.5" cy="4.5" r="0.44"/><circle cx="4.5" cy="5.5" r="0.44"/><circle cx="5.5" cy="5.5" r="0.44"/><circle cx="6.5" cy="5.5" r="0.44"/><circle cx="7.5" cy="5.5" r="0.44"/><circle cx="0.5" cy="7.5" r="0.44"/><circle cx="1.5" cy="7.5" r="0.44"/><circle cx="2.5" cy="7.5" r="0.44"/><circle cx="3.5" cy="7.5" r="0.44"/><circle cx="4.5" cy="7.5" r="0.44"/><circle cx="5.5" cy="7.5" r="0.44"/><circle cx="6.5" cy="7.5" r="0.44"/><circle cx="7.5" cy="7.5" r="0.44"/><circle cx="8.5" cy="7.5" r="0.44"/><circle cx="9.5" cy="7.5" r="0.44"/><circle cx="10.5" cy="7.5" r="0.44"/><circle cx="11.5" cy="7.5" r="0.44"/><circle cx="12.5" cy="7.5" r="0.44"/><circle cx="13.5" cy="7.5" r="0.44"/><circle cx="14.5" cy="7.5" r="0.44"/><circle cx="15.5" cy="7.5" r="0.44"/><circle cx="0.5" cy="8.5" r="0.44"/><circle cx="1.5" cy="8.5" r="0.44"/><circle cx="2.5" cy="8.5" r="0.44"/><circle cx="3.5" cy="8.5" r="0.44"/><circle cx="4.5" cy="8.5" r="0.44"/><circle cx="5.5" cy="8.5" r="0.44"/><circle cx="6.5" cy="8.5" r="0.44"/><circle cx="7.5" cy="8.5" r="0.44"/><circle cx="8.5" cy="8.5" r="0.44"/><circle cx="9.5" cy="8.5" r="0.44"/><circle cx="10.5" cy="8.5" r="0.44"/><circle cx="11.5" cy="8.5" r="0.44"/><circle cx="12.5" cy="8.5" r="0.44"/><circle cx="13.5" cy="8.5" r="0.44"/><circle cx="14.5" cy="8.5" r="0.44"/><circle cx="15.5" cy="8.5" r="0.44"/><circle cx="0.5" cy="9.5" r="0.44"/><circle cx="1.5" cy="9.5" r="0.44"/><circle cx="2.5" cy="9.5" r="0.44"/><circle cx="3.5" cy="9.5" r="0.44"/><circle cx="4.5" cy="9.5" r="0.44"/><circle cx="5.5" cy="9.5" r="0.44"/><circle cx="6.5" cy="9.5" r="0.44"/><circle cx="9.5" cy="9.5" r="0.44"/><circle cx="10.5" cy="9.5" r="0.44"/><circle cx="11.5" cy="9.5" r="0.44"/><circle cx="12.5" cy="9.5" r="0.44"/><circle cx="13.5" cy="9.5" r="0.44"/><circle cx="14.5" cy="9.5" r="0.44"/><circle cx="15.5" cy="9.5" r="0.44"/><circle cx="0.5" cy="10.5" r="0.44"/><circle cx="1.5" cy="10.5" r="0.44"/><circle cx="2.5" cy="10.5" r="0.44"/><circle cx="3.5" cy="10.5" r="0.44"/><circle cx="4.5" cy="10.5" r="0.44"/><circle cx="5.5" cy="10.5" r="0.44"/><circle cx="6.5" cy="10.5" r="0.44"/><circle cx="9.5" cy="10.5" r="0.44"/><circle cx="10.5" cy="10.5" r="0.44"/><circle cx="11.5" cy="10.5" r="0.44"/><circle cx="12.5" cy="10.5" r="0.44"/><circle cx="13.5" cy="10.5" r="0.44"/><circle cx="14.5" cy="10.5" r="0.44"/><circle cx="15.5" cy="10.5" r="0.44"/><circle cx="17.5" cy="10.5" r="0.44"/><circle cx="18.5" cy="10.5" r="0.44"/><circle cx="19.5" cy="10.5" r="0.44"/><circle cx="20.5" cy="10.5" r="0.44"/><circle cx="0.5" cy="11.5" r="0.44"/><circle cx="1.5" cy="11.5" r="0.44"/><circle cx="2.5" cy="11.5" r="0.44"/><circle cx="3.5" cy="11.5" r="0.44"/><circle cx="4.5" cy="11.5" r="0.44"/><circle cx="11.5" cy="11.5" r="0.44"/><circle cx="12.5" cy="11.5" r="0.44"/><circle cx="13.5" cy="11.5" r="0.44"/><circle cx="14.5" cy="11.5" r="0.44"/><circle cx="15.5" cy="11.5" r="0.44"/><circle cx="17.5" cy="11.5" r="0.44"/><circle cx="18.5" cy="11.5" r="0.44"/><circle cx="19.5" cy="11.5" r="0.44"/><circle cx="20.5" cy="11.5" r="0.44"/><circle cx="21.5" cy="11.5" r="0.44"/><circle cx="0.5" cy="12.5" r="0.44"/><circle cx="1.5" cy="12.5" r="0.44"/><circle cx="2.5" cy="12.5" r="0.44"/><circle cx="3.5" cy="12.5" r="0.44"/><circle cx="4.5" cy="12.5" r="0.44"/><circle cx="11.5" cy="12.5" r="0.44"/><circle cx="12.5" cy="12.5" r="0.44"/><circle cx="13.5" cy="12.5" r="0.44"/><circle cx="14.5" cy="12.5" r="0.44"/><circle cx="15.5" cy="12.5" r="0.44"/><circle cx="17.5" cy="12.5" r="0.44"/><circle cx="21.5" cy="12.5" r="0.44"/><circle cx="22.5" cy="12.5" r="0.44"/><circle cx="0.5" cy="13.5" r="0.44"/><circle cx="1.5" cy="13.5" r="0.44"/><circle cx="2.5" cy="13.5" r="0.44"/><circle cx="3.5" cy="13.5" r="0.44"/><circle cx="4.5" cy="13.5" r="0.44"/><circle cx="5.5" cy="13.5" r="0.44"/><circle cx="6.5" cy="13.5" r="0.44"/><circle cx="9.5" cy="13.5" r="0.44"/><circle cx="10.5" cy="13.5" r="0.44"/><circle cx="11.5" cy="13.5" r="0.44"/><circle cx="12.5" cy="13.5" r="0.44"/><circle cx="13.5" cy="13.5" r="0.44"/><circle cx="14.5" cy="13.5" r="0.44"/><circle cx="15.5" cy="13.5" r="0.44"/><circle cx="17.5" cy="13.5" r="0.44"/><circle cx="21.5" cy="13.5" r="0.44"/><circle cx="22.5" cy="13.5" r="0.44"/><circle cx="23.5" cy="13.5" r="0.44"/><circle cx="0.5" cy="14.5" r="0.44"/><circle cx="1.5" cy="14.5" r="0.44"/><circle cx="2.5" cy="14.5" r="0.44"/><circle cx="3.5" cy="14.5" r="0.44"/><circle cx="4.5" cy="14.5" r="0.44"/><circle cx="5.5" cy="14.5" r="0.44"/><circle cx="6.5" cy="14.5" r="0.44"/><circle cx="9.5" cy="14.5" r="0.44"/><circle cx="10.5" cy="14.5" r="0.44"/><circle cx="11.5" cy="14.5" r="0.44"/><circle cx="12.5" cy="14.5" r="0.44"/><circle cx="13.5" cy="14.5" r="0.44"/><circle cx="14.5" cy="14.5" r="0.44"/><circle cx="15.5" cy="14.5" r="0.44"/><circle cx="17.5" cy="14.5" r="0.44"/><circle cx="18.5" cy="14.5" r="0.44"/><circle cx="19.5" cy="14.5" r="0.44"/><circle cx="20.5" cy="14.5" r="0.44"/><circle cx="21.5" cy="14.5" r="0.44"/><circle cx="22.5" cy="14.5" r="0.44"/><circle cx="23.5" cy="14.5" r="0.44"/><circle cx="24.5" cy="14.5" r="0.44"/><circle cx="0.5" cy="15.5" r="0.44"/><circle cx="1.5" cy="15.5" r="0.44"/><circle cx="2.5" cy="15.5" r="0.44"/><circle cx="3.5" cy="15.5" r="0.44"/><circle cx="4.5" cy="15.5" r="0.44"/><circle cx="5.5" cy="15.5" r="0.44"/><circle cx="6.5" cy="15.5" r="0.44"/><circle cx="7.5" cy="15.5" r="0.44"/><circle cx="8.5" cy="15.5" r="0.44"/><circle cx="9.5" cy="15.5" r="0.44"/><circle cx="10.5" cy="15.5" r="0.44"/><circle cx="11.5" cy="15.5" r="0.44"/><circle cx="12.5" cy="15.5" r="0.44"/><circle cx="13.5" cy="15.5" r="0.44"/><circle cx="14.5" cy="15.5" r="0.44"/><circle cx="15.5" cy="15.5" r="0.44"/><circle cx="17.5" cy="15.5" r="0.44"/><circle cx="18.5" cy="15.5" r="0.44"/><circle cx="19.5" cy="15.5" r="0.44"/><circle cx="20.5" cy="15.5" r="0.44"/><circle cx="21.5" cy="15.5" r="0.44"/><circle cx="22.5" cy="15.5" r="0.44"/><circle cx="23.5" cy="15.5" r="0.44"/><circle cx="24.5" cy="15.5" r="0.44"/><circle cx="0.5" cy="16.5" r="0.44"/><circle cx="1.5" cy="16.5" r="0.44"/><circle cx="2.5" cy="16.5" r="0.44"/><circle cx="3.5" cy="16.5" r="0.44"/><circle cx="7.5" cy="16.5" r="0.44"/><circle cx="8.5" cy="16.5" r="0.44"/><circle cx="9.5" cy="16.5" r="0.44"/><circle cx="10.5" cy="16.5" r="0.44"/><circle cx="11.5" cy="16.5" r="0.44"/><circle cx="12.5" cy="16.5" r="0.44"/><circle cx="13.5" cy="16.5" r="0.44"/><circle cx="14.5" cy="16.5" r="0.44"/><circle cx="15.5" cy="16.5" r="0.44"/><circle cx="17.5" cy="16.5" r="0.44"/><circle cx="21.5" cy="16.5" r="0.44"/><circle cx="22.5" cy="16.5" r="0.44"/><circle cx="23.5" cy="16.5" r="0.44"/><circle cx="24.5" cy="16.5" r="0.44"/><circle cx="0.5" cy="17.5" r="0.44"/><circle cx="1.5" cy="17.5" r="0.44"/><circle cx="2.5" cy="17.5" r="0.44"/><circle cx="4.5" cy="17.5" r="0.44"/><circle cx="5.5" cy="17.5" r="0.44"/><circle cx="6.5" cy="17.5" r="0.44"/><circle cx="8.5" cy="17.5" r="0.44"/><circle cx="9.5" cy="17.5" r="0.44"/><circle cx="10.5" cy="17.5" r="0.44"/><circle cx="11.5" cy="17.5" r="0.44"/><circle cx="12.5" cy="17.5" r="0.44"/><circle cx="13.5" cy="17.5" r="0.44"/><circle cx="14.5" cy="17.5" r="0.44"/><circle cx="15.5" cy="17.5" r="0.44"/><circle cx="18.5" cy="17.5" r="0.44"/><circle cx="19.5" cy="17.5" r="0.44"/><circle cx="20.5" cy="17.5" r="0.44"/><circle cx="22.5" cy="17.5" r="0.44"/><circle cx="23.5" cy="17.5" r="0.44"/><circle cx="24.5" cy="17.5" r="0.44"/><circle cx="0.5" cy="18.5" r="0.44"/><circle cx="1.5" cy="18.5" r="0.44"/><circle cx="3.5" cy="18.5" r="0.44"/><circle cx="4.5" cy="18.5" r="0.44"/><circle cx="5.5" cy="18.5" r="0.44"/><circle cx="6.5" cy="18.5" r="0.44"/><circle cx="7.5" cy="18.5" r="0.44"/><circle cx="9.5" cy="18.5" r="0.44"/><circle cx="10.5" cy="18.5" r="0.44"/><circle cx="11.5" cy="18.5" r="0.44"/><circle cx="12.5" cy="18.5" r="0.44"/><circle cx="13.5" cy="18.5" r="0.44"/><circle cx="14.5" cy="18.5" r="0.44"/><circle cx="15.5" cy="18.5" r="0.44"/><circle cx="17.5" cy="18.5" r="0.44"/><circle cx="18.5" cy="18.5" r="0.44"/><circle cx="19.5" cy="18.5" r="0.44"/><circle cx="20.5" cy="18.5" r="0.44"/><circle cx="21.5" cy="18.5" r="0.44"/><circle cx="23.5" cy="18.5" r="0.44"/><circle cx="24.5" cy="18.5" r="0.44"/><circle cx="3.5" cy="19.5" r="0.44"/><circle cx="4.5" cy="19.5" r="0.44"/><circle cx="5.5" cy="19.5" r="0.44"/><circle cx="6.5" cy="19.5" r="0.44"/><circle cx="7.5" cy="19.5" r="0.44"/><circle cx="17.5" cy="19.5" r="0.44"/><circle cx="18.5" cy="19.5" r="0.44"/><circle cx="19.5" cy="19.5" r="0.44"/><circle cx="20.5" cy="19.5" r="0.44"/><circle cx="21.5" cy="19.5" r="0.44"/><circle cx="3.5" cy="20.5" r="0.44"/><circle cx="4.5" cy="20.5" r="0.44"/><circle cx="5.5" cy="20.5" r="0.44"/><circle cx="6.5" cy="20.5" r="0.44"/><circle cx="7.5" cy="20.5" r="0.44"/><circle cx="17.5" cy="20.5" r="0.44"/><circle cx="18.5" cy="20.5" r="0.44"/><circle cx="19.5" cy="20.5" r="0.44"/><circle cx="20.5" cy="20.5" r="0.44"/><circle cx="21.5" cy="20.5" r="0.44"/><circle cx="4.5" cy="21.5" r="0.44"/><circle cx="5.5" cy="21.5" r="0.44"/><circle cx="6.5" cy="21.5" r="0.44"/><circle cx="18.5" cy="21.5" r="0.44"/><circle cx="19.5" cy="21.5" r="0.44"/><circle cx="20.5" cy="21.5" r="0.44"/></svg>
+      <div>
+        <h3>resQ Siren</h3>
+        <p>Say what happened and share your location. resQ Siren picks the nearest free ambulance and hospital, works out the fastest route and shows the ambulance moving on a live map.</p>
+        <p>If a hospital can’t take the patient, it reroutes to the next nearest. Built for Smart India Hackathon 2026.</p>
+        <div class="links"><a href="https://github.com/Rajesh-2607/ResQSiren">View the code</a></div>
+      </div>
+      <p class="stack">FastAPI, PostgreSQL, Redis, Socket.IO, Docker, React, TypeScript</p>
+    </article>
+    <article class="project">
+      <svg viewBox="0 0 25 25" aria-hidden="true"><circle cx="2.5" cy="2.5" r="0.44"/><circle cx="3.5" cy="2.5" r="0.44"/><circle cx="4.5" cy="2.5" r="0.44"/><circle cx="5.5" cy="2.5" r="0.44"/><circle cx="6.5" cy="2.5" r="0.44"/><circle cx="7.5" cy="2.5" r="0.44"/><circle cx="8.5" cy="2.5" r="0.44"/><circle cx="9.5" cy="2.5" r="0.44"/><circle cx="10.5" cy="2.5" r="0.44"/><circle cx="11.5" cy="2.5" r="0.44"/><circle cx="12.5" cy="2.5" r="0.44"/><circle cx="13.5" cy="2.5" r="0.44"/><circle cx="14.5" cy="2.5" r="0.44"/><circle cx="15.5" cy="2.5" r="0.44"/><circle cx="16.5" cy="2.5" r="0.44"/><circle cx="17.5" cy="2.5" r="0.44"/><circle cx="18.5" cy="2.5" r="0.44"/><circle cx="19.5" cy="2.5" r="0.44"/><circle cx="20.5" cy="2.5" r="0.44"/><circle cx="21.5" cy="2.5" r="0.44"/><circle cx="22.5" cy="2.5" r="0.44"/><circle cx="1.5" cy="3.5" r="0.44"/><circle cx="2.5" cy="3.5" r="0.44"/><circle cx="3.5" cy="3.5" r="0.44"/><circle cx="4.5" cy="3.5" r="0.44"/><circle cx="5.5" cy="3.5" r="0.44"/><circle cx="6.5" cy="3.5" r="0.44"/><circle cx="7.5" cy="3.5" r="0.44"/><circle cx="8.5" cy="3.5" r="0.44"/><circle cx="9.5" cy="3.5" r="0.44"/><circle cx="10.5" cy="3.5" r="0.44"/><circle cx="11.5" cy="3.5" r="0.44"/><circle cx="12.5" cy="3.5" r="0.44"/><circle cx="13.5" cy="3.5" r="0.44"/><circle cx="14.5" cy="3.5" r="0.44"/><circle cx="15.5" cy="3.5" r="0.44"/><circle cx="16.5" cy="3.5" r="0.44"/><circle cx="17.5" cy="3.5" r="0.44"/><circle cx="18.5" cy="3.5" r="0.44"/><circle cx="19.5" cy="3.5" r="0.44"/><circle cx="20.5" cy="3.5" r="0.44"/><circle cx="21.5" cy="3.5" r="0.44"/><circle cx="22.5" cy="3.5" r="0.44"/><circle cx="23.5" cy="3.5" r="0.44"/><circle cx="0.5" cy="4.5" r="0.44"/><circle cx="1.5" cy="4.5" r="0.44"/><circle cx="2.5" cy="4.5" r="0.44"/><circle cx="3.5" cy="4.5" r="0.44"/><circle cx="4.5" cy="4.5" r="0.44"/><circle cx="5.5" cy="4.5" r="0.44"/><circle cx="6.5" cy="4.5" r="0.44"/><circle cx="7.5" cy="4.5" r="0.44"/><circle cx="8.5" cy="4.5" r="0.44"/><circle cx="9.5" cy="4.5" r="0.44"/><circle cx="10.5" cy="4.5" r="0.44"/><circle cx="11.5" cy="4.5" r="0.44"/><circle cx="12.5" cy="4.5" r="0.44"/><circle cx="13.5" cy="4.5" r="0.44"/><circle cx="14.5" cy="4.5" r="0.44"/><circle cx="15.5" cy="4.5" r="0.44"/><circle cx="16.5" cy="4.5" r="0.44"/><circle cx="17.5" cy="4.5" r="0.44"/><circle cx="18.5" cy="4.5" r="0.44"/><circle cx="19.5" cy="4.5" r="0.44"/><circle cx="20.5" cy="4.5" r="0.44"/><circle cx="21.5" cy="4.5" r="0.44"/><circle cx="22.5" cy="4.5" r="0.44"/><circle cx="23.5" cy="4.5" r="0.44"/><circle cx="24.5" cy="4.5" r="0.44"/><circle cx="0.5" cy="5.5" r="0.44"/><circle cx="1.5" cy="5.5" r="0.44"/><circle cx="2.5" cy="5.5" r="0.44"/><circle cx="3.5" cy="5.5" r="0.44"/><circle cx="4.5" cy="5.5" r="0.44"/><circle cx="5.5" cy="5.5" r="0.44"/><circle cx="6.5" cy="5.5" r="0.44"/><circle cx="7.5" cy="5.5" r="0.44"/><circle cx="8.5" cy="5.5" r="0.44"/><circle cx="9.5" cy="5.5" r="0.44"/><circle cx="10.5" cy="5.5" r="0.44"/><circle cx="11.5" cy="5.5" r="0.44"/><circle cx="12.5" cy="5.5" r="0.44"/><circle cx="13.5" cy="5.5" r="0.44"/><circle cx="14.5" cy="5.5" r="0.44"/><circle cx="15.5" cy="5.5" r="0.44"/><circle cx="16.5" cy="5.5" r="0.44"/><circle cx="17.5" cy="5.5" r="0.44"/><circle cx="18.5" cy="5.5" r="0.44"/><circle cx="19.5" cy="5.5" r="0.44"/><circle cx="20.5" cy="5.5" r="0.44"/><circle cx="21.5" cy="5.5" r="0.44"/><circle cx="22.5" cy="5.5" r="0.44"/><circle cx="23.5" cy="5.5" r="0.44"/><circle cx="24.5" cy="5.5" r="0.44"/><circle cx="0.5" cy="6.5" r="0.44"/><circle cx="1.5" cy="6.5" r="0.44"/><circle cx="2.5" cy="6.5" r="0.44"/><circle cx="3.5" cy="6.5" r="0.44"/><circle cx="4.5" cy="6.5" r="0.44"/><circle cx="5.5" cy="6.5" r="0.44"/><circle cx="6.5" cy="6.5" r="0.44"/><circle cx="7.5" cy="6.5" r="0.44"/><circle cx="8.5" cy="6.5" r="0.44"/><circle cx="9.5" cy="6.5" r="0.44"/><circle cx="10.5" cy="6.5" r="0.44"/><circle cx="11.5" cy="6.5" r="0.44"/><circle cx="12.5" cy="6.5" r="0.44"/><circle cx="13.5" cy="6.5" r="0.44"/><circle cx="14.5" cy="6.5" r="0.44"/><circle cx="15.5" cy="6.5" r="0.44"/><circle cx="16.5" cy="6.5" r="0.44"/><circle cx="17.5" cy="6.5" r="0.44"/><circle cx="18.5" cy="6.5" r="0.44"/><circle cx="19.5" cy="6.5" r="0.44"/><circle cx="20.5" cy="6.5" r="0.44"/><circle cx="21.5" cy="6.5" r="0.44"/><circle cx="22.5" cy="6.5" r="0.44"/><circle cx="23.5" cy="6.5" r="0.44"/><circle cx="24.5" cy="6.5" r="0.44"/><circle cx="0.5" cy="7.5" r="0.44"/><circle cx="1.5" cy="7.5" r="0.44"/><circle cx="2.5" cy="7.5" r="0.44"/><circle cx="3.5" cy="7.5" r="0.44"/><circle cx="4.5" cy="7.5" r="0.44"/><circle cx="5.5" cy="7.5" r="0.44"/><circle cx="6.5" cy="7.5" r="0.44"/><circle cx="7.5" cy="7.5" r="0.44"/><circle cx="8.5" cy="7.5" r="0.44"/><circle cx="9.5" cy="7.5" r="0.44"/><circle cx="10.5" cy="7.5" r="0.44"/><circle cx="11.5" cy="7.5" r="0.44"/><circle cx="12.5" cy="7.5" r="0.44"/><circle cx="13.5" cy="7.5" r="0.44"/><circle cx="14.5" cy="7.5" r="0.44"/><circle cx="15.5" cy="7.5" r="0.44"/><circle cx="16.5" cy="7.5" r="0.44"/><circle cx="17.5" cy="7.5" r="0.44"/><circle cx="18.5" cy="7.5" r="0.44"/><circle cx="19.5" cy="7.5" r="0.44"/><circle cx="20.5" cy="7.5" r="0.44"/><circle cx="21.5" cy="7.5" r="0.44"/><circle cx="22.5" cy="7.5" r="0.44"/><circle cx="23.5" cy="7.5" r="0.44"/><circle cx="24.5" cy="7.5" r="0.44"/><circle cx="0.5" cy="8.5" r="0.44"/><circle cx="1.5" cy="8.5" r="0.44"/><circle cx="2.5" cy="8.5" r="0.44"/><circle cx="3.5" cy="8.5" r="0.44"/><circle cx="4.5" cy="8.5" r="0.44"/><circle cx="5.5" cy="8.5" r="0.44"/><circle cx="6.5" cy="8.5" r="0.44"/><circle cx="7.5" cy="8.5" r="0.44"/><circle cx="8.5" cy="8.5" r="0.44"/><circle cx="9.5" cy="8.5" r="0.44"/><circle cx="10.5" cy="8.5" r="0.44"/><circle cx="11.5" cy="8.5" r="0.44"/><circle cx="12.5" cy="8.5" r="0.44"/><circle cx="13.5" cy="8.5" r="0.44"/><circle cx="14.5" cy="8.5" r="0.44"/><circle cx="15.5" cy="8.5" r="0.44"/><circle cx="16.5" cy="8.5" r="0.44"/><circle cx="17.5" cy="8.5" r="0.44"/><circle cx="18.5" cy="8.5" r="0.44"/><circle cx="19.5" cy="8.5" r="0.44"/><circle cx="20.5" cy="8.5" r="0.44"/><circle cx="21.5" cy="8.5" r="0.44"/><circle cx="22.5" cy="8.5" r="0.44"/><circle cx="23.5" cy="8.5" r="0.44"/><circle cx="24.5" cy="8.5" r="0.44"/><circle cx="0.5" cy="9.5" r="0.44"/><circle cx="1.5" cy="9.5" r="0.44"/><circle cx="2.5" cy="9.5" r="0.44"/><circle cx="3.5" cy="9.5" r="0.44"/><circle cx="4.5" cy="9.5" r="0.44"/><circle cx="8.5" cy="9.5" r="0.44"/><circle cx="9.5" cy="9.5" r="0.44"/><circle cx="10.5" cy="9.5" r="0.44"/><circle cx="14.5" cy="9.5" r="0.44"/><circle cx="15.5" cy="9.5" r="0.44"/><circle cx="16.5" cy="9.5" r="0.44"/><circle cx="20.5" cy="9.5" r="0.44"/><circle cx="21.5" cy="9.5" r="0.44"/><circle cx="22.5" cy="9.5" r="0.44"/><circle cx="23.5" cy="9.5" r="0.44"/><circle cx="24.5" cy="9.5" r="0.44"/><circle cx="0.5" cy="10.5" r="0.44"/><circle cx="1.5" cy="10.5" r="0.44"/><circle cx="2.5" cy="10.5" r="0.44"/><circle cx="3.5" cy="10.5" r="0.44"/><circle cx="4.5" cy="10.5" r="0.44"/><circle cx="8.5" cy="10.5" r="0.44"/><circle cx="9.5" cy="10.5" r="0.44"/><circle cx="10.5" cy="10.5" r="0.44"/><circle cx="14.5" cy="10.5" r="0.44"/><circle cx="15.5" cy="10.5" r="0.44"/><circle cx="16.5" cy="10.5" r="0.44"/><circle cx="20.5" cy="10.5" r="0.44"/><circle cx="21.5" cy="10.5" r="0.44"/><circle cx="22.5" cy="10.5" r="0.44"/><circle cx="23.5" cy="10.5" r="0.44"/><circle cx="24.5" cy="10.5" r="0.44"/><circle cx="0.5" cy="11.5" r="0.44"/><circle cx="1.5" cy="11.5" r="0.44"/><circle cx="2.5" cy="11.5" r="0.44"/><circle cx="3.5" cy="11.5" r="0.44"/><circle cx="4.5" cy="11.5" r="0.44"/><circle cx="8.5" cy="11.5" r="0.44"/><circle cx="9.5" cy="11.5" r="0.44"/><circle cx="10.5" cy="11.5" r="0.44"/><circle cx="14.5" cy="11.5" r="0.44"/><circle cx="15.5" cy="11.5" r="0.44"/><circle cx="16.5" cy="11.5" r="0.44"/><circle cx="20.5" cy="11.5" r="0.44"/><circle cx="21.5" cy="11.5" r="0.44"/><circle cx="22.5" cy="11.5" r="0.44"/><circle cx="23.5" cy="11.5" r="0.44"/><circle cx="24.5" cy="11.5" r="0.44"/><circle cx="0.5" cy="12.5" r="0.44"/><circle cx="1.5" cy="12.5" r="0.44"/><circle cx="2.5" cy="12.5" r="0.44"/><circle cx="3.5" cy="12.5" r="0.44"/><circle cx="4.5" cy="12.5" r="0.44"/><circle cx="5.5" cy="12.5" r="0.44"/><circle cx="6.5" cy="12.5" r="0.44"/><circle cx="7.5" cy="12.5" r="0.44"/><circle cx="8.5" cy="12.5" r="0.44"/><circle cx="9.5" cy="12.5" r="0.44"/><circle cx="10.5" cy="12.5" r="0.44"/><circle cx="11.5" cy="12.5" r="0.44"/><circle cx="12.5" cy="12.5" r="0.44"/><circle cx="13.5" cy="12.5" r="0.44"/><circle cx="14.5" cy="12.5" r="0.44"/><circle cx="15.5" cy="12.5" r="0.44"/><circle cx="16.5" cy="12.5" r="0.44"/><circle cx="17.5" cy="12.5" r="0.44"/><circle cx="18.5" cy="12.5" r="0.44"/><circle cx="19.5" cy="12.5" r="0.44"/><circle cx="20.5" cy="12.5" r="0.44"/><circle cx="21.5" cy="12.5" r="0.44"/><circle cx="22.5" cy="12.5" r="0.44"/><circle cx="23.5" cy="12.5" r="0.44"/><circle cx="24.5" cy="12.5" r="0.44"/><circle cx="0.5" cy="13.5" r="0.44"/><circle cx="1.5" cy="13.5" r="0.44"/><circle cx="2.5" cy="13.5" r="0.44"/><circle cx="3.5" cy="13.5" r="0.44"/><circle cx="4.5" cy="13.5" r="0.44"/><circle cx="5.5" cy="13.5" r="0.44"/><circle cx="6.5" cy="13.5" r="0.44"/><circle cx="7.5" cy="13.5" r="0.44"/><circle cx="8.5" cy="13.5" r="0.44"/><circle cx="9.5" cy="13.5" r="0.44"/><circle cx="10.5" cy="13.5" r="0.44"/><circle cx="11.5" cy="13.5" r="0.44"/><circle cx="12.5" cy="13.5" r="0.44"/><circle cx="13.5" cy="13.5" r="0.44"/><circle cx="14.5" cy="13.5" r="0.44"/><circle cx="15.5" cy="13.5" r="0.44"/><circle cx="16.5" cy="13.5" r="0.44"/><circle cx="17.5" cy="13.5" r="0.44"/><circle cx="18.5" cy="13.5" r="0.44"/><circle cx="19.5" cy="13.5" r="0.44"/><circle cx="20.5" cy="13.5" r="0.44"/><circle cx="21.5" cy="13.5" r="0.44"/><circle cx="22.5" cy="13.5" r="0.44"/><circle cx="23.5" cy="13.5" r="0.44"/><circle cx="24.5" cy="13.5" r="0.44"/><circle cx="0.5" cy="14.5" r="0.44"/><circle cx="1.5" cy="14.5" r="0.44"/><circle cx="2.5" cy="14.5" r="0.44"/><circle cx="3.5" cy="14.5" r="0.44"/><circle cx="4.5" cy="14.5" r="0.44"/><circle cx="5.5" cy="14.5" r="0.44"/><circle cx="6.5" cy="14.5" r="0.44"/><circle cx="7.5" cy="14.5" r="0.44"/><circle cx="8.5" cy="14.5" r="0.44"/><circle cx="9.5" cy="14.5" r="0.44"/><circle cx="10.5" cy="14.5" r="0.44"/><circle cx="11.5" cy="14.5" r="0.44"/><circle cx="12.5" cy="14.5" r="0.44"/><circle cx="13.5" cy="14.5" r="0.44"/><circle cx="14.5" cy="14.5" r="0.44"/><circle cx="15.5" cy="14.5" r="0.44"/><circle cx="16.5" cy="14.5" r="0.44"/><circle cx="17.5" cy="14.5" r="0.44"/><circle cx="18.5" cy="14.5" r="0.44"/><circle cx="19.5" cy="14.5" r="0.44"/><circle cx="20.5" cy="14.5" r="0.44"/><circle cx="21.5" cy="14.5" r="0.44"/><circle cx="22.5" cy="14.5" r="0.44"/><circle cx="23.5" cy="14.5" r="0.44"/><circle cx="24.5" cy="14.5" r="0.44"/><circle cx="0.5" cy="15.5" r="0.44"/><circle cx="1.5" cy="15.5" r="0.44"/><circle cx="2.5" cy="15.5" r="0.44"/><circle cx="3.5" cy="15.5" r="0.44"/><circle cx="4.5" cy="15.5" r="0.44"/><circle cx="5.5" cy="15.5" r="0.44"/><circle cx="6.5" cy="15.5" r="0.44"/><circle cx="7.5" cy="15.5" r="0.44"/><circle cx="8.5" cy="15.5" r="0.44"/><circle cx="9.5" cy="15.5" r="0.44"/><circle cx="10.5" cy="15.5" r="0.44"/><circle cx="11.5" cy="15.5" r="0.44"/><circle cx="12.5" cy="15.5" r="0.44"/><circle cx="13.5" cy="15.5" r="0.44"/><circle cx="14.5" cy="15.5" r="0.44"/><circle cx="15.5" cy="15.5" r="0.44"/><circle cx="16.5" cy="15.5" r="0.44"/><circle cx="17.5" cy="15.5" r="0.44"/><circle cx="18.5" cy="15.5" r="0.44"/><circle cx="19.5" cy="15.5" r="0.44"/><circle cx="20.5" cy="15.5" r="0.44"/><circle cx="21.5" cy="15.5" r="0.44"/><circle cx="22.5" cy="15.5" r="0.44"/><circle cx="23.5" cy="15.5" r="0.44"/><circle cx="24.5" cy="15.5" r="0.44"/><circle cx="1.5" cy="16.5" r="0.44"/><circle cx="2.5" cy="16.5" r="0.44"/><circle cx="3.5" cy="16.5" r="0.44"/><circle cx="4.5" cy="16.5" r="0.44"/><circle cx="5.5" cy="16.5" r="0.44"/><circle cx="6.5" cy="16.5" r="0.44"/><circle cx="7.5" cy="16.5" r="0.44"/><circle cx="8.5" cy="16.5" r="0.44"/><circle cx="9.5" cy="16.5" r="0.44"/><circle cx="10.5" cy="16.5" r="0.44"/><circle cx="11.5" cy="16.5" r="0.44"/><circle cx="12.5" cy="16.5" r="0.44"/><circle cx="13.5" cy="16.5" r="0.44"/><circle cx="14.5" cy="16.5" r="0.44"/><circle cx="15.5" cy="16.5" r="0.44"/><circle cx="16.5" cy="16.5" r="0.44"/><circle cx="17.5" cy="16.5" r="0.44"/><circle cx="18.5" cy="16.5" r="0.44"/><circle cx="19.5" cy="16.5" r="0.44"/><circle cx="20.5" cy="16.5" r="0.44"/><circle cx="21.5" cy="16.5" r="0.44"/><circle cx="22.5" cy="16.5" r="0.44"/><circle cx="23.5" cy="16.5" r="0.44"/><circle cx="2.5" cy="17.5" r="0.44"/><circle cx="3.5" cy="17.5" r="0.44"/><circle cx="4.5" cy="17.5" r="0.44"/><circle cx="5.5" cy="17.5" r="0.44"/><circle cx="6.5" cy="17.5" r="0.44"/><circle cx="7.5" cy="17.5" r="0.44"/><circle cx="8.5" cy="17.5" r="0.44"/><circle cx="9.5" cy="17.5" r="0.44"/><circle cx="10.5" cy="17.5" r="0.44"/><circle cx="11.5" cy="17.5" r="0.44"/><circle cx="12.5" cy="17.5" r="0.44"/><circle cx="13.5" cy="17.5" r="0.44"/><circle cx="14.5" cy="17.5" r="0.44"/><circle cx="15.5" cy="17.5" r="0.44"/><circle cx="16.5" cy="17.5" r="0.44"/><circle cx="17.5" cy="17.5" r="0.44"/><circle cx="18.5" cy="17.5" r="0.44"/><circle cx="19.5" cy="17.5" r="0.44"/><circle cx="20.5" cy="17.5" r="0.44"/><circle cx="21.5" cy="17.5" r="0.44"/><circle cx="22.5" cy="17.5" r="0.44"/><circle cx="4.5" cy="18.5" r="0.44"/><circle cx="5.5" cy="18.5" r="0.44"/><circle cx="6.5" cy="18.5" r="0.44"/><circle cx="7.5" cy="18.5" r="0.44"/><circle cx="8.5" cy="18.5" r="0.44"/><circle cx="9.5" cy="18.5" r="0.44"/><circle cx="4.5" cy="19.5" r="0.44"/><circle cx="5.5" cy="19.5" r="0.44"/><circle cx="6.5" cy="19.5" r="0.44"/><circle cx="7.5" cy="19.5" r="0.44"/><circle cx="8.5" cy="19.5" r="0.44"/><circle cx="4.5" cy="20.5" r="0.44"/><circle cx="5.5" cy="20.5" r="0.44"/><circle cx="6.5" cy="20.5" r="0.44"/><circle cx="7.5" cy="20.5" r="0.44"/><circle cx="4.5" cy="21.5" r="0.44"/><circle cx="5.5" cy="21.5" r="0.44"/><circle cx="6.5" cy="21.5" r="0.44"/><circle cx="4.5" cy="22.5" r="0.44"/><circle cx="5.5" cy="22.5" r="0.44"/><circle cx="4.5" cy="23.5" r="0.44"/></svg>
+      <div>
+        <h3>LIBA FAQ chatbot</h3>
+        <p>A chatbot for the Loyola Institute of Business Administration website that answers visitors’ questions from the institute’s own content.</p>
+        <p>I built the retrieval behind it: content split into overlapping chunks, embedded, searched with FAISS and passed to GPT-4o as context.</p>
+        <div class="links"><a href="https://liba.edu">Visit liba.edu</a> <a href="https://github.com/Rajesh-2607/LIBA_WEBSITE_CHATBOT">View the code</a></div>
+      </div>
+      <p class="stack">Python, Flask, GPT-4o, FAISS, Sentence-Transformers, AWS EC2</p>
+    </article>
+    <article class="project">
+      <svg viewBox="0 0 29 29" role="img" aria-label="QR code that opens the Scan &amp; Order demo"><circle cx="0.5" cy="0.5" r="0.5"/><circle cx="1.5" cy="0.5" r="0.5"/><circle cx="2.5" cy="0.5" r="0.5"/><circle cx="3.5" cy="0.5" r="0.5"/><circle cx="4.5" cy="0.5" r="0.5"/><circle cx="5.5" cy="0.5" r="0.5"/><circle cx="6.5" cy="0.5" r="0.5"/><circle cx="8.5" cy="0.5" r="0.5"/><circle cx="9.5" cy="0.5" r="0.5"/><circle cx="10.5" cy="0.5" r="0.5"/><circle cx="11.5" cy="0.5" r="0.5"/><circle cx="13.5" cy="0.5" r="0.5"/><circle cx="17.5" cy="0.5" r="0.5"/><circle cx="18.5" cy="0.5" r="0.5"/><circle cx="19.5" cy="0.5" r="0.5"/><circle cx="22.5" cy="0.5" r="0.5"/><circle cx="23.5" cy="0.5" r="0.5"/><circle cx="24.5" cy="0.5" r="0.5"/><circle cx="25.5" cy="0.5" r="0.5"/><circle cx="26.5" cy="0.5" r="0.5"/><circle cx="27.5" cy="0.5" r="0.5"/><circle cx="28.5" cy="0.5" r="0.5"/><circle cx="0.5" cy="1.5" r="0.5"/><circle cx="6.5" cy="1.5" r="0.5"/><circle cx="8.5" cy="1.5" r="0.5"/><circle cx="10.5" cy="1.5" r="0.5"/><circle cx="11.5" cy="1.5" r="0.5"/><circle cx="13.5" cy="1.5" r="0.5"/><circle cx="17.5" cy="1.5" r="0.5"/><circle cx="18.5" cy="1.5" r="0.5"/><circle cx="20.5" cy="1.5" r="0.5"/><circle cx="22.5" cy="1.5" r="0.5"/><circle cx="28.5" cy="1.5" r="0.5"/><circle cx="0.5" cy="2.5" r="0.5"/><circle cx="2.5" cy="2.5" r="0.5"/><circle cx="3.5" cy="2.5" r="0.5"/><circle cx="4.5" cy="2.5" r="0.5"/><circle cx="6.5" cy="2.5" r="0.5"/><circle cx="9.5" cy="2.5" r="0.5"/><circle cx="10.5" cy="2.5" r="0.5"/><circle cx="11.5" cy="2.5" r="0.5"/><circle cx="13.5" cy="2.5" r="0.5"/><circle cx="15.5" cy="2.5" r="0.5"/><circle cx="16.5" cy="2.5" r="0.5"/><circle cx="18.5" cy="2.5" r="0.5"/><circle cx="22.5" cy="2.5" r="0.5"/><circle cx="24.5" cy="2.5" r="0.5"/><circle cx="25.5" cy="2.5" r="0.5"/><circle cx="26.5" cy="2.5" r="0.5"/><circle cx="28.5" cy="2.5" r="0.5"/><circle cx="0.5" cy="3.5" r="0.5"/><circle cx="2.5" cy="3.5" r="0.5"/><circle cx="3.5" cy="3.5" r="0.5"/><circle cx="4.5" cy="3.5" r="0.5"/><circle cx="6.5" cy="3.5" r="0.5"/><circle cx="8.5" cy="3.5" r="0.5"/><circle cx="13.5" cy="3.5" r="0.5"/><circle cx="14.5" cy="3.5" r="0.5"/><circle cx="15.5" cy="3.5" r="0.5"/><circle cx="16.5" cy="3.5" r="0.5"/><circle cx="17.5" cy="3.5" r="0.5"/><circle cx="20.5" cy="3.5" r="0.5"/><circle cx="22.5" cy="3.5" r="0.5"/><circle cx="24.5" cy="3.5" r="0.5"/><circle cx="25.5" cy="3.5" r="0.5"/><circle cx="26.5" cy="3.5" r="0.5"/><circle cx="28.5" cy="3.5" r="0.5"/><circle cx="0.5" cy="4.5" r="0.5"/><circle cx="2.5" cy="4.5" r="0.5"/><circle cx="3.5" cy="4.5" r="0.5"/><circle cx="4.5" cy="4.5" r="0.5"/><circle cx="6.5" cy="4.5" r="0.5"/><circle cx="10.5" cy="4.5" r="0.5"/><circle cx="11.5" cy="4.5" r="0.5"/><circle cx="12.5" cy="4.5" r="0.5"/><circle cx="14.5" cy="4.5" r="0.5"/><circle cx="15.5" cy="4.5" r="0.5"/><circle cx="16.5" cy="4.5" r="0.5"/><circle cx="17.5" cy="4.5" r="0.5"/><circle cx="19.5" cy="4.5" r="0.5"/><circle cx="22.5" cy="4.5" r="0.5"/><circle cx="24.5" cy="4.5" r="0.5"/><circle cx="25.5" cy="4.5" r="0.5"/><circle cx="26.5" cy="4.5" r="0.5"/><circle cx="28.5" cy="4.5" r="0.5"/><circle cx="0.5" cy="5.5" r="0.5"/><circle cx="6.5" cy="5.5" r="0.5"/><circle cx="9.5" cy="5.5" r="0.5"/><circle cx="11.5" cy="5.5" r="0.5"/><circle cx="18.5" cy="5.5" r="0.5"/><circle cx="19.5" cy="5.5" r="0.5"/><circle cx="20.5" cy="5.5" r="0.5"/><circle cx="22.5" cy="5.5" r="0.5"/><circle cx="28.5" cy="5.5" r="0.5"/><circle cx="0.5" cy="6.5" r="0.5"/><circle cx="1.5" cy="6.5" r="0.5"/><circle cx="2.5" cy="6.5" r="0.5"/><circle cx="3.5" cy="6.5" r="0.5"/><circle cx="4.5" cy="6.5" r="0.5"/><circle cx="5.5" cy="6.5" r="0.5"/><circle cx="6.5" cy="6.5" r="0.5"/><circle cx="8.5" cy="6.5" r="0.5"/><circle cx="10.5" cy="6.5" r="0.5"/><circle cx="12.5" cy="6.5" r="0.5"/><circle cx="14.5" cy="6.5" r="0.5"/><circle cx="16.5" cy="6.5" r="0.5"/><circle cx="18.5" cy="6.5" r="0.5"/><circle cx="20.5" cy="6.5" r="0.5"/><circle cx="22.5" cy="6.5" r="0.5"/><circle cx="23.5" cy="6.5" r="0.5"/><circle cx="24.5" cy="6.5" r="0.5"/><circle cx="25.5" cy="6.5" r="0.5"/><circle cx="26.5" cy="6.5" r="0.5"/><circle cx="27.5" cy="6.5" r="0.5"/><circle cx="28.5" cy="6.5" r="0.5"/><circle cx="8.5" cy="7.5" r="0.5"/><circle cx="11.5" cy="7.5" r="0.5"/><circle cx="12.5" cy="7.5" r="0.5"/><circle cx="16.5" cy="7.5" r="0.5"/><circle cx="17.5" cy="7.5" r="0.5"/><circle cx="0.5" cy="8.5" r="0.5"/><circle cx="2.5" cy="8.5" r="0.5"/><circle cx="3.5" cy="8.5" r="0.5"/><circle cx="5.5" cy="8.5" r="0.5"/><circle cx="6.5" cy="8.5" r="0.5"/><circle cx="7.5" cy="8.5" r="0.5"/><circle cx="10.5" cy="8.5" r="0.5"/><circle cx="12.5" cy="8.5" r="0.5"/><circle cx="14.5" cy="8.5" r="0.5"/><circle cx="16.5" cy="8.5" r="0.5"/><circle cx="17.5" cy="8.5" r="0.5"/><circle cx="18.5" cy="8.5" r="0.5"/><circle cx="19.5" cy="8.5" r="0.5"/><circle cx="22.5" cy="8.5" r="0.5"/><circle cx="25.5" cy="8.5" r="0.5"/><circle cx="27.5" cy="8.5" r="0.5"/><circle cx="28.5" cy="8.5" r="0.5"/><circle cx="3.5" cy="9.5" r="0.5"/><circle cx="5.5" cy="9.5" r="0.5"/><circle cx="10.5" cy="9.5" r="0.5"/><circle cx="13.5" cy="9.5" r="0.5"/><circle cx="16.5" cy="9.5" r="0.5"/><circle cx="18.5" cy="9.5" r="0.5"/><circle cx="19.5" cy="9.5" r="0.5"/><circle cx="20.5" cy="9.5" r="0.5"/><circle cx="21.5" cy="9.5" r="0.5"/><circle cx="22.5" cy="9.5" r="0.5"/><circle cx="24.5" cy="9.5" r="0.5"/><circle cx="28.5" cy="9.5" r="0.5"/><circle cx="3.5" cy="10.5" r="0.5"/><circle cx="4.5" cy="10.5" r="0.5"/><circle cx="6.5" cy="10.5" r="0.5"/><circle cx="7.5" cy="10.5" r="0.5"/><circle cx="8.5" cy="10.5" r="0.5"/><circle cx="10.5" cy="10.5" r="0.5"/><circle cx="13.5" cy="10.5" r="0.5"/><circle cx="17.5" cy="10.5" r="0.5"/><circle cx="18.5" cy="10.5" r="0.5"/><circle cx="20.5" cy="10.5" r="0.5"/><circle cx="21.5" cy="10.5" r="0.5"/><circle cx="22.5" cy="10.5" r="0.5"/><circle cx="23.5" cy="10.5" r="0.5"/><circle cx="24.5" cy="10.5" r="0.5"/><circle cx="26.5" cy="10.5" r="0.5"/><circle cx="27.5" cy="10.5" r="0.5"/><circle cx="0.5" cy="11.5" r="0.5"/><circle cx="8.5" cy="11.5" r="0.5"/><circle cx="9.5" cy="11.5" r="0.5"/><circle cx="12.5" cy="11.5" r="0.5"/><circle cx="13.5" cy="11.5" r="0.5"/><circle cx="14.5" cy="11.5" r="0.5"/><circle cx="18.5" cy="11.5" r="0.5"/><circle cx="19.5" cy="11.5" r="0.5"/><circle cx="20.5" cy="11.5" r="0.5"/><circle cx="21.5" cy="11.5" r="0.5"/><circle cx="22.5" cy="11.5" r="0.5"/><circle cx="23.5" cy="11.5" r="0.5"/><circle cx="24.5" cy="11.5" r="0.5"/><circle cx="28.5" cy="11.5" r="0.5"/><circle cx="0.5" cy="12.5" r="0.5"/><circle cx="1.5" cy="12.5" r="0.5"/><circle cx="2.5" cy="12.5" r="0.5"/><circle cx="4.5" cy="12.5" r="0.5"/><circle cx="5.5" cy="12.5" r="0.5"/><circle cx="6.5" cy="12.5" r="0.5"/><circle cx="9.5" cy="12.5" r="0.5"/><circle cx="10.5" cy="12.5" r="0.5"/><circle cx="11.5" cy="12.5" r="0.5"/><circle cx="13.5" cy="12.5" r="0.5"/><circle cx="14.5" cy="12.5" r="0.5"/><circle cx="15.5" cy="12.5" r="0.5"/><circle cx="17.5" cy="12.5" r="0.5"/><circle cx="25.5" cy="12.5" r="0.5"/><circle cx="26.5" cy="12.5" r="0.5"/><circle cx="0.5" cy="13.5" r="0.5"/><circle cx="1.5" cy="13.5" r="0.5"/><circle cx="2.5" cy="13.5" r="0.5"/><circle cx="4.5" cy="13.5" r="0.5"/><circle cx="7.5" cy="13.5" r="0.5"/><circle cx="8.5" cy="13.5" r="0.5"/><circle cx="12.5" cy="13.5" r="0.5"/><circle cx="13.5" cy="13.5" r="0.5"/><circle cx="14.5" cy="13.5" r="0.5"/><circle cx="15.5" cy="13.5" r="0.5"/><circle cx="16.5" cy="13.5" r="0.5"/><circle cx="19.5" cy="13.5" r="0.5"/><circle cx="22.5" cy="13.5" r="0.5"/><circle cx="26.5" cy="13.5" r="0.5"/><circle cx="27.5" cy="13.5" r="0.5"/><circle cx="28.5" cy="13.5" r="0.5"/><circle cx="2.5" cy="14.5" r="0.5"/><circle cx="3.5" cy="14.5" r="0.5"/><circle cx="4.5" cy="14.5" r="0.5"/><circle cx="6.5" cy="14.5" r="0.5"/><circle cx="7.5" cy="14.5" r="0.5"/><circle cx="11.5" cy="14.5" r="0.5"/><circle cx="12.5" cy="14.5" r="0.5"/><circle cx="13.5" cy="14.5" r="0.5"/><circle cx="14.5" cy="14.5" r="0.5"/><circle cx="16.5" cy="14.5" r="0.5"/><circle cx="18.5" cy="14.5" r="0.5"/><circle cx="19.5" cy="14.5" r="0.5"/><circle cx="22.5" cy="14.5" r="0.5"/><circle cx="23.5" cy="14.5" r="0.5"/><circle cx="26.5" cy="14.5" r="0.5"/><circle cx="27.5" cy="14.5" r="0.5"/><circle cx="28.5" cy="14.5" r="0.5"/><circle cx="1.5" cy="15.5" r="0.5"/><circle cx="2.5" cy="15.5" r="0.5"/><circle cx="4.5" cy="15.5" r="0.5"/><circle cx="5.5" cy="15.5" r="0.5"/><circle cx="8.5" cy="15.5" r="0.5"/><circle cx="14.5" cy="15.5" r="0.5"/><circle cx="16.5" cy="15.5" r="0.5"/><circle cx="19.5" cy="15.5" r="0.5"/><circle cx="24.5" cy="15.5" r="0.5"/><circle cx="27.5" cy="15.5" r="0.5"/><circle cx="0.5" cy="16.5" r="0.5"/><circle cx="3.5" cy="16.5" r="0.5"/><circle cx="4.5" cy="16.5" r="0.5"/><circle cx="6.5" cy="16.5" r="0.5"/><circle cx="9.5" cy="16.5" r="0.5"/><circle cx="10.5" cy="16.5" r="0.5"/><circle cx="12.5" cy="16.5" r="0.5"/><circle cx="13.5" cy="16.5" r="0.5"/><circle cx="14.5" cy="16.5" r="0.5"/><circle cx="15.5" cy="16.5" r="0.5"/><circle cx="18.5" cy="16.5" r="0.5"/><circle cx="21.5" cy="16.5" r="0.5"/><circle cx="23.5" cy="16.5" r="0.5"/><circle cx="24.5" cy="16.5" r="0.5"/><circle cx="25.5" cy="16.5" r="0.5"/><circle cx="27.5" cy="16.5" r="0.5"/><circle cx="1.5" cy="17.5" r="0.5"/><circle cx="3.5" cy="17.5" r="0.5"/><circle cx="5.5" cy="17.5" r="0.5"/><circle cx="9.5" cy="17.5" r="0.5"/><circle cx="11.5" cy="17.5" r="0.5"/><circle cx="12.5" cy="17.5" r="0.5"/><circle cx="15.5" cy="17.5" r="0.5"/><circle cx="17.5" cy="17.5" r="0.5"/><circle cx="20.5" cy="17.5" r="0.5"/><circle cx="23.5" cy="17.5" r="0.5"/><circle cx="25.5" cy="17.5" r="0.5"/><circle cx="26.5" cy="17.5" r="0.5"/><circle cx="27.5" cy="17.5" r="0.5"/><circle cx="0.5" cy="18.5" r="0.5"/><circle cx="2.5" cy="18.5" r="0.5"/><circle cx="4.5" cy="18.5" r="0.5"/><circle cx="5.5" cy="18.5" r="0.5"/><circle cx="6.5" cy="18.5" r="0.5"/><circle cx="7.5" cy="18.5" r="0.5"/><circle cx="9.5" cy="18.5" r="0.5"/><circle cx="11.5" cy="18.5" r="0.5"/><circle cx="13.5" cy="18.5" r="0.5"/><circle cx="14.5" cy="18.5" r="0.5"/><circle cx="15.5" cy="18.5" r="0.5"/><circle cx="16.5" cy="18.5" r="0.5"/><circle cx="17.5" cy="18.5" r="0.5"/><circle cx="20.5" cy="18.5" r="0.5"/><circle cx="22.5" cy="18.5" r="0.5"/><circle cx="23.5" cy="18.5" r="0.5"/><circle cx="26.5" cy="18.5" r="0.5"/><circle cx="2.5" cy="19.5" r="0.5"/><circle cx="3.5" cy="19.5" r="0.5"/><circle cx="4.5" cy="19.5" r="0.5"/><circle cx="5.5" cy="19.5" r="0.5"/><circle cx="9.5" cy="19.5" r="0.5"/><circle cx="16.5" cy="19.5" r="0.5"/><circle cx="17.5" cy="19.5" r="0.5"/><circle cx="18.5" cy="19.5" r="0.5"/><circle cx="19.5" cy="19.5" r="0.5"/><circle cx="22.5" cy="19.5" r="0.5"/><circle cx="23.5" cy="19.5" r="0.5"/><circle cx="26.5" cy="19.5" r="0.5"/><circle cx="1.5" cy="20.5" r="0.5"/><circle cx="2.5" cy="20.5" r="0.5"/><circle cx="5.5" cy="20.5" r="0.5"/><circle cx="6.5" cy="20.5" r="0.5"/><circle cx="8.5" cy="20.5" r="0.5"/><circle cx="10.5" cy="20.5" r="0.5"/><circle cx="11.5" cy="20.5" r="0.5"/><circle cx="12.5" cy="20.5" r="0.5"/><circle cx="13.5" cy="20.5" r="0.5"/><circle cx="16.5" cy="20.5" r="0.5"/><circle cx="17.5" cy="20.5" r="0.5"/><circle cx="20.5" cy="20.5" r="0.5"/><circle cx="21.5" cy="20.5" r="0.5"/><circle cx="22.5" cy="20.5" r="0.5"/><circle cx="23.5" cy="20.5" r="0.5"/><circle cx="24.5" cy="20.5" r="0.5"/><circle cx="25.5" cy="20.5" r="0.5"/><circle cx="26.5" cy="20.5" r="0.5"/><circle cx="8.5" cy="21.5" r="0.5"/><circle cx="9.5" cy="21.5" r="0.5"/><circle cx="10.5" cy="21.5" r="0.5"/><circle cx="12.5" cy="21.5" r="0.5"/><circle cx="13.5" cy="21.5" r="0.5"/><circle cx="16.5" cy="21.5" r="0.5"/><circle cx="17.5" cy="21.5" r="0.5"/><circle cx="18.5" cy="21.5" r="0.5"/><circle cx="20.5" cy="21.5" r="0.5"/><circle cx="24.5" cy="21.5" r="0.5"/><circle cx="25.5" cy="21.5" r="0.5"/><circle cx="26.5" cy="21.5" r="0.5"/><circle cx="27.5" cy="21.5" r="0.5"/><circle cx="28.5" cy="21.5" r="0.5"/><circle cx="0.5" cy="22.5" r="0.5"/><circle cx="1.5" cy="22.5" r="0.5"/><circle cx="2.5" cy="22.5" r="0.5"/><circle cx="3.5" cy="22.5" r="0.5"/><circle cx="4.5" cy="22.5" r="0.5"/><circle cx="5.5" cy="22.5" r="0.5"/><circle cx="6.5" cy="22.5" r="0.5"/><circle cx="8.5" cy="22.5" r="0.5"/><circle cx="10.5" cy="22.5" r="0.5"/><circle cx="13.5" cy="22.5" r="0.5"/><circle cx="18.5" cy="22.5" r="0.5"/><circle cx="19.5" cy="22.5" r="0.5"/><circle cx="20.5" cy="22.5" r="0.5"/><circle cx="22.5" cy="22.5" r="0.5"/><circle cx="24.5" cy="22.5" r="0.5"/><circle cx="25.5" cy="22.5" r="0.5"/><circle cx="27.5" cy="22.5" r="0.5"/><circle cx="0.5" cy="23.5" r="0.5"/><circle cx="6.5" cy="23.5" r="0.5"/><circle cx="8.5" cy="23.5" r="0.5"/><circle cx="9.5" cy="23.5" r="0.5"/><circle cx="10.5" cy="23.5" r="0.5"/><circle cx="11.5" cy="23.5" r="0.5"/><circle cx="15.5" cy="23.5" r="0.5"/><circle cx="16.5" cy="23.5" r="0.5"/><circle cx="20.5" cy="23.5" r="0.5"/><circle cx="24.5" cy="23.5" r="0.5"/><circle cx="25.5" cy="23.5" r="0.5"/><circle cx="27.5" cy="23.5" r="0.5"/><circle cx="28.5" cy="23.5" r="0.5"/><circle cx="0.5" cy="24.5" r="0.5"/><circle cx="2.5" cy="24.5" r="0.5"/><circle cx="3.5" cy="24.5" r="0.5"/><circle cx="4.5" cy="24.5" r="0.5"/><circle cx="6.5" cy="24.5" r="0.5"/><circle cx="9.5" cy="24.5" r="0.5"/><circle cx="10.5" cy="24.5" r="0.5"/><circle cx="14.5" cy="24.5" r="0.5"/><circle cx="15.5" cy="24.5" r="0.5"/><circle cx="16.5" cy="24.5" r="0.5"/><circle cx="17.5" cy="24.5" r="0.5"/><circle cx="20.5" cy="24.5" r="0.5"/><circle cx="21.5" cy="24.5" r="0.5"/><circle cx="22.5" cy="24.5" r="0.5"/><circle cx="23.5" cy="24.5" r="0.5"/><circle cx="24.5" cy="24.5" r="0.5"/><circle cx="26.5" cy="24.5" r="0.5"/><circle cx="27.5" cy="24.5" r="0.5"/><circle cx="28.5" cy="24.5" r="0.5"/><circle cx="0.5" cy="25.5" r="0.5"/><circle cx="2.5" cy="25.5" r="0.5"/><circle cx="3.5" cy="25.5" r="0.5"/><circle cx="4.5" cy="25.5" r="0.5"/><circle cx="6.5" cy="25.5" r="0.5"/><circle cx="8.5" cy="25.5" r="0.5"/><circle cx="9.5" cy="25.5" r="0.5"/><circle cx="12.5" cy="25.5" r="0.5"/><circle cx="14.5" cy="25.5" r="0.5"/><circle cx="15.5" cy="25.5" r="0.5"/><circle cx="16.5" cy="25.5" r="0.5"/><circle cx="19.5" cy="25.5" r="0.5"/><circle cx="20.5" cy="25.5" r="0.5"/><circle cx="21.5" cy="25.5" r="0.5"/><circle cx="23.5" cy="25.5" r="0.5"/><circle cx="24.5" cy="25.5" r="0.5"/><circle cx="25.5" cy="25.5" r="0.5"/><circle cx="28.5" cy="25.5" r="0.5"/><circle cx="0.5" cy="26.5" r="0.5"/><circle cx="2.5" cy="26.5" r="0.5"/><circle cx="3.5" cy="26.5" r="0.5"/><circle cx="4.5" cy="26.5" r="0.5"/><circle cx="6.5" cy="26.5" r="0.5"/><circle cx="8.5" cy="26.5" r="0.5"/><circle cx="9.5" cy="26.5" r="0.5"/><circle cx="10.5" cy="26.5" r="0.5"/><circle cx="12.5" cy="26.5" r="0.5"/><circle cx="13.5" cy="26.5" r="0.5"/><circle cx="14.5" cy="26.5" r="0.5"/><circle cx="16.5" cy="26.5" r="0.5"/><circle cx="17.5" cy="26.5" r="0.5"/><circle cx="18.5" cy="26.5" r="0.5"/><circle cx="20.5" cy="26.5" r="0.5"/><circle cx="23.5" cy="26.5" r="0.5"/><circle cx="26.5" cy="26.5" r="0.5"/><circle cx="28.5" cy="26.5" r="0.5"/><circle cx="0.5" cy="27.5" r="0.5"/><circle cx="6.5" cy="27.5" r="0.5"/><circle cx="9.5" cy="27.5" r="0.5"/><circle cx="10.5" cy="27.5" r="0.5"/><circle cx="13.5" cy="27.5" r="0.5"/><circle cx="16.5" cy="27.5" r="0.5"/><circle cx="20.5" cy="27.5" r="0.5"/><circle cx="23.5" cy="27.5" r="0.5"/><circle cx="25.5" cy="27.5" r="0.5"/><circle cx="27.5" cy="27.5" r="0.5"/><circle cx="0.5" cy="28.5" r="0.5"/><circle cx="1.5" cy="28.5" r="0.5"/><circle cx="2.5" cy="28.5" r="0.5"/><circle cx="3.5" cy="28.5" r="0.5"/><circle cx="4.5" cy="28.5" r="0.5"/><circle cx="5.5" cy="28.5" r="0.5"/><circle cx="6.5" cy="28.5" r="0.5"/><circle cx="8.5" cy="28.5" r="0.5"/><circle cx="9.5" cy="28.5" r="0.5"/><circle cx="11.5" cy="28.5" r="0.5"/><circle cx="12.5" cy="28.5" r="0.5"/><circle cx="13.5" cy="28.5" r="0.5"/><circle cx="15.5" cy="28.5" r="0.5"/><circle cx="18.5" cy="28.5" r="0.5"/><circle cx="20.5" cy="28.5" r="0.5"/><circle cx="23.5" cy="28.5" r="0.5"/><circle cx="25.5" cy="28.5" r="0.5"/><circle cx="27.5" cy="28.5" r="0.5"/></svg>
+      <div>
+        <h3>Scan &amp; Order</h3>
+        <p>Cinema snacks without the interval queue. Scan a code, pay from your seat and collect at the counter when your number comes up.</p>
+        <p>The code here works, so point your phone at it. The demo uses test payments and can take a minute to wake up.</p>
+        <div class="links"><a href="https://scan-and-order-demo.onrender.com/">Open the demo</a> <a href="https://github.com/Rajesh-2607/OrderBooking">View the code</a></div>
+      </div>
+      <p class="stack">Node.js, SQLite, JavaScript, Razorpay</p>
+    </article>
+    <h2 class="more">More projects</h2>
+    <ul class="rows">
+      <li><h3><a href="https://github.com/Rajesh-2607/Fraud_Detection_System">Enterprise Fraud Risk Intelligence Platform</a></h3><p>Scores each transaction from 0 to 100% and explains why in plain language. XGBoost with SHAP, at ROC-AUC 0.973 and PR-AUC 0.819.</p></li>
+      <li><h3><a href="https://github.com/Rajesh-2607/AI_TestGen">AI TestGen</a></h3><p>Turns requirement documents into test cases and runnable Selenium or Playwright scripts. Presented at TN-IMPACT @ KIT in March 2026.</p></li>
+      <li><h3><a href="https://github.com/Rajesh-2607/Industry_Worker_Safety">Smart CCTV and PPE detection</a></h3><p>Makes a phone into a safety camera that spots missing hardhats, masks and vests, then sends an alert on Telegram or WhatsApp.</p></li>
+      <li><h3><a href="https://github.com/Rajesh-2607/Restaurant_Ordering">Table Scan &amp; Order</a></h3><p>QR ordering for restaurants, with counter, kitchen and owner screens and one bill per table.</p></li>
+      <li><h3><a href="https://github.com/Rajesh-2607/Notes_App">Notes App with RAG</a></h3><p>Ask questions and get answers drawn only from your own notes. Retrieval written by hand, without a framework.</p></li>
+      <li><h3><a href="https://github.com/Rajesh-2607/Face-Detectionand_Clustering">Face detection and clustering</a></h3><p>Sorts a folder of photos by person using MTCNN and 512-dimension face embeddings, and compares three clustering methods.</p></li>
+      <li><h3>Multi-agent transaction checks</h3><p>A CrewAI team of agents that flags unusual bank transactions, run through a FastAPI service with live status and logs.</p></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="rows">
+      <li><div><h3>Full-stack developer</h3><p>Cocreat Business OS, 2026</p></div><p>Built and deployed the platform end to end: API, database, web app, GST invoices and PDF bills for A4 and thermal printers.</p></li>
+      <li><div><h3>Backend developer intern</h3><p>Upstride, November 2025 to January 2026</p></div><p>Built more than 10 REST APIs for machine learning workflows, set up automated testing and deployment, and worked on feature engineering and model evaluation.</p></li>
+      <li><div><h3>AI chatbot developer</h3><p>Loyola Institute of Business Administration, August to September 2025</p></div><p>Designed, built and deployed the FAQ chatbot, from the retrieval pipeline to the AWS server.</p></li>
+      <li><div><h3>B.Tech, AI and Data Science</h3><p>Loyola College of Engineering and Technology, 2024 to 2028</p></div><p>Hackathons: Smart India Hackathon, Google Gemini, SRM Kattankulathur (IoT). NSS volunteer in school and village outreach.</p></li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="rows">
+      <div><dt>Generative AI</dt><dd>GPT-4o, Gemini, LangChain, CrewAI, RAG, FAISS, Sentence-Transformers</dd></div>
+      <div><dt>Machine learning and vision</dt><dd>PyTorch, Scikit-learn, XGBoost, SHAP, YOLOv8, OpenCV, MTCNN, Pandas, NumPy</dd></div>
+      <div><dt>Backend</dt><dd>FastAPI, Flask, SQLAlchemy, Pydantic, REST API design, JWT and OTP sign-in</dd></div>
+      <div><dt>Data stores</dt><dd>PostgreSQL, MongoDB, MySQL, Redis</dd></div>
+      <div><dt>Cloud and delivery</dt><dd>Docker, AWS EC2, Render, Cloudflare Pages, GitHub Actions</dd></div>
+      <div><dt>Frontend and testing</dt><dd>React, TypeScript, Vite, Tailwind, pytest, mypy</dd></div>
+      <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, SQL, Java, C</dd></div>
+    </dl>
+  </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Have something to build?</h2>
+    <a class="mail" href="mailto:rajeshsv.182006@gmail.com">rajeshsv.182006@gmail.com</a>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/rajeshs0415/">LinkedIn</a></li>
+      <li><a href="https://github.com/Rajesh-2607">GitHub</a></li>
+      <li><a href="tel:+919790934031">+91 97909 34031</a></li>
+      <li><a href="resume/Rajesh_S_AI_Engineer.pdf">AI engineer résumé</a></li>
+      <li><a href="resume/Rajesh_S_Developer.pdf">Developer résumé</a></li>
+    </ul>
+  </footer>
+  <script src="portrait.js" defer></script>
+  <script src="portrait-animation.js" defer></script>
 </body>
-
 </html>
