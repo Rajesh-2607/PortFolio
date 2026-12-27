@@ -9,7 +9,7 @@ Plain HTML, CSS and JavaScript, with no build step. Open it with `python -m http
 | `index.html` | All the content |
 | `style.css` | Black and white styles |
 | `page.js` | Role switch, phone menu, work list, experience tabs |
-| `portrait.webp`, `portrait-small.webp` | Halftone portrait |
+| `portrait*.webp` | Halftone portrait: large, phone and round versions |
 | `shots/` | Black and white screenshots of the projects, taken with demo data |
 | `resume/` | AI engineer and developer résumés |
 | `fonts/` | Hanken Grotesk, under the SIL Open Font License |
