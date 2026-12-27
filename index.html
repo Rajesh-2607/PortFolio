@@ -3,99 +3,123 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rajesh S, AI engineer and backend developer</title>
+  <title>Rajesh S, AI engineer and developer</title>
   <meta name="description" content="Rajesh S builds AI systems and the backends that run them. Projects include Cocreat Business OS, resQ Siren and the LIBA chatbot.">
-  <meta name="theme-color" content="#000000">
-  <meta property="og:title" content="Rajesh S, AI engineer and backend developer">
+  <meta name="theme-color" content="#f7f7f8">
+  <meta property="og:title" content="Rajesh S, AI engineer and developer">
   <meta property="og:description" content="Rajesh S builds AI systems and the backends that run them. Projects include Cocreat Business OS, resQ Siren and the LIBA chatbot.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rajesh-2607.github.io/PortFolio/">
   <meta property="og:image" content="https://rajesh-2607.github.io/PortFolio/share.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/doto.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#work">Skip to work</a>
-  <header class="top">
-    <nav aria-label="Main">
+  <header class="bar">
+    <a class="me" href="#home"><span aria-hidden="true">R</span>Rajesh S</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#home" aria-current="true">Home</a>
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
-    <canvas id="portrait" role="img" aria-label="Animated portrait of Rajesh wearing glasses, drawn in white dots, in front of the words AI engineer and Developer"></canvas>
-    <div class="who">
-      <h1>Rajesh S</h1>
-      <p>AI and Data Science student in Chennai, open to work.</p>
-    </div>
-    <div class="role" id="role-panel">
-      <div class="switch" role="group" aria-label="Choose a role">
-        <button type="button" data-role="ai" aria-pressed="true">AI engineer</button>
-        <button type="button" data-role="dev" aria-pressed="false">Developer</button>
-      </div>
-      <div data-for="ai">
-        <p>I take models from notebook to production: chatbots, fraud scoring and computer vision.</p>
-        <a class="button" href="resume/Rajesh_S_AI_Engineer.pdf">AI engineer résumé</a>
-      </div>
-      <div data-for="dev" hidden>
-        <p>I ship backends end to end: APIs, databases, tests and deployment.</p>
-        <a class="button" href="resume/Rajesh_S_Developer.pdf">Developer résumé</a>
-      </div>
-    </div>
-    <button id="motion" type="button" hidden>Pause animation</button>
+    <a class="pill talk" href="mailto:rajeshsv.182006@gmail.com">Let’s talk</a>
   </header>
 
   <main>
-  <section id="work">
-    <div class="showcase">
-      <div class="index">
-        <h2>Work</h2>
-        <ul>
-          <li><a href="#cocreat">Cocreat Business OS</a></li>
-          <li><a href="#resq">resQ Siren</a></li>
-          <li><a href="#liba">LIBA FAQ chatbot</a></li>
-          <li><a href="#order">Scan &amp; Order</a></li>
-        </ul>
-      </div>
-      <div class="projects">
-      <article class="project" id="cocreat">
-        <div class="screens"><img class="desk" src="shots/cocreat-desktop.webp" width="1400" height="902" alt="Cocreat home screen in English, showing sales, stock and pending payments for a demo trader" loading="lazy"><img class="phone" src="shots/cocreat-phone.webp" width="600" height="1200" alt="The same screen in Tamil on a phone" loading="lazy"></div>
-        <h3>Cocreat Business OS</h3>
-        <p>Billing, stock and ledgers for wholesale traders in Chennai’s markets, on the phones they already use, in Tamil or English.</p>
-        <p>Each trader’s data is walled off inside PostgreSQL itself. If a weak connection makes the app send a sale twice, it is still recorded once.</p>
-        <p class="stack">Built with Python, FastAPI, async SQLAlchemy, PostgreSQL 16, React and TypeScript.</p>
-        <div class="links"><a href="https://cocreat.onrender.com">Open the app</a> <a href="https://github.com/Rajesh-2607/Coceat_App">View the code</a></div>
-      </article>
-      <article class="project" id="resq">
-        <div class="screens"><img class="phone" src="shots/resq-request.webp" width="600" height="1200" alt="resQ Siren asking what is happening, with three levels of urgency" loading="lazy"><img class="phone low" src="shots/resq-location.webp" width="600" height="1200" alt="resQ Siren after finding the caller’s location, with a Send help button" loading="lazy"></div>
-        <h3>resQ Siren</h3>
-        <p>Say what happened and share your location. resQ Siren picks the nearest free ambulance and hospital, works out the fastest route and shows the ambulance moving on a live map.</p>
-        <p>If a hospital can’t take the patient, it reroutes to the next nearest. Built for Smart India Hackathon 2026.</p>
-        <p class="stack">Built with FastAPI, PostgreSQL, Redis, Socket.IO, Docker, React and TypeScript.</p>
-        <div class="links"><a href="https://github.com/Rajesh-2607/ResQSiren">View the code</a></div>
-      </article>
-      <article class="project" id="liba">
-        <div class="screens"><img class="chat" src="shots/liba-chat.webp" width="700" height="778" alt="LIBA chatbot window greeting a visitor" loading="lazy"></div>
-        <h3>LIBA FAQ chatbot</h3>
-        <p>A chatbot for the Loyola Institute of Business Administration website that answers visitors’ questions from the institute’s own content.</p>
-        <p>I built the retrieval behind it: content split into overlapping chunks, embedded, searched with FAISS and passed to GPT-4o as context.</p>
-        <p class="stack">Built with Python, Flask, GPT-4o, FAISS, Sentence-Transformers and AWS EC2.</p>
-        <div class="links"><a href="https://liba.edu">Visit liba.edu</a> <a href="https://github.com/Rajesh-2607/LIBA_WEBSITE_CHATBOT">View the code</a></div>
-      </article>
-      <article class="project" id="order">
-        <div class="screens"><img class="phone" src="shots/order-menu.webp" width="600" height="1200" alt="Scan &amp; Order snack menu on a phone" loading="lazy"><img class="phone low" src="shots/order-code.webp" width="600" height="1200" alt="Order code 001 after a test payment, with the order status" loading="lazy"><span class="qr"><svg viewBox="0 0 29 29" role="img" aria-label="QR code that opens the Scan &amp; Order demo"><circle cx="0.5" cy="0.5" r="0.5"/><circle cx="1.5" cy="0.5" r="0.5"/><circle cx="2.5" cy="0.5" r="0.5"/><circle cx="3.5" cy="0.5" r="0.5"/><circle cx="4.5" cy="0.5" r="0.5"/><circle cx="5.5" cy="0.5" r="0.5"/><circle cx="6.5" cy="0.5" r="0.5"/><circle cx="8.5" cy="0.5" r="0.5"/><circle cx="9.5" cy="0.5" r="0.5"/><circle cx="10.5" cy="0.5" r="0.5"/><circle cx="11.5" cy="0.5" r="0.5"/><circle cx="13.5" cy="0.5" r="0.5"/><circle cx="17.5" cy="0.5" r="0.5"/><circle cx="18.5" cy="0.5" r="0.5"/><circle cx="19.5" cy="0.5" r="0.5"/><circle cx="22.5" cy="0.5" r="0.5"/><circle cx="23.5" cy="0.5" r="0.5"/><circle cx="24.5" cy="0.5" r="0.5"/><circle cx="25.5" cy="0.5" r="0.5"/><circle cx="26.5" cy="0.5" r="0.5"/><circle cx="27.5" cy="0.5" r="0.5"/><circle cx="28.5" cy="0.5" r="0.5"/><circle cx="0.5" cy="1.5" r="0.5"/><circle cx="6.5" cy="1.5" r="0.5"/><circle cx="8.5" cy="1.5" r="0.5"/><circle cx="10.5" cy="1.5" r="0.5"/><circle cx="11.5" cy="1.5" r="0.5"/><circle cx="13.5" cy="1.5" r="0.5"/><circle cx="17.5" cy="1.5" r="0.5"/><circle cx="18.5" cy="1.5" r="0.5"/><circle cx="20.5" cy="1.5" r="0.5"/><circle cx="22.5" cy="1.5" r="0.5"/><circle cx="28.5" cy="1.5" r="0.5"/><circle cx="0.5" cy="2.5" r="0.5"/><circle cx="2.5" cy="2.5" r="0.5"/><circle cx="3.5" cy="2.5" r="0.5"/><circle cx="4.5" cy="2.5" r="0.5"/><circle cx="6.5" cy="2.5" r="0.5"/><circle cx="9.5" cy="2.5" r="0.5"/><circle cx="10.5" cy="2.5" r="0.5"/><circle cx="11.5" cy="2.5" r="0.5"/><circle cx="13.5" cy="2.5" r="0.5"/><circle cx="15.5" cy="2.5" r="0.5"/><circle cx="16.5" cy="2.5" r="0.5"/><circle cx="18.5" cy="2.5" r="0.5"/><circle cx="22.5" cy="2.5" r="0.5"/><circle cx="24.5" cy="2.5" r="0.5"/><circle cx="25.5" cy="2.5" r="0.5"/><circle cx="26.5" cy="2.5" r="0.5"/><circle cx="28.5" cy="2.5" r="0.5"/><circle cx="0.5" cy="3.5" r="0.5"/><circle cx="2.5" cy="3.5" r="0.5"/><circle cx="3.5" cy="3.5" r="0.5"/><circle cx="4.5" cy="3.5" r="0.5"/><circle cx="6.5" cy="3.5" r="0.5"/><circle cx="8.5" cy="3.5" r="0.5"/><circle cx="13.5" cy="3.5" r="0.5"/><circle cx="14.5" cy="3.5" r="0.5"/><circle cx="15.5" cy="3.5" r="0.5"/><circle cx="16.5" cy="3.5" r="0.5"/><circle cx="17.5" cy="3.5" r="0.5"/><circle cx="20.5" cy="3.5" r="0.5"/><circle cx="22.5" cy="3.5" r="0.5"/><circle cx="24.5" cy="3.5" r="0.5"/><circle cx="25.5" cy="3.5" r="0.5"/><circle cx="26.5" cy="3.5" r="0.5"/><circle cx="28.5" cy="3.5" r="0.5"/><circle cx="0.5" cy="4.5" r="0.5"/><circle cx="2.5" cy="4.5" r="0.5"/><circle cx="3.5" cy="4.5" r="0.5"/><circle cx="4.5" cy="4.5" r="0.5"/><circle cx="6.5" cy="4.5" r="0.5"/><circle cx="10.5" cy="4.5" r="0.5"/><circle cx="11.5" cy="4.5" r="0.5"/><circle cx="12.5" cy="4.5" r="0.5"/><circle cx="14.5" cy="4.5" r="0.5"/><circle cx="15.5" cy="4.5" r="0.5"/><circle cx="16.5" cy="4.5" r="0.5"/><circle cx="17.5" cy="4.5" r="0.5"/><circle cx="19.5" cy="4.5" r="0.5"/><circle cx="22.5" cy="4.5" r="0.5"/><circle cx="24.5" cy="4.5" r="0.5"/><circle cx="25.5" cy="4.5" r="0.5"/><circle cx="26.5" cy="4.5" r="0.5"/><circle cx="28.5" cy="4.5" r="0.5"/><circle cx="0.5" cy="5.5" r="0.5"/><circle cx="6.5" cy="5.5" r="0.5"/><circle cx="9.5" cy="5.5" r="0.5"/><circle cx="11.5" cy="5.5" r="0.5"/><circle cx="18.5" cy="5.5" r="0.5"/><circle cx="19.5" cy="5.5" r="0.5"/><circle cx="20.5" cy="5.5" r="0.5"/><circle cx="22.5" cy="5.5" r="0.5"/><circle cx="28.5" cy="5.5" r="0.5"/><circle cx="0.5" cy="6.5" r="0.5"/><circle cx="1.5" cy="6.5" r="0.5"/><circle cx="2.5" cy="6.5" r="0.5"/><circle cx="3.5" cy="6.5" r="0.5"/><circle cx="4.5" cy="6.5" r="0.5"/><circle cx="5.5" cy="6.5" r="0.5"/><circle cx="6.5" cy="6.5" r="0.5"/><circle cx="8.5" cy="6.5" r="0.5"/><circle cx="10.5" cy="6.5" r="0.5"/><circle cx="12.5" cy="6.5" r="0.5"/><circle cx="14.5" cy="6.5" r="0.5"/><circle cx="16.5" cy="6.5" r="0.5"/><circle cx="18.5" cy="6.5" r="0.5"/><circle cx="20.5" cy="6.5" r="0.5"/><circle cx="22.5" cy="6.5" r="0.5"/><circle cx="23.5" cy="6.5" r="0.5"/><circle cx="24.5" cy="6.5" r="0.5"/><circle cx="25.5" cy="6.5" r="0.5"/><circle cx="26.5" cy="6.5" r="0.5"/><circle cx="27.5" cy="6.5" r="0.5"/><circle cx="28.5" cy="6.5" r="0.5"/><circle cx="8.5" cy="7.5" r="0.5"/><circle cx="11.5" cy="7.5" r="0.5"/><circle cx="12.5" cy="7.5" r="0.5"/><circle cx="16.5" cy="7.5" r="0.5"/><circle cx="17.5" cy="7.5" r="0.5"/><circle cx="0.5" cy="8.5" r="0.5"/><circle cx="2.5" cy="8.5" r="0.5"/><circle cx="3.5" cy="8.5" r="0.5"/><circle cx="5.5" cy="8.5" r="0.5"/><circle cx="6.5" cy="8.5" r="0.5"/><circle cx="7.5" cy="8.5" r="0.5"/><circle cx="10.5" cy="8.5" r="0.5"/><circle cx="12.5" cy="8.5" r="0.5"/><circle cx="14.5" cy="8.5" r="0.5"/><circle cx="16.5" cy="8.5" r="0.5"/><circle cx="17.5" cy="8.5" r="0.5"/><circle cx="18.5" cy="8.5" r="0.5"/><circle cx="19.5" cy="8.5" r="0.5"/><circle cx="22.5" cy="8.5" r="0.5"/><circle cx="25.5" cy="8.5" r="0.5"/><circle cx="27.5" cy="8.5" r="0.5"/><circle cx="28.5" cy="8.5" r="0.5"/><circle cx="3.5" cy="9.5" r="0.5"/><circle cx="5.5" cy="9.5" r="0.5"/><circle cx="10.5" cy="9.5" r="0.5"/><circle cx="13.5" cy="9.5" r="0.5"/><circle cx="16.5" cy="9.5" r="0.5"/><circle cx="18.5" cy="9.5" r="0.5"/><circle cx="19.5" cy="9.5" r="0.5"/><circle cx="20.5" cy="9.5" r="0.5"/><circle cx="21.5" cy="9.5" r="0.5"/><circle cx="22.5" cy="9.5" r="0.5"/><circle cx="24.5" cy="9.5" r="0.5"/><circle cx="28.5" cy="9.5" r="0.5"/><circle cx="3.5" cy="10.5" r="0.5"/><circle cx="4.5" cy="10.5" r="0.5"/><circle cx="6.5" cy="10.5" r="0.5"/><circle cx="7.5" cy="10.5" r="0.5"/><circle cx="8.5" cy="10.5" r="0.5"/><circle cx="10.5" cy="10.5" r="0.5"/><circle cx="13.5" cy="10.5" r="0.5"/><circle cx="17.5" cy="10.5" r="0.5"/><circle cx="18.5" cy="10.5" r="0.5"/><circle cx="20.5" cy="10.5" r="0.5"/><circle cx="21.5" cy="10.5" r="0.5"/><circle cx="22.5" cy="10.5" r="0.5"/><circle cx="23.5" cy="10.5" r="0.5"/><circle cx="24.5" cy="10.5" r="0.5"/><circle cx="26.5" cy="10.5" r="0.5"/><circle cx="27.5" cy="10.5" r="0.5"/><circle cx="0.5" cy="11.5" r="0.5"/><circle cx="8.5" cy="11.5" r="0.5"/><circle cx="9.5" cy="11.5" r="0.5"/><circle cx="12.5" cy="11.5" r="0.5"/><circle cx="13.5" cy="11.5" r="0.5"/><circle cx="14.5" cy="11.5" r="0.5"/><circle cx="18.5" cy="11.5" r="0.5"/><circle cx="19.5" cy="11.5" r="0.5"/><circle cx="20.5" cy="11.5" r="0.5"/><circle cx="21.5" cy="11.5" r="0.5"/><circle cx="22.5" cy="11.5" r="0.5"/><circle cx="23.5" cy="11.5" r="0.5"/><circle cx="24.5" cy="11.5" r="0.5"/><circle cx="28.5" cy="11.5" r="0.5"/><circle cx="0.5" cy="12.5" r="0.5"/><circle cx="1.5" cy="12.5" r="0.5"/><circle cx="2.5" cy="12.5" r="0.5"/><circle cx="4.5" cy="12.5" r="0.5"/><circle cx="5.5" cy="12.5" r="0.5"/><circle cx="6.5" cy="12.5" r="0.5"/><circle cx="9.5" cy="12.5" r="0.5"/><circle cx="10.5" cy="12.5" r="0.5"/><circle cx="11.5" cy="12.5" r="0.5"/><circle cx="13.5" cy="12.5" r="0.5"/><circle cx="14.5" cy="12.5" r="0.5"/><circle cx="15.5" cy="12.5" r="0.5"/><circle cx="17.5" cy="12.5" r="0.5"/><circle cx="25.5" cy="12.5" r="0.5"/><circle cx="26.5" cy="12.5" r="0.5"/><circle cx="0.5" cy="13.5" r="0.5"/><circle cx="1.5" cy="13.5" r="0.5"/><circle cx="2.5" cy="13.5" r="0.5"/><circle cx="4.5" cy="13.5" r="0.5"/><circle cx="7.5" cy="13.5" r="0.5"/><circle cx="8.5" cy="13.5" r="0.5"/><circle cx="12.5" cy="13.5" r="0.5"/><circle cx="13.5" cy="13.5" r="0.5"/><circle cx="14.5" cy="13.5" r="0.5"/><circle cx="15.5" cy="13.5" r="0.5"/><circle cx="16.5" cy="13.5" r="0.5"/><circle cx="19.5" cy="13.5" r="0.5"/><circle cx="22.5" cy="13.5" r="0.5"/><circle cx="26.5" cy="13.5" r="0.5"/><circle cx="27.5" cy="13.5" r="0.5"/><circle cx="28.5" cy="13.5" r="0.5"/><circle cx="2.5" cy="14.5" r="0.5"/><circle cx="3.5" cy="14.5" r="0.5"/><circle cx="4.5" cy="14.5" r="0.5"/><circle cx="6.5" cy="14.5" r="0.5"/><circle cx="7.5" cy="14.5" r="0.5"/><circle cx="11.5" cy="14.5" r="0.5"/><circle cx="12.5" cy="14.5" r="0.5"/><circle cx="13.5" cy="14.5" r="0.5"/><circle cx="14.5" cy="14.5" r="0.5"/><circle cx="16.5" cy="14.5" r="0.5"/><circle cx="18.5" cy="14.5" r="0.5"/><circle cx="19.5" cy="14.5" r="0.5"/><circle cx="22.5" cy="14.5" r="0.5"/><circle cx="23.5" cy="14.5" r="0.5"/><circle cx="26.5" cy="14.5" r="0.5"/><circle cx="27.5" cy="14.5" r="0.5"/><circle cx="28.5" cy="14.5" r="0.5"/><circle cx="1.5" cy="15.5" r="0.5"/><circle cx="2.5" cy="15.5" r="0.5"/><circle cx="4.5" cy="15.5" r="0.5"/><circle cx="5.5" cy="15.5" r="0.5"/><circle cx="8.5" cy="15.5" r="0.5"/><circle cx="14.5" cy="15.5" r="0.5"/><circle cx="16.5" cy="15.5" r="0.5"/><circle cx="19.5" cy="15.5" r="0.5"/><circle cx="24.5" cy="15.5" r="0.5"/><circle cx="27.5" cy="15.5" r="0.5"/><circle cx="0.5" cy="16.5" r="0.5"/><circle cx="3.5" cy="16.5" r="0.5"/><circle cx="4.5" cy="16.5" r="0.5"/><circle cx="6.5" cy="16.5" r="0.5"/><circle cx="9.5" cy="16.5" r="0.5"/><circle cx="10.5" cy="16.5" r="0.5"/><circle cx="12.5" cy="16.5" r="0.5"/><circle cx="13.5" cy="16.5" r="0.5"/><circle cx="14.5" cy="16.5" r="0.5"/><circle cx="15.5" cy="16.5" r="0.5"/><circle cx="18.5" cy="16.5" r="0.5"/><circle cx="21.5" cy="16.5" r="0.5"/><circle cx="23.5" cy="16.5" r="0.5"/><circle cx="24.5" cy="16.5" r="0.5"/><circle cx="25.5" cy="16.5" r="0.5"/><circle cx="27.5" cy="16.5" r="0.5"/><circle cx="1.5" cy="17.5" r="0.5"/><circle cx="3.5" cy="17.5" r="0.5"/><circle cx="5.5" cy="17.5" r="0.5"/><circle cx="9.5" cy="17.5" r="0.5"/><circle cx="11.5" cy="17.5" r="0.5"/><circle cx="12.5" cy="17.5" r="0.5"/><circle cx="15.5" cy="17.5" r="0.5"/><circle cx="17.5" cy="17.5" r="0.5"/><circle cx="20.5" cy="17.5" r="0.5"/><circle cx="23.5" cy="17.5" r="0.5"/><circle cx="25.5" cy="17.5" r="0.5"/><circle cx="26.5" cy="17.5" r="0.5"/><circle cx="27.5" cy="17.5" r="0.5"/><circle cx="0.5" cy="18.5" r="0.5"/><circle cx="2.5" cy="18.5" r="0.5"/><circle cx="4.5" cy="18.5" r="0.5"/><circle cx="5.5" cy="18.5" r="0.5"/><circle cx="6.5" cy="18.5" r="0.5"/><circle cx="7.5" cy="18.5" r="0.5"/><circle cx="9.5" cy="18.5" r="0.5"/><circle cx="11.5" cy="18.5" r="0.5"/><circle cx="13.5" cy="18.5" r="0.5"/><circle cx="14.5" cy="18.5" r="0.5"/><circle cx="15.5" cy="18.5" r="0.5"/><circle cx="16.5" cy="18.5" r="0.5"/><circle cx="17.5" cy="18.5" r="0.5"/><circle cx="20.5" cy="18.5" r="0.5"/><circle cx="22.5" cy="18.5" r="0.5"/><circle cx="23.5" cy="18.5" r="0.5"/><circle cx="26.5" cy="18.5" r="0.5"/><circle cx="2.5" cy="19.5" r="0.5"/><circle cx="3.5" cy="19.5" r="0.5"/><circle cx="4.5" cy="19.5" r="0.5"/><circle cx="5.5" cy="19.5" r="0.5"/><circle cx="9.5" cy="19.5" r="0.5"/><circle cx="16.5" cy="19.5" r="0.5"/><circle cx="17.5" cy="19.5" r="0.5"/><circle cx="18.5" cy="19.5" r="0.5"/><circle cx="19.5" cy="19.5" r="0.5"/><circle cx="22.5" cy="19.5" r="0.5"/><circle cx="23.5" cy="19.5" r="0.5"/><circle cx="26.5" cy="19.5" r="0.5"/><circle cx="1.5" cy="20.5" r="0.5"/><circle cx="2.5" cy="20.5" r="0.5"/><circle cx="5.5" cy="20.5" r="0.5"/><circle cx="6.5" cy="20.5" r="0.5"/><circle cx="8.5" cy="20.5" r="0.5"/><circle cx="10.5" cy="20.5" r="0.5"/><circle cx="11.5" cy="20.5" r="0.5"/><circle cx="12.5" cy="20.5" r="0.5"/><circle cx="13.5" cy="20.5" r="0.5"/><circle cx="16.5" cy="20.5" r="0.5"/><circle cx="17.5" cy="20.5" r="0.5"/><circle cx="20.5" cy="20.5" r="0.5"/><circle cx="21.5" cy="20.5" r="0.5"/><circle cx="22.5" cy="20.5" r="0.5"/><circle cx="23.5" cy="20.5" r="0.5"/><circle cx="24.5" cy="20.5" r="0.5"/><circle cx="25.5" cy="20.5" r="0.5"/><circle cx="26.5" cy="20.5" r="0.5"/><circle cx="8.5" cy="21.5" r="0.5"/><circle cx="9.5" cy="21.5" r="0.5"/><circle cx="10.5" cy="21.5" r="0.5"/><circle cx="12.5" cy="21.5" r="0.5"/><circle cx="13.5" cy="21.5" r="0.5"/><circle cx="16.5" cy="21.5" r="0.5"/><circle cx="17.5" cy="21.5" r="0.5"/><circle cx="18.5" cy="21.5" r="0.5"/><circle cx="20.5" cy="21.5" r="0.5"/><circle cx="24.5" cy="21.5" r="0.5"/><circle cx="25.5" cy="21.5" r="0.5"/><circle cx="26.5" cy="21.5" r="0.5"/><circle cx="27.5" cy="21.5" r="0.5"/><circle cx="28.5" cy="21.5" r="0.5"/><circle cx="0.5" cy="22.5" r="0.5"/><circle cx="1.5" cy="22.5" r="0.5"/><circle cx="2.5" cy="22.5" r="0.5"/><circle cx="3.5" cy="22.5" r="0.5"/><circle cx="4.5" cy="22.5" r="0.5"/><circle cx="5.5" cy="22.5" r="0.5"/><circle cx="6.5" cy="22.5" r="0.5"/><circle cx="8.5" cy="22.5" r="0.5"/><circle cx="10.5" cy="22.5" r="0.5"/><circle cx="13.5" cy="22.5" r="0.5"/><circle cx="18.5" cy="22.5" r="0.5"/><circle cx="19.5" cy="22.5" r="0.5"/><circle cx="20.5" cy="22.5" r="0.5"/><circle cx="22.5" cy="22.5" r="0.5"/><circle cx="24.5" cy="22.5" r="0.5"/><circle cx="25.5" cy="22.5" r="0.5"/><circle cx="27.5" cy="22.5" r="0.5"/><circle cx="0.5" cy="23.5" r="0.5"/><circle cx="6.5" cy="23.5" r="0.5"/><circle cx="8.5" cy="23.5" r="0.5"/><circle cx="9.5" cy="23.5" r="0.5"/><circle cx="10.5" cy="23.5" r="0.5"/><circle cx="11.5" cy="23.5" r="0.5"/><circle cx="15.5" cy="23.5" r="0.5"/><circle cx="16.5" cy="23.5" r="0.5"/><circle cx="20.5" cy="23.5" r="0.5"/><circle cx="24.5" cy="23.5" r="0.5"/><circle cx="25.5" cy="23.5" r="0.5"/><circle cx="27.5" cy="23.5" r="0.5"/><circle cx="28.5" cy="23.5" r="0.5"/><circle cx="0.5" cy="24.5" r="0.5"/><circle cx="2.5" cy="24.5" r="0.5"/><circle cx="3.5" cy="24.5" r="0.5"/><circle cx="4.5" cy="24.5" r="0.5"/><circle cx="6.5" cy="24.5" r="0.5"/><circle cx="9.5" cy="24.5" r="0.5"/><circle cx="10.5" cy="24.5" r="0.5"/><circle cx="14.5" cy="24.5" r="0.5"/><circle cx="15.5" cy="24.5" r="0.5"/><circle cx="16.5" cy="24.5" r="0.5"/><circle cx="17.5" cy="24.5" r="0.5"/><circle cx="20.5" cy="24.5" r="0.5"/><circle cx="21.5" cy="24.5" r="0.5"/><circle cx="22.5" cy="24.5" r="0.5"/><circle cx="23.5" cy="24.5" r="0.5"/><circle cx="24.5" cy="24.5" r="0.5"/><circle cx="26.5" cy="24.5" r="0.5"/><circle cx="27.5" cy="24.5" r="0.5"/><circle cx="28.5" cy="24.5" r="0.5"/><circle cx="0.5" cy="25.5" r="0.5"/><circle cx="2.5" cy="25.5" r="0.5"/><circle cx="3.5" cy="25.5" r="0.5"/><circle cx="4.5" cy="25.5" r="0.5"/><circle cx="6.5" cy="25.5" r="0.5"/><circle cx="8.5" cy="25.5" r="0.5"/><circle cx="9.5" cy="25.5" r="0.5"/><circle cx="12.5" cy="25.5" r="0.5"/><circle cx="14.5" cy="25.5" r="0.5"/><circle cx="15.5" cy="25.5" r="0.5"/><circle cx="16.5" cy="25.5" r="0.5"/><circle cx="19.5" cy="25.5" r="0.5"/><circle cx="20.5" cy="25.5" r="0.5"/><circle cx="21.5" cy="25.5" r="0.5"/><circle cx="23.5" cy="25.5" r="0.5"/><circle cx="24.5" cy="25.5" r="0.5"/><circle cx="25.5" cy="25.5" r="0.5"/><circle cx="28.5" cy="25.5" r="0.5"/><circle cx="0.5" cy="26.5" r="0.5"/><circle cx="2.5" cy="26.5" r="0.5"/><circle cx="3.5" cy="26.5" r="0.5"/><circle cx="4.5" cy="26.5" r="0.5"/><circle cx="6.5" cy="26.5" r="0.5"/><circle cx="8.5" cy="26.5" r="0.5"/><circle cx="9.5" cy="26.5" r="0.5"/><circle cx="10.5" cy="26.5" r="0.5"/><circle cx="12.5" cy="26.5" r="0.5"/><circle cx="13.5" cy="26.5" r="0.5"/><circle cx="14.5" cy="26.5" r="0.5"/><circle cx="16.5" cy="26.5" r="0.5"/><circle cx="17.5" cy="26.5" r="0.5"/><circle cx="18.5" cy="26.5" r="0.5"/><circle cx="20.5" cy="26.5" r="0.5"/><circle cx="23.5" cy="26.5" r="0.5"/><circle cx="26.5" cy="26.5" r="0.5"/><circle cx="28.5" cy="26.5" r="0.5"/><circle cx="0.5" cy="27.5" r="0.5"/><circle cx="6.5" cy="27.5" r="0.5"/><circle cx="9.5" cy="27.5" r="0.5"/><circle cx="10.5" cy="27.5" r="0.5"/><circle cx="13.5" cy="27.5" r="0.5"/><circle cx="16.5" cy="27.5" r="0.5"/><circle cx="20.5" cy="27.5" r="0.5"/><circle cx="23.5" cy="27.5" r="0.5"/><circle cx="25.5" cy="27.5" r="0.5"/><circle cx="27.5" cy="27.5" r="0.5"/><circle cx="0.5" cy="28.5" r="0.5"/><circle cx="1.5" cy="28.5" r="0.5"/><circle cx="2.5" cy="28.5" r="0.5"/><circle cx="3.5" cy="28.5" r="0.5"/><circle cx="4.5" cy="28.5" r="0.5"/><circle cx="5.5" cy="28.5" r="0.5"/><circle cx="6.5" cy="28.5" r="0.5"/><circle cx="8.5" cy="28.5" r="0.5"/><circle cx="9.5" cy="28.5" r="0.5"/><circle cx="11.5" cy="28.5" r="0.5"/><circle cx="12.5" cy="28.5" r="0.5"/><circle cx="13.5" cy="28.5" r="0.5"/><circle cx="15.5" cy="28.5" r="0.5"/><circle cx="18.5" cy="28.5" r="0.5"/><circle cx="20.5" cy="28.5" r="0.5"/><circle cx="23.5" cy="28.5" r="0.5"/><circle cx="25.5" cy="28.5" r="0.5"/><circle cx="27.5" cy="28.5" r="0.5"/></svg></span></div>
-        <h3>Scan &amp; Order</h3>
-        <p>Cinema snacks without the interval queue. Scan a code, pay from your seat and collect at the counter when your number comes up.</p>
-        <p><span class="qr-note">The QR code here works, so point your phone at it. </span>The demo uses test payments and can take a minute to wake up.</p>
-        <p class="stack">Built with Node.js, SQLite, JavaScript and Razorpay.</p>
-        <div class="links"><a href="https://scan-and-order-demo.onrender.com/">Open the demo</a> <a href="https://github.com/Rajesh-2607/OrderBooking">View the code</a></div>
-      </article>
-      </div>
+  <section class="hero" id="home" data-role="ai">
+    <div class="word" aria-hidden="true">
+      <div class="ai"><span style="--i:0">A</span><span style="--i:1">I</span><span style="--i:2">&nbsp;</span><span style="--i:3">E</span><span style="--i:4">N</span><span style="--i:5">G</span><span style="--i:6">I</span><span style="--i:7">N</span><span style="--i:8">E</span><span style="--i:9">E</span><span style="--i:10">R</span></div>
+      <div class="dev"><span style="--i:0">D</span><span style="--i:1">E</span><span style="--i:2">V</span><span style="--i:3">E</span><span style="--i:4">L</span><span style="--i:5">O</span><span style="--i:6">P</span><span style="--i:7">E</span><span style="--i:8">R</span></div>
     </div>
-    <h2 class="more">More projects</h2>
-    <ul class="rows">
+    <div class="photo">
+      <img src="portrait.webp" width="1500" height="1399" alt="Black and white halftone portrait of Rajesh wearing glasses and a dark shirt" fetchpriority="high">
+      <span class="tag t1">Python and FastAPI</span>
+      <span class="tag t2">AI and Data Science student</span>
+      <span class="tag t3">Smart India Hackathon 2026</span>
+    </div>
+    <div class="say">
+      <h1>I build AI systems. <span>I ship the backends too.</span></h1>
+      <p>Rajesh S, Chennai. Open to work.</p>
+      <div class="switch" role="group" aria-label="Choose a role">
+        <button type="button" data-set="ai" aria-pressed="true">AI engineer</button>
+        <button type="button" data-set="dev" aria-pressed="false">Developer</button>
+      </div>
+      <a class="cv" id="cv" href="resume/Rajesh_S_AI_Engineer.pdf" data-ai="resume/Rajesh_S_AI_Engineer.pdf" data-dev="resume/Rajesh_S_Developer.pdf">AI engineer résumé</a>
+    </div>
+    <dl class="stats">
+      <div><dd>3</dd><dt>roles</dt></div>
+      <div><dd>11</dd><dt>projects</dt></div>
+      <div><dd>2</dd><dt>live apps</dt></div>
+    </dl>
+  </section>
+
+  <section class="work" id="work">
+    <div class="cards">
+        <article class="card" id="cocreat">
+          <span class="tab">SaaS for traders</span>
+          <div class="inner">
+            <div class="shot"><img class="desk" src="shots/cocreat-desktop.webp" width="1400" height="902" alt="Cocreat home screen in English with demo sales and stock figures" loading="lazy"><img class="phone" src="shots/cocreat-phone.webp" width="600" height="1200" alt="The same screen in Tamil on a phone" loading="lazy"><span class="badge">English and Tamil</span></div>
+            <div class="about">
+              <h3>Cocreat Business OS</h3>
+              <p>Billing, stock and ledgers for wholesale traders in Chennai’s markets. Each trader’s data is walled off inside the database, and a sale sent twice is recorded once.</p>
+              <p class="dim">FastAPI, PostgreSQL, React, TypeScript</p>
+              <div class="links"><a href="https://cocreat.onrender.com">Open the app</a><a href="https://github.com/Rajesh-2607/Coceat_App">Code</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="resq">
+          <span class="tab">Emergency dispatch</span>
+          <div class="inner">
+            <div class="shot"><img class="phone" src="shots/resq-request.webp" width="600" height="1200" alt="resQ Siren asking what is happening" loading="lazy"><img class="phone" src="shots/resq-location.webp" width="600" height="1200" alt="resQ Siren with the location found and a Send help button" loading="lazy"><span class="badge">SIH 2026</span></div>
+            <div class="about">
+              <h3>resQ Siren</h3>
+              <p>Say what happened and share your location. It picks the nearest free ambulance and hospital, finds the fastest route, and reroutes if the hospital can’t take the patient.</p>
+              <p class="dim">FastAPI, Redis, Socket.IO, PostgreSQL, React</p>
+              <div class="links"><a href="https://github.com/Rajesh-2607/ResQSiren">Code</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="liba">
+          <span class="tab">AI chatbot</span>
+          <div class="inner">
+            <div class="shot"><img class="chat" src="shots/liba-chat.webp" width="700" height="778" alt="LIBA chatbot window greeting a visitor" loading="lazy"><span class="badge">Built for liba.edu</span></div>
+            <div class="about">
+              <h3>LIBA FAQ chatbot</h3>
+              <p>Answers website visitors from the institute’s own content. I built the retrieval behind it: chunking, embeddings, FAISS search and the GPT-4o prompt.</p>
+              <p class="dim">Flask, GPT-4o, FAISS, AWS EC2</p>
+              <div class="links"><a href="https://liba.edu">Visit liba.edu</a><a href="https://github.com/Rajesh-2607/LIBA_WEBSITE_CHATBOT">Code</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="order">
+          <span class="tab">Cinema ordering</span>
+          <div class="inner">
+            <div class="shot"><img class="phone" src="shots/order-menu.webp" width="600" height="1200" alt="Snack menu on a phone" loading="lazy"><img class="phone" src="shots/order-code.webp" width="600" height="1200" alt="Order code 001 after a test payment" loading="lazy"><span class="badge">Live demo</span></div>
+            <div class="about">
+              <h3>Scan &amp; Order</h3>
+              <p>Scan a QR code, pay from your seat and collect snacks at the counter when your number comes up. The demo uses test payments and can take a minute to wake up.</p>
+              <p class="dim">Node.js, SQLite, Razorpay</p>
+              <div class="links"><a href="https://scan-and-order-demo.onrender.com/">Open the demo</a><a href="https://github.com/Rajesh-2607/OrderBooking">Code</a></div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="side">
+      <h2>Selected work</h2>
+      <p>Four products, from first idea to running code.</p>
+      <ul><li><a href="#cocreat">Cocreat Business OS</a></li><li><a href="#resq">resQ Siren</a></li><li><a href="#liba">LIBA FAQ chatbot</a></li><li><a href="#order">Scan &amp; Order</a></li></ul>
+    </div>
+  </section>
+
+  <section class="more" data-part="work">
+    <h2><span>And seven more</span> Smaller builds and experiments.</h2>
+    <ul>
       <li><h3><a href="https://github.com/Rajesh-2607/Fraud_Detection_System">Enterprise Fraud Risk Intelligence Platform</a></h3><p>Scores each transaction from 0 to 100% and explains why in plain language. XGBoost with SHAP, at ROC-AUC 0.973 and PR-AUC 0.819.</p></li>
       <li><h3><a href="https://github.com/Rajesh-2607/AI_TestGen">AI TestGen</a></h3><p>Turns requirement documents into test cases and runnable Selenium or Playwright scripts. Presented at TN-IMPACT @ KIT in March 2026.</p></li>
       <li><h3><a href="https://github.com/Rajesh-2607/Industry_Worker_Safety">Smart CCTV and PPE detection</a></h3><p>Makes a phone into a safety camera that spots missing hardhats, masks and vests, then sends an alert on Telegram or WhatsApp.</p></li>
@@ -106,51 +130,73 @@
     </ul>
   </section>
 
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="jobs">
-      <svg aria-hidden="true"></svg>
-      <canvas id="small-portrait" aria-hidden="true"></canvas>
-      <ul>
-        <li><h3>Full-stack developer</h3><p class="when">Cocreat Business OS, 2026</p><p>Built and deployed the platform end to end: API, database, web app, GST invoices and PDF bills for A4 and thermal printers.</p></li>
-        <li><h3>Backend developer intern</h3><p class="when">Upstride, November 2025 to January 2026</p><p>Built more than 10 REST APIs for machine learning workflows, set up automated testing and deployment, and worked on feature engineering and model evaluation.</p></li>
-        <li><h3>AI chatbot developer</h3><p class="when">Loyola Institute of Business Administration, August to September 2025</p><p>Designed, built and deployed the FAQ chatbot, from the retrieval pipeline to the AWS server.</p></li>
-      </ul>
-    </div>
-    <h2 class="more">Education</h2>
-    <ul class="rows">
-      <li><div><h3>B.Tech, AI and Data Science</h3><p>Loyola College of Engineering and Technology, 2024 to 2028</p></div><p>Hackathons: Smart India Hackathon, Google Gemini, SRM Kattankulathur (IoT). NSS volunteer in school and village outreach.</p></li>
-    </ul>
+  <section class="exp" id="experience">
+    <h2><span>My experience</span> Where I’ve worked, and what I built.</h2>
+    <div class="tabs" role="tablist" aria-label="Jobs"><button type="button" role="tab" id="tab0" aria-controls="job0" aria-selected="true" tabindex="0">Cocreat</button><button type="button" role="tab" id="tab1" aria-controls="job1" aria-selected="false" tabindex="-1">Upstride</button><button type="button" role="tab" id="tab2" aria-controls="job2" aria-selected="false" tabindex="-1">LIBA</button></div>
+      <div class="job" role="tabpanel" id="job0" aria-labelledby="tab0">
+        <dl>
+          <div><dt>Role</dt><dd>Full-stack developer</dd></div>
+          <div><dt>Company</dt><dd>Cocreat Business OS, Chennai</dd></div>
+          <div><dt>When</dt><dd>2026</dd></div>
+          <div><dt>About</dt><dd>Built and deployed the platform end to end: API, database and web app.</dd></div>
+          <div><dt>Main project</dt><dd><b>GST billing.</b> Invoices, returns and cancellations, with PDF bills for A4 and thermal printers.</dd></div>
+        </dl>
+        <img class="round" src="portrait-small.webp" width="400" height="400" alt="">
+        <div class="firm"><span aria-hidden="true">C</span>Cocreat</div>
+        <svg aria-hidden="true"></svg>
+      </div>
+      <div class="job" role="tabpanel" id="job1" aria-labelledby="tab1" hidden>
+        <dl>
+          <div><dt>Role</dt><dd>Backend developer intern</dd></div>
+          <div><dt>Company</dt><dd>Upstride, Chennai</dd></div>
+          <div><dt>When</dt><dd>November 2025 to January 2026</dd></div>
+          <div><dt>About</dt><dd>Set up automated testing and deployment, and worked on feature engineering and model evaluation.</dd></div>
+          <div><dt>Main project</dt><dd><b>ML workflow APIs.</b> More than 10 REST APIs in FastAPI behind the team’s machine learning work.</dd></div>
+        </dl>
+        <img class="round" src="portrait-small.webp" width="400" height="400" alt="">
+        <div class="firm"><span aria-hidden="true">U</span>Upstride</div>
+        <svg aria-hidden="true"></svg>
+      </div>
+      <div class="job" role="tabpanel" id="job2" aria-labelledby="tab2" hidden>
+        <dl>
+          <div><dt>Role</dt><dd>AI chatbot developer</dd></div>
+          <div><dt>Company</dt><dd>Loyola Institute of Business Administration, Chennai</dd></div>
+          <div><dt>When</dt><dd>August to September 2025</dd></div>
+          <div><dt>About</dt><dd>Took the chatbot from first design to a running AWS server.</dd></div>
+          <div><dt>Main project</dt><dd><b>FAQ chatbot.</b> Answers drawn from the institute’s own content with FAISS and GPT-4o.</dd></div>
+        </dl>
+        <img class="round" src="portrait-small.webp" width="400" height="400" alt="">
+        <div class="firm"><span aria-hidden="true">L</span>LIBA</div>
+        <svg aria-hidden="true"></svg>
+      </div>
+    <p class="study"><b>B.Tech, AI and Data Science,</b> Loyola College of Engineering and Technology, 2024 to 2028. Also an NSS volunteer in school and village outreach.</p>
   </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <dl class="rows">
-      <div><dt>Generative AI</dt><dd>GPT-4o, Gemini, LangChain, CrewAI, RAG, FAISS, Sentence-Transformers</dd></div>
-      <div><dt>Machine learning and vision</dt><dd>PyTorch, Scikit-learn, XGBoost, SHAP, YOLOv8, OpenCV, MTCNN, Pandas, NumPy</dd></div>
-      <div><dt>Backend</dt><dd>FastAPI, Flask, SQLAlchemy, Pydantic, REST API design, JWT and OTP sign-in</dd></div>
-      <div><dt>Data stores</dt><dd>PostgreSQL, MongoDB, MySQL, Redis</dd></div>
-      <div><dt>Cloud and delivery</dt><dd>Docker, AWS EC2, Render, Cloudflare Pages, GitHub Actions</dd></div>
-      <div><dt>Frontend and testing</dt><dd>React, TypeScript, Vite, Tailwind, pytest, mypy</dd></div>
-      <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, SQL, Java, C</dd></div>
-    </dl>
+  <section class="kit" id="skills">
+    <h2><span>My toolkit</span> What I build and deploy with.</h2>
+    <div class="ring">
+      <div class="dial" aria-hidden="true"><i style="--a:0deg"></i><i style="--a:15deg"></i><i style="--a:30deg"></i><i style="--a:45deg"></i><i style="--a:60deg"></i><i style="--a:75deg"></i><i style="--a:90deg"></i><i style="--a:105deg"></i><i style="--a:120deg"></i><i style="--a:135deg"></i><i style="--a:150deg"></i><i style="--a:165deg"></i><i style="--a:180deg"></i><i style="--a:195deg"></i><i style="--a:210deg"></i><i style="--a:225deg"></i><i style="--a:240deg"></i><i style="--a:255deg"></i><i style="--a:270deg"></i><i style="--a:285deg"></i><i style="--a:300deg"></i><i style="--a:315deg"></i><i style="--a:330deg"></i><i style="--a:345deg"></i></div>
+      <p>16 tools, from model to server.</p>
+      <ul><li style="--x:86.3%;--y:57.0%">Python</li><li style="--x:89.1%;--y:75.0%">FastAPI</li><li style="--x:70.6%;--y:79.9%">PostgreSQL</li><li style="--x:59.2%;--y:94.1%">Docker</li><li style="--x:42.8%;--y:85.3%">React</li><li style="--x:23.9%;--y:87.4%">TypeScript</li><li style="--x:19.2%;--y:70.0%">AWS EC2</li><li style="--x:3.9%;--y:58.8%">GitHub Actions</li><li style="--x:13.7%;--y:43.0%">Redis</li><li style="--x:10.9%;--y:25.0%">MongoDB</li><li style="--x:29.4%;--y:20.1%">OpenCV</li><li style="--x:40.8%;--y:5.9%">PyTorch</li><li style="--x:57.2%;--y:14.7%">XGBoost</li><li style="--x:76.1%;--y:12.6%">FAISS</li><li style="--x:80.8%;--y:30.0%">LangChain</li><li style="--x:96.1%;--y:41.2%">GPT-4o</li></ul>
+    </div>
+  </section>
+
+  <section class="ask" id="contact">
+    <img class="round" src="portrait-small.webp" width="400" height="400" alt="">
+    <h2>Hiring, or building something? <span>Tell me about it.</span></h2>
+    <div><a class="pill" href="mailto:rajeshsv.182006@gmail.com">Email me</a><a class="pill light" href="https://www.linkedin.com/in/rajeshs0415/">LinkedIn</a></div>
   </section>
   </main>
 
-  <footer id="contact">
-    <h2>Get in touch</h2>
-    <a class="mail" href="mailto:rajeshsv.182006@gmail.com">rajeshsv.182006@gmail.com</a>
-    <ul>
-      <li><a href="https://www.linkedin.com/in/rajeshs0415/">LinkedIn</a></li>
-      <li><a href="https://github.com/Rajesh-2607">GitHub</a></li>
-      <li><a href="tel:+919790934031">+91 97909 34031</a></li>
-      <li><a href="resume/Rajesh_S_AI_Engineer.pdf">AI engineer résumé</a></li>
-      <li><a href="resume/Rajesh_S_Developer.pdf">Developer résumé</a></li>
-    </ul>
-    <div class="name" aria-hidden="true">Rajesh S</div>
+  <footer>
+    <div class="cols">
+      <div><a class="mail" href="mailto:rajeshsv.182006@gmail.com">rajeshsv.182006@gmail.com</a><p>Chennai, India</p></div>
+      <div><h3>Work</h3><ul><li><a href="#cocreat">Cocreat Business OS</a></li><li><a href="#resq">resQ Siren</a></li><li><a href="#liba">LIBA FAQ chatbot</a></li><li><a href="#order">Scan &amp; Order</a></li></ul></div>
+      <div><h3>Elsewhere</h3><ul><li><a href="https://www.linkedin.com/in/rajeshs0415/">LinkedIn</a></li><li><a href="https://github.com/Rajesh-2607">GitHub</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="tel:+919790934031">+91 97909 34031</a></li><li><a href="resume/Rajesh_S_AI_Engineer.pdf">AI engineer résumé</a></li><li><a href="resume/Rajesh_S_Developer.pdf">Developer résumé</a></li></ul></div>
+    </div>
+    <div class="name" aria-hidden="true">RAJESH S</div>
   </footer>
-  <script src="portrait.js" defer></script>
-  <script src="portrait-animation.js" defer></script>
   <script src="page.js" defer></script>
 </body>
 </html>

@@ -8,9 +8,8 @@ Plain HTML, CSS and JavaScript, with no build step. Open it with `python -m http
 |---|---|
 | `index.html` | All the content |
 | `style.css` | Black and white styles |
-| `portrait.js` | The portrait and headline as dots, with no photo |
-| `portrait-animation.js` | Opening animation and the AI engineer / Developer switch |
-| `page.js` | Work list that follows the scroll, dotted lines in Experience |
+| `page.js` | Role switch, phone menu, work list, experience tabs |
+| `portrait.webp`, `portrait-small.webp` | Halftone portrait |
 | `shots/` | Black and white screenshots of the projects, taken with demo data |
 | `resume/` | AI engineer and developer résumés |
-| `fonts/` | Doto and Hanken Grotesk, both under the SIL Open Font License |
+| `fonts/` | Hanken Grotesk, under the SIL Open Font License |
