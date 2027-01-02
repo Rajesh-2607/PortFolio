@@ -1,675 +1,490 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rajesh S | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rajesh S, AI engineer and backend developer</title>
+  <meta name="description" content="Rajesh S is an AI engineer and backend developer in Chennai. See Cocreat, resQ Siren, the LIBA chatbot, Scan &amp; Order and eleven more projects.">
+  <meta name="theme-color" content="#04060c">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Rajesh S, AI engineer and backend developer">
+  <meta property="og:description" content="Rajesh S is an AI engineer and backend developer in Chennai. See Cocreat, resQ Siren, the LIBA chatbot, Scan &amp; Order and eleven more projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rajesh-2607.github.io/PortFolio/">
+  <meta property="og:image" content="https://rajesh-2607.github.io/PortFolio/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.className = 'js'</script>
 </head>
-
 <body>
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-    <div class="cursor-dot"></div>
+  <!-- Icons: Lucide (ISC License, copyright Lucide Icons and Contributors), except LinkedIn and GitHub -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></symbol><symbol id="i-github" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></symbol><symbol id="i-qr-code" viewBox="0 0 24 24"><rect width="5" height="5" x="3" y="3" rx="1" /> <rect width="5" height="5" x="16" y="3" rx="1" /> <rect width="5" height="5" x="3" y="16" rx="1" /> <path d="M21 16h-3a2 2 0 0 0-2 2v3" /> <path d="M21 21v.01" /> <path d="M12 7v3a2 2 0 0 1-2 2H7" /> <path d="M3 12h.01" /> <path d="M12 3h.01" /> <path d="M12 16v.01" /> <path d="M16 12h1" /> <path d="M21 12v.01" /> <path d="M12 21v-1" /></symbol><symbol id="i-bot-message-square" viewBox="0 0 24 24"><path d="M12 6V2H8" /> <path d="M15 11v2" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z" /> <path d="M9 11v2" /></symbol><symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 1 1 10 0v6" /> <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" /> <path d="M21 12h1" /> <path d="M18.5 4.5 18 5" /> <path d="M2 12h1" /> <path d="M12 2v1" /> <path d="m4.929 4.929.707.707" /> <path d="M12 12v6" /></symbol><symbol id="i-receipt-indian-rupee" viewBox="0 0 24 24"><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /> <path d="M8 11h8" /> <path d="M8 7h8" /> <path d="M9 7a4 4 0 0 1 0 8H8l3 2" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /></symbol><symbol id="i-undo-2" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5" /> <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-workflow" viewBox="0 0 24 24"><rect width="8" height="8" x="3" y="3" rx="2" /> <path d="M7 11v4a2 2 0 0 0 2 2h4" /> <rect width="8" height="8" x="13" y="13" rx="2" /></symbol><symbol id="i-code-xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol><symbol id="i-shield-alert" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="M12 8v4" /> <path d="M12 16h.01" /></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></symbol><symbol id="i-cctv" viewBox="0 0 24 24"><path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97" /> <path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z" /> <path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15" /> <path d="M2 21v-4" /> <path d="M7 9h.01" /></symbol><symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /> <path d="M7 2v20" /> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" /></symbol><symbol id="i-notebook-pen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /> <path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></symbol><symbol id="i-scan-face" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M8 14s1.5 2 4 2 4-2 4-2" /> <path d="M9 9h.01" /> <path d="M15 9h.01" /></symbol><symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1" /> <rect x="2" y="16" width="6" height="6" rx="1" /> <rect x="9" y="2" width="6" height="6" rx="1" /> <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /> <path d="M12 12V8" /></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /></symbol><symbol id="i-user-search" viewBox="0 0 24 24"><circle cx="10" cy="7" r="4" /> <path d="M10.3 15H7a4 4 0 0 0-4 4v2" /> <circle cx="17" cy="17" r="3" /> <path d="m21 21-1.9-1.9" /></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-school" viewBox="0 0 24 24"><path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M18 4.933V21" /> <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" /> <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" /> <path d="M6 4.933V21" /> <circle cx="12" cy="9" r="2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" /> <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" /> <path d="M8 6v8" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol><symbol id="i-layout-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1" /> <rect width="7" height="7" x="14" y="3" rx="1" /> <rect width="7" height="7" x="14" y="14" rx="1" /> <rect width="7" height="7" x="3" y="14" rx="1" /></symbol><symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /></symbol><symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></symbol><symbol id="i-key-round" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol><symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" /> <rect width="20" height="8" x="2" y="14" rx="2" ry="2" /> <line x1="6" x2="6.01" y1="6" y2="6" /> <line x1="6" x2="6.01" y1="18" y2="18" /></symbol><symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /> <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" /> <rect x="6" y="14" width="12" height="8" rx="1" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" /></symbol><symbol id="i-radio-tower" viewBox="0 0 24 24"><path d="M4.9 16.1C1 12.2 1 5.8 4.9 1.9" /> <path d="M7.8 4.7a6.14 6.14 0 0 0-.8 7.5" /> <circle cx="12" cy="9" r="2" /> <path d="M16.2 4.8c2 2 2.26 5.11.8 7.47" /> <path d="M19.1 1.9a9.96 9.96 0 0 1 0 14.1" /> <path d="M9.5 18h5" /> <path d="m8 22 4-11 4 11" /></symbol><symbol id="i-hospital" viewBox="0 0 24 24"><path d="M12 7v4" /> <path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M14 9h-4" /> <path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" /> <path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16" /></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol><symbol id="i-binary" viewBox="0 0 24 24"><rect x="14" y="14" width="4" height="6" rx="2" /> <rect x="6" y="4" width="4" height="6" rx="2" /> <path d="M6 20h4" /> <path d="M14 10h4" /> <path d="M6 14h2v6" /> <path d="M14 4h2v6" /></symbol><symbol id="i-file-search" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <circle cx="11.5" cy="14.5" r="2.5" /> <path d="M13.3 16.3 15 18" /></symbol><symbol id="i-message-circle-check" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="i-credit-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2" /> <line x1="2" x2="22" y1="10" y2="10" /> <path d="M6 14h2" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-chef-hat" viewBox="0 0 24 24"><path d="M10 11v5" /> <path d="M14 11v5" /> <path d="M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 0 1 7.52 4.034a1.53 1.53 0 0 0 1.367-.547 4 4 0 0 1 6.225 0 1.53 1.53 0 0 0 1.367.547 4 4 0 0 1 2.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" /> <path d="M6 16h12" /></symbol><symbol id="i-ticket-check" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /> <path d="m9 12 2 2 4-4" /></symbol></svg>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="bar">
+    <a class="logo" href="#top" aria-label="Rajesh S, back to the top">RS</a>
+    <nav class="links" aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+    <details class="cv"><summary>Résumé<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><div><a target="_blank" rel="noopener" href="resume/Rajesh_S_AI_Engineer.pdf"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>AI engineer résumé</a><a target="_blank" rel="noopener" href="resume/Rajesh_S_Developer.pdf"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>Developer résumé</a></div></details>
+  </header>
 
-    <!-- Background -->
-    <div class="bg-container">
-        <div class="mesh-gradient"></div>
-        <div class="grid-dots"></div>
-        <div class="floating-shapes">
-            <div class="shape"></div>
-            <div class="shape"></div>
-            <div class="shape"></div>
+  <main id="top">
+    <section class="hero" aria-labelledby="hi">
+      <div class="hello">
+        <p class="open"><i></i>Open to work</p>
+        <h1 id="hi">Hi, I’m <span>Rajesh S</span></h1>
+        <p class="role">AI engineer and backend developer</p>
+        <p class="about">I’m studying AI and Data Science in Chennai. I like building the whole product: the database, the API, the AI, and the screen someone taps at the end.</p>
+        <div class="btns"><a class="btn main" href="#contact">Let’s talk</a><a class="btn" href="#projects">View projects</a></div>
+      </div>
+      <div class="deck">
+        <div class="wallet" role="group" aria-label="My card and four projects">
+        <article class="pass order" style="--n:0" data-pass="order">
+          <button class="tab" type="button"><svg class="i" aria-hidden="true"><use href="#i-qr-code"/></svg><b>Scan &amp; Order</b><span>Cinema snacks</span></button>
+          <div class="face">
+            <p>Cinema snacks ordered from the seat and collected at the counter, with no interval queue.</p>
+            <div class="peep phone"><img src="shots/order-3.webp" width="824" height="1784" alt="" decoding="async"></div>
+            <a class="btn solid" href="#s-order" data-open="order">How it works</a>
+          </div>
+        </article>
+        <article class="pass liba" style="--n:1" data-pass="liba">
+          <button class="tab" type="button"><svg class="i" aria-hidden="true"><use href="#i-bot-message-square"/></svg><b>LIBA chatbot</b><span>Business school</span></button>
+          <div class="face">
+            <p>A chatbot that answers visitors to a business school’s website, using the school’s own pages.</p>
+            <div class="peep chat"><img src="shots/liba-2.webp" width="900" height="1000" alt="" decoding="async"></div>
+            <a class="btn solid" href="#s-liba" data-open="liba">How it works</a>
+          </div>
+        </article>
+        <article class="pass resq" style="--n:2" data-pass="resq">
+          <button class="tab" type="button"><svg class="i" aria-hidden="true"><use href="#i-siren"/></svg><b>resQ Siren</b><span>Ambulance dispatch</span></button>
+          <div class="face">
+            <p>One request finds the nearest ambulance, the nearest hospital and the fastest road between them.</p>
+            <div class="peep phone"><img src="shots/resq-3.webp" width="824" height="1784" alt="" decoding="async"></div>
+            <a class="btn solid" href="#s-resq" data-open="resq">How it works</a>
+          </div>
+        </article>
+        <article class="pass cocreat" style="--n:3" data-pass="cocreat">
+          <button class="tab" type="button"><svg class="i" aria-hidden="true"><use href="#i-receipt-indian-rupee"/></svg><b>Cocreat</b><span>Wholesale billing</span></button>
+          <div class="face">
+            <p>Billing, stock and accounts for wholesale traders in Chennai’s markets, in Tamil and English.</p>
+            <div class="peep phone"><img src="shots/cocreat-1.webp" width="824" height="1784" alt="" decoding="async"></div>
+            <a class="btn solid" href="#s-cocreat" data-open="cocreat">How it works</a>
+          </div>
+        </article>
+        <article class="pass me" style="--n:4" data-pass="me">
+          <button class="tab" type="button"><i class="rs">RS</i><b>Rajesh S</b><span><svg class="i" aria-hidden="true"><use href="#i-map-pin"/></svg>Chennai</span></button>
+          <div class="turn">
+            <div class="face front">
+              <div class="who"><span><img src="photo.jpeg" width="1024" height="1024" alt="Rajesh S" fetchpriority="high"></span><p>AI engineer and backend developer</p></div>
+              <dl class="nums"><div><dt>roles</dt><dd>3</dd></div><div><dt>projects</dt><dd>15</dd></div><div><dt>hackathons</dt><dd>4</dd></div></dl>
+              <ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>GPT-4o</li><li>Docker</li></ul>
+              <div class="foot"><button class="btn solid" type="button" data-turn><svg class="i" aria-hidden="true"><use href="#i-qr-code"/></svg>Save contact</button><div class="social"><a href="tel:+919790934031" aria-label="Call Rajesh"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></a><a href="mailto:rajeshsv.182006@gmail.com" aria-label="Email Rajesh"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/rajeshs0415/" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/Rajesh-2607" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a></div></div>
+            </div>
+            <div class="face back" inert>
+              <svg class="qr" viewBox="-3 -3 59 59" shape-rendering="crispEdges" role="img" aria-label="QR code with Rajesh’s contact details"><path fill="#fff" d="M-3-3h59v59h-59z"/><path fill="#04102b" d="M0 0h7v1h-7zM12 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM21 0h2v1h-2zM24 0h1v1h-1zM26 0h2v1h-2zM29 0h7v1h-7zM37 0h6v1h-6zM46 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h5v1h-5zM14 1h1v1h-1zM16 1h3v1h-3zM20 1h3v1h-3zM27 1h1v1h-1zM31 1h3v1h-3zM36 1h8v1h-8zM46 1h1v1h-1zM52 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h3v1h-3zM13 2h4v1h-4zM20 2h1v1h-1zM24 2h1v1h-1zM26 2h1v1h-1zM30 2h1v1h-1zM32 2h3v1h-3zM36 2h4v1h-4zM43 2h1v1h-1zM46 2h1v1h-1zM48 2h3v1h-3zM52 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h2v1h-2zM16 3h2v1h-2zM19 3h1v1h-1zM23 3h2v1h-2zM27 3h1v1h-1zM30 3h2v1h-2zM33 3h1v1h-1zM37 3h2v1h-2zM42 3h1v1h-1zM44 3h1v1h-1zM46 3h1v1h-1zM48 3h3v1h-3zM52 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h6v1h-6zM15 4h2v1h-2zM18 4h1v1h-1zM20 4h1v1h-1zM23 4h8v1h-8zM32 4h7v1h-7zM40 4h3v1h-3zM46 4h1v1h-1zM48 4h3v1h-3zM52 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h4v1h-4zM14 5h1v1h-1zM16 5h4v1h-4zM21 5h4v1h-4zM28 5h1v1h-1zM30 5h2v1h-2zM33 5h1v1h-1zM37 5h1v1h-1zM39 5h2v1h-2zM42 5h1v1h-1zM46 5h1v1h-1zM52 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM36 6h1v1h-1zM38 6h1v1h-1zM40 6h1v1h-1zM42 6h1v1h-1zM44 6h1v1h-1zM46 6h7v1h-7zM9 7h1v1h-1zM12 7h1v1h-1zM14 7h2v1h-2zM19 7h2v1h-2zM22 7h3v1h-3zM28 7h1v1h-1zM31 7h1v1h-1zM33 7h1v1h-1zM35 7h5v1h-5zM41 7h1v1h-1zM43 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM9 8h2v1h-2zM12 8h3v1h-3zM16 8h1v1h-1zM19 8h1v1h-1zM22 8h13v1h-13zM36 8h1v1h-1zM38 8h7v1h-7zM48 8h1v1h-1zM51 8h1v1h-1zM0 9h2v1h-2zM5 9h1v1h-1zM11 9h2v1h-2zM17 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM24 9h2v1h-2zM28 9h1v1h-1zM32 9h1v1h-1zM35 9h3v1h-3zM45 9h1v1h-1zM47 9h5v1h-5zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM10 10h2v1h-2zM13 10h2v1h-2zM19 10h2v1h-2zM22 10h1v1h-1zM24 10h2v1h-2zM28 10h2v1h-2zM32 10h1v1h-1zM39 10h1v1h-1zM41 10h2v1h-2zM45 10h1v1h-1zM47 10h1v1h-1zM49 10h1v1h-1zM51 10h2v1h-2zM0 11h2v1h-2zM4 11h1v1h-1zM9 11h1v1h-1zM11 11h2v1h-2zM15 11h1v1h-1zM20 11h2v1h-2zM25 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM31 11h2v1h-2zM34 11h4v1h-4zM39 11h3v1h-3zM43 11h7v1h-7zM51 11h2v1h-2zM0 12h1v1h-1zM2 12h7v1h-7zM13 12h4v1h-4zM19 12h4v1h-4zM25 12h1v1h-1zM29 12h5v1h-5zM35 12h6v1h-6zM43 12h1v1h-1zM48 12h2v1h-2zM52 12h1v1h-1zM0 13h1v1h-1zM2 13h1v1h-1zM8 13h5v1h-5zM15 13h1v1h-1zM18 13h1v1h-1zM20 13h3v1h-3zM27 13h1v1h-1zM31 13h3v1h-3zM35 13h2v1h-2zM40 13h1v1h-1zM43 13h1v1h-1zM48 13h1v1h-1zM51 13h2v1h-2zM0 14h1v1h-1zM6 14h2v1h-2zM11 14h1v1h-1zM14 14h2v1h-2zM17 14h2v1h-2zM20 14h3v1h-3zM25 14h6v1h-6zM36 14h1v1h-1zM38 14h1v1h-1zM40 14h1v1h-1zM43 14h1v1h-1zM46 14h2v1h-2zM49 14h1v1h-1zM51 14h2v1h-2zM0 15h1v1h-1zM3 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM10 15h1v1h-1zM12 15h1v1h-1zM18 15h1v1h-1zM22 15h2v1h-2zM28 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM34 15h1v1h-1zM41 15h1v1h-1zM43 15h1v1h-1zM45 15h1v1h-1zM47 15h3v1h-3zM1 16h2v1h-2zM6 16h1v1h-1zM8 16h4v1h-4zM13 16h1v1h-1zM16 16h2v1h-2zM20 16h3v1h-3zM26 16h1v1h-1zM28 16h5v1h-5zM35 16h2v1h-2zM38 16h8v1h-8zM47 16h3v1h-3zM51 16h2v1h-2zM0 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM11 17h2v1h-2zM15 17h1v1h-1zM17 17h2v1h-2zM20 17h6v1h-6zM29 17h1v1h-1zM31 17h1v1h-1zM35 17h2v1h-2zM39 17h3v1h-3zM45 17h1v1h-1zM48 17h5v1h-5zM4 18h1v1h-1zM6 18h1v1h-1zM13 18h3v1h-3zM18 18h1v1h-1zM20 18h2v1h-2zM27 18h2v1h-2zM30 18h1v1h-1zM34 18h1v1h-1zM37 18h1v1h-1zM42 18h1v1h-1zM45 18h1v1h-1zM48 18h5v1h-5zM1 19h1v1h-1zM3 19h3v1h-3zM7 19h1v1h-1zM9 19h2v1h-2zM14 19h1v1h-1zM16 19h2v1h-2zM21 19h2v1h-2zM25 19h1v1h-1zM27 19h3v1h-3zM34 19h2v1h-2zM38 19h3v1h-3zM43 19h2v1h-2zM46 19h1v1h-1zM48 19h1v1h-1zM0 20h1v1h-1zM6 20h1v1h-1zM9 20h3v1h-3zM14 20h1v1h-1zM19 20h1v1h-1zM21 20h1v1h-1zM23 20h3v1h-3zM30 20h3v1h-3zM35 20h3v1h-3zM39 20h4v1h-4zM44 20h2v1h-2zM48 20h1v1h-1zM52 20h1v1h-1zM4 21h1v1h-1zM7 21h2v1h-2zM11 21h4v1h-4zM16 21h2v1h-2zM19 21h3v1h-3zM23 21h1v1h-1zM27 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM37 21h1v1h-1zM39 21h1v1h-1zM49 21h1v1h-1zM52 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h2v1h-2zM13 22h2v1h-2zM17 22h6v1h-6zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h4v1h-4zM39 22h1v1h-1zM41 22h3v1h-3zM52 22h1v1h-1zM1 23h2v1h-2zM7 23h2v1h-2zM11 23h2v1h-2zM14 23h1v1h-1zM16 23h1v1h-1zM24 23h2v1h-2zM27 23h2v1h-2zM32 23h1v1h-1zM35 23h1v1h-1zM39 23h2v1h-2zM43 23h1v1h-1zM46 23h2v1h-2zM49 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM4 24h6v1h-6zM15 24h8v1h-8zM24 24h5v1h-5zM32 24h9v1h-9zM42 24h7v1h-7zM0 25h2v1h-2zM4 25h1v1h-1zM8 25h1v1h-1zM12 25h2v1h-2zM18 25h2v1h-2zM22 25h1v1h-1zM24 25h1v1h-1zM28 25h2v1h-2zM31 25h2v1h-2zM35 25h2v1h-2zM39 25h2v1h-2zM44 25h1v1h-1zM48 25h1v1h-1zM52 25h1v1h-1zM0 26h1v1h-1zM3 26h2v1h-2zM6 26h1v1h-1zM8 26h2v1h-2zM13 26h2v1h-2zM17 26h2v1h-2zM23 26h2v1h-2zM26 26h1v1h-1zM28 26h1v1h-1zM31 26h1v1h-1zM34 26h1v1h-1zM37 26h2v1h-2zM42 26h3v1h-3zM46 26h1v1h-1zM48 26h3v1h-3zM52 26h1v1h-1zM0 27h2v1h-2zM4 27h1v1h-1zM8 27h1v1h-1zM10 27h3v1h-3zM16 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h1v1h-1zM33 27h2v1h-2zM36 27h2v1h-2zM39 27h1v1h-1zM41 27h1v1h-1zM43 27h2v1h-2zM48 27h1v1h-1zM51 27h1v1h-1zM0 28h2v1h-2zM3 28h6v1h-6zM11 28h1v1h-1zM13 28h2v1h-2zM17 28h1v1h-1zM19 28h2v1h-2zM22 28h1v1h-1zM24 28h6v1h-6zM31 28h2v1h-2zM36 28h1v1h-1zM38 28h3v1h-3zM43 28h6v1h-6zM50 28h1v1h-1zM0 29h2v1h-2zM4 29h1v1h-1zM9 29h2v1h-2zM12 29h3v1h-3zM17 29h4v1h-4zM22 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM31 29h2v1h-2zM36 29h1v1h-1zM44 29h1v1h-1zM46 29h2v1h-2zM49 29h3v1h-3zM2 30h2v1h-2zM5 30h2v1h-2zM8 30h2v1h-2zM12 30h1v1h-1zM15 30h2v1h-2zM19 30h4v1h-4zM25 30h1v1h-1zM27 30h1v1h-1zM31 30h2v1h-2zM36 30h5v1h-5zM42 30h8v1h-8zM51 30h2v1h-2zM2 31h1v1h-1zM5 31h1v1h-1zM9 31h4v1h-4zM14 31h1v1h-1zM16 31h4v1h-4zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h2v1h-2zM34 31h1v1h-1zM36 31h3v1h-3zM40 31h2v1h-2zM43 31h1v1h-1zM48 31h2v1h-2zM52 31h1v1h-1zM0 32h2v1h-2zM4 32h1v1h-1zM6 32h3v1h-3zM11 32h1v1h-1zM13 32h2v1h-2zM16 32h2v1h-2zM21 32h2v1h-2zM25 32h1v1h-1zM27 32h2v1h-2zM31 32h3v1h-3zM35 32h8v1h-8zM48 32h2v1h-2zM0 33h3v1h-3zM5 33h1v1h-1zM12 33h1v1h-1zM14 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM20 33h3v1h-3zM25 33h1v1h-1zM28 33h1v1h-1zM35 33h2v1h-2zM43 33h4v1h-4zM49 33h2v1h-2zM52 33h1v1h-1zM0 34h1v1h-1zM6 34h1v1h-1zM8 34h1v1h-1zM15 34h2v1h-2zM20 34h1v1h-1zM24 34h1v1h-1zM27 34h1v1h-1zM30 34h1v1h-1zM32 34h2v1h-2zM38 34h3v1h-3zM43 34h1v1h-1zM45 34h8v1h-8zM0 35h2v1h-2zM3 35h3v1h-3zM8 35h2v1h-2zM11 35h1v1h-1zM13 35h1v1h-1zM15 35h3v1h-3zM23 35h1v1h-1zM26 35h2v1h-2zM29 35h4v1h-4zM35 35h1v1h-1zM39 35h1v1h-1zM42 35h1v1h-1zM47 35h3v1h-3zM51 35h1v1h-1zM2 36h2v1h-2zM5 36h2v1h-2zM9 36h1v1h-1zM12 36h1v1h-1zM16 36h1v1h-1zM18 36h5v1h-5zM25 36h4v1h-4zM31 36h2v1h-2zM34 36h1v1h-1zM36 36h1v1h-1zM38 36h1v1h-1zM40 36h3v1h-3zM44 36h3v1h-3zM49 36h1v1h-1zM0 37h1v1h-1zM2 37h2v1h-2zM5 37h1v1h-1zM7 37h4v1h-4zM12 37h4v1h-4zM17 37h1v1h-1zM22 37h1v1h-1zM27 37h1v1h-1zM32 37h2v1h-2zM41 37h1v1h-1zM43 37h1v1h-1zM45 37h2v1h-2zM50 37h3v1h-3zM1 38h3v1h-3zM6 38h3v1h-3zM11 38h1v1h-1zM13 38h1v1h-1zM18 38h2v1h-2zM22 38h1v1h-1zM24 38h2v1h-2zM28 38h1v1h-1zM30 38h1v1h-1zM32 38h2v1h-2zM35 38h1v1h-1zM37 38h1v1h-1zM39 38h1v1h-1zM42 38h1v1h-1zM45 38h4v1h-4zM50 38h3v1h-3zM1 39h1v1h-1zM4 39h2v1h-2zM7 39h1v1h-1zM11 39h2v1h-2zM14 39h3v1h-3zM18 39h3v1h-3zM23 39h3v1h-3zM33 39h3v1h-3zM38 39h4v1h-4zM45 39h1v1h-1zM47 39h3v1h-3zM0 40h1v1h-1zM3 40h2v1h-2zM6 40h2v1h-2zM9 40h1v1h-1zM16 40h2v1h-2zM20 40h1v1h-1zM22 40h11v1h-11zM35 40h3v1h-3zM39 40h2v1h-2zM44 40h3v1h-3zM51 40h1v1h-1zM3 41h3v1h-3zM7 41h1v1h-1zM9 41h2v1h-2zM15 41h2v1h-2zM19 41h2v1h-2zM24 41h2v1h-2zM28 41h2v1h-2zM32 41h2v1h-2zM36 41h2v1h-2zM40 41h1v1h-1zM44 41h2v1h-2zM50 41h1v1h-1zM52 41h1v1h-1zM0 42h2v1h-2zM3 42h4v1h-4zM8 42h2v1h-2zM15 42h1v1h-1zM18 42h2v1h-2zM21 42h2v1h-2zM24 42h1v1h-1zM26 42h2v1h-2zM29 42h1v1h-1zM33 42h1v1h-1zM36 42h1v1h-1zM38 42h2v1h-2zM42 42h3v1h-3zM46 42h1v1h-1zM52 42h1v1h-1zM1 43h2v1h-2zM7 43h2v1h-2zM10 43h1v1h-1zM13 43h3v1h-3zM17 43h1v1h-1zM21 43h1v1h-1zM25 43h1v1h-1zM27 43h1v1h-1zM30 43h3v1h-3zM34 43h2v1h-2zM37 43h1v1h-1zM40 43h1v1h-1zM43 43h2v1h-2zM46 43h1v1h-1zM48 43h1v1h-1zM3 44h1v1h-1zM6 44h2v1h-2zM9 44h1v1h-1zM12 44h2v1h-2zM15 44h1v1h-1zM20 44h3v1h-3zM24 44h5v1h-5zM32 44h1v1h-1zM34 44h1v1h-1zM36 44h1v1h-1zM40 44h1v1h-1zM44 44h5v1h-5zM52 44h1v1h-1zM8 45h4v1h-4zM15 45h1v1h-1zM17 45h2v1h-2zM21 45h2v1h-2zM24 45h1v1h-1zM28 45h2v1h-2zM32 45h2v1h-2zM39 45h1v1h-1zM43 45h2v1h-2zM48 45h1v1h-1zM51 45h2v1h-2zM0 46h7v1h-7zM9 46h1v1h-1zM14 46h1v1h-1zM17 46h1v1h-1zM19 46h3v1h-3zM24 46h1v1h-1zM26 46h1v1h-1zM28 46h2v1h-2zM32 46h2v1h-2zM35 46h1v1h-1zM37 46h3v1h-3zM43 46h2v1h-2zM46 46h1v1h-1zM48 46h2v1h-2zM51 46h2v1h-2zM0 47h1v1h-1zM6 47h1v1h-1zM10 47h2v1h-2zM13 47h1v1h-1zM15 47h1v1h-1zM19 47h6v1h-6zM28 47h3v1h-3zM36 47h2v1h-2zM39 47h1v1h-1zM44 47h1v1h-1zM48 47h1v1h-1zM52 47h1v1h-1zM0 48h1v1h-1zM2 48h3v1h-3zM6 48h1v1h-1zM8 48h3v1h-3zM13 48h5v1h-5zM20 48h2v1h-2zM24 48h5v1h-5zM30 48h8v1h-8zM39 48h2v1h-2zM42 48h1v1h-1zM44 48h5v1h-5zM50 48h1v1h-1zM52 48h1v1h-1zM0 49h1v1h-1zM2 49h3v1h-3zM6 49h1v1h-1zM10 49h2v1h-2zM14 49h1v1h-1zM17 49h2v1h-2zM21 49h1v1h-1zM25 49h1v1h-1zM27 49h3v1h-3zM31 49h2v1h-2zM35 49h1v1h-1zM37 49h1v1h-1zM39 49h3v1h-3zM43 49h2v1h-2zM46 49h1v1h-1zM48 49h5v1h-5zM0 50h1v1h-1zM2 50h3v1h-3zM6 50h1v1h-1zM8 50h8v1h-8zM18 50h2v1h-2zM21 50h1v1h-1zM24 50h2v1h-2zM27 50h1v1h-1zM33 50h1v1h-1zM36 50h1v1h-1zM38 50h1v1h-1zM42 50h5v1h-5zM48 50h2v1h-2zM0 51h1v1h-1zM6 51h1v1h-1zM9 51h1v1h-1zM12 51h2v1h-2zM15 51h1v1h-1zM18 51h1v1h-1zM20 51h2v1h-2zM24 51h2v1h-2zM27 51h1v1h-1zM31 51h3v1h-3zM36 51h1v1h-1zM38 51h6v1h-6zM45 51h1v1h-1zM47 51h1v1h-1zM49 51h1v1h-1zM51 51h1v1h-1zM0 52h7v1h-7zM8 52h1v1h-1zM15 52h1v1h-1zM18 52h1v1h-1zM20 52h3v1h-3zM24 52h1v1h-1zM26 52h1v1h-1zM28 52h1v1h-1zM30 52h3v1h-3zM36 52h1v1h-1zM38 52h3v1h-3zM44 52h1v1h-1zM46 52h1v1h-1zM48 52h1v1h-1zM50 52h3v1h-3z"/></svg>
+              <p>Scan with a phone camera to save my number and email.</p>
+              <div class="foot"><a class="btn solid" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3AS%3BRajesh%3B%3B%3B%0D%0AFN%3ARajesh%20S%0D%0ATEL%3BTYPE%3DCELL%3A%2B919790934031%0D%0AEMAIL%3Arajeshsv.182006%40gmail.com%0D%0AURL%3Ahttps%3A//rajesh-2607.github.io/PortFolio/%0D%0AEND%3AVCARD" download="Rajesh S.vcf"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Save on this device</a><button class="btn" type="button" data-turn><svg class="i" aria-hidden="true"><use href="#i-undo-2"/></svg>Back</button></div>
+            </div>
+          </div>
+        </article>
         </div>
-    </div>
+        <p class="hint"><b class="tap">Tap</b><b class="click">Click</b> a card to bring it forward</p>
+      </div>
+    </section>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="logo">RS</div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
+    <section class="wrap" id="projects" aria-labelledby="h-projects">
+      <div class="head"><h2 id="h-projects">Projects</h2><p>Four large ones first, then 11 more. Open any project to read how it works.</p></div>
+      <div class="stack">
+      <span class="mark" id="cocreat"></span>
+      <article class="panel cocreat" style="--i:0" aria-labelledby="cocreat-t">
+        <div class="say">
+          <h3 id="cocreat-t">Cocreat Business OS</h3>
+          <p class="lead">Billing, stock and accounts for wholesale traders in Chennai’s markets, in Tamil and English.</p>
+          <ol class="steps"><li><button type="button" aria-pressed="true"><b>See the whole day</b><span>Sales, stock, crates and who owes what, on one screen.</span></button></li><li><button type="button" aria-pressed="false"><b>Make a bill in a few taps</b><span>GST is worked out while the items go in.</span></button></li><li><button type="button" aria-pressed="false"><b>Save everything together</b><span>One tap records the bill, the stock and the customer’s balance.</span></button></li></ol>
+          <div class="btns"><a class="btn solid" href="#s-cocreat" data-open="cocreat">How it works</a><a class="btn" target="_blank" rel="noopener" href="https://cocreat.onrender.com"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Live app</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Coceat_App"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+        </div>
+        <div class="flow phone"><div class="screen" style="--d:0;--a:0"><img src="shots/cocreat-1.webp" width="824" height="1784" alt="Cocreat home screen in Tamil, showing today’s sales, stock and balances" loading="lazy" decoding="async"></div><div class="screen" style="--d:1;--a:1"><img src="shots/cocreat-2.webp" width="824" height="1784" alt="A bill being made, with items, GST and the total" loading="lazy" decoding="async"></div><div class="screen" style="--d:-1;--a:1"><img src="shots/cocreat-3.webp" width="824" height="1784" alt="The finished bill with its number and payment" loading="lazy" decoding="async"></div></div>
+      </article>
+      <span class="mark" id="resq"></span>
+      <article class="panel resq" style="--i:1" aria-labelledby="resq-t">
+        <div class="say">
+          <h3 id="resq-t">resQ Siren</h3>
+          <p class="lead">One request finds the nearest ambulance, the nearest hospital and the fastest road between them.</p>
+          <ol class="steps"><li><button type="button" aria-pressed="true"><b>Say what’s wrong</b><span>Three choices, from life-threatening to stable. No account, no form.</span></button></li><li><button type="button" aria-pressed="false"><b>Get the nearest help</b><span>A free ambulance and a hospital are chosen, with the route on a map.</span></button></li><li><button type="button" aria-pressed="false"><b>Follow it live</b><span>The ambulance moves on the map and the hospital confirms.</span></button></li></ol>
+          <div class="btns"><a class="btn solid" href="#s-resq" data-open="resq">How it works</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/ResQSiren"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+        </div>
+        <div class="flow phone"><div class="screen" style="--d:0;--a:0"><img src="shots/resq-1.webp" width="824" height="1784" alt="resQ Siren asking what is happening, with three levels of urgency" loading="lazy" decoding="async"></div><div class="screen" style="--d:1;--a:1"><img src="shots/resq-2.webp" width="824" height="1784" alt="A map of Chennai with the route to the chosen hospital" loading="lazy" decoding="async"></div><div class="screen" style="--d:-1;--a:1"><img src="shots/resq-3.webp" width="824" height="1784" alt="The ambulance moving along the route, with the hospital confirmed" loading="lazy" decoding="async"></div></div>
+      </article>
+      <span class="mark" id="liba"></span>
+      <article class="panel liba" style="--i:2" aria-labelledby="liba-t">
+        <div class="say">
+          <h3 id="liba-t">LIBA chatbot</h3>
+          <p class="lead">A chatbot that answers visitors to a business school’s website, using the school’s own pages.</p>
+          <ol class="steps"><li><button type="button" aria-pressed="true"><b>Ask in your own words</b><span>No menus to search. Visitors just type the question.</span></button></li><li><button type="button" aria-pressed="false"><b>Find the right passages</b><span>The ten closest passages are found in the school’s pages.</span></button></li><li><button type="button" aria-pressed="false"><b>Answer from those pages</b><span>GPT-4o writes the reply from what was found.</span></button></li></ol>
+          <div class="btns"><a class="btn solid" href="#s-liba" data-open="liba">How it works</a><a class="btn" target="_blank" rel="noopener" href="https://liba.edu"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Visit liba.edu</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/LIBA_WEBSITE_CHATBOT"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+        </div>
+        <div class="flow chat"><div class="screen" style="--d:0;--a:0"><img src="shots/liba-1.webp" width="900" height="1000" alt="LIBA chat window with the question: When was LIBA founded?" loading="lazy" decoding="async"></div><div class="screen" style="--d:1;--a:1"><img src="shots/liba-2.webp" width="900" height="1000" alt="The chatbot’s answer about when LIBA was founded" loading="lazy" decoding="async"></div><div class="screen" style="--d:-1;--a:1"><img src="shots/liba-3.webp" width="900" height="1000" alt="A second question about the PGDM and its answer" loading="lazy" decoding="async"></div></div>
+      </article>
+      <span class="mark" id="order"></span>
+      <article class="panel order" style="--i:3" aria-labelledby="order-t">
+        <div class="say">
+          <h3 id="order-t">Scan &amp; Order</h3>
+          <p class="lead">Cinema snacks ordered from the seat and collected at the counter, with no interval queue.</p>
+          <ol class="steps"><li><button type="button" aria-pressed="true"><b>Scan and choose</b><span>A QR code in the hall opens the menu. Nothing to install.</span></button></li><li><button type="button" aria-pressed="false"><b>Pay from the seat</b><span>The kitchen sees an order only after the payment is confirmed.</span></button></li><li><button type="button" aria-pressed="false"><b>Collect with a code</b><span>It turns green when the snacks are ready.</span></button></li></ol>
+          <div class="btns"><a class="btn solid" href="#s-order" data-open="order">How it works</a><a class="btn" target="_blank" rel="noopener" href="https://scan-and-order-demo.onrender.com/"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Try the demo</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/OrderBooking"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+        </div>
+        <div class="flow phone"><div class="screen" style="--d:0;--a:0"><img src="shots/order-1.webp" width="824" height="1784" alt="Snack menu with popcorn and a Pepsi added" loading="lazy" decoding="async"></div><div class="screen" style="--d:1;--a:1"><img src="shots/order-2.webp" width="824" height="1784" alt="The cart with a total of 230 rupees and a pay button" loading="lazy" decoding="async"></div><div class="screen" style="--d:-1;--a:1"><img src="shots/order-3.webp" width="824" height="1784" alt="Order code 025, marked ready to collect" loading="lazy" decoding="async"></div></div>
+      </article>
+      </div>
+      <div class="rest">
+        <div class="head"><h2>More projects</h2>
+          <div class="filter" role="group" aria-label="Show"><button type="button" data-tag="" aria-pressed="true">All 11</button><button type="button" data-tag="ai" aria-pressed="false">AI</button><button type="button" data-tag="vision" aria-pressed="false">Vision</button><button type="button" data-tag="web" aria-pressed="false">Web apps</button></div></div>
+        <ul class="grid">
+        <li data-tags="ai"><a class="mini" href="#s-fraud" data-open="fraud"><svg class="i tile" aria-hidden="true"><use href="#i-shield-alert"/></svg><div><h3>Fraud Risk Intelligence Platform</h3><p>Scores a card payment from 0 to 100% and explains the reason.</p></div><ul class="tags"><li>XGBoost</li><li>SHAP</li><li>Streamlit</li></ul></a></li>
+        <li data-tags="ai web"><a class="mini" href="#s-testgen" data-open="testgen"><svg class="i tile" aria-hidden="true"><use href="#i-list-checks"/></svg><div><h3>AI TestGen</h3><p>Reads a requirements document, then drafts the test cases and scripts.</p></div><ul class="tags"><li>Gemini</li><li>FastAPI</li><li>React</li></ul></a></li>
+        <li data-tags="vision"><a class="mini" href="#s-cctv" data-open="cctv"><svg class="i tile" aria-hidden="true"><use href="#i-cctv"/></svg><div><h3>Smart CCTV and PPE detection</h3><p>Turns an ordinary phone into a camera that spots missing safety gear.</p></div><ul class="tags"><li>YOLOv8</li><li>OpenCV</li><li>MongoDB</li></ul></a></li>
+        <li data-tags="web"><a class="mini" href="#s-table" data-open="table"><svg class="i tile" aria-hidden="true"><use href="#i-utensils"/></svg><div><h3>Table Scan &amp; Order</h3><p>Guests order from a QR code on the table and pay at the counter.</p></div><ul class="tags"><li>Node.js</li><li>SQLite</li><li>84 tests</li></ul></a></li>
+        <li data-tags="ai web"><a class="mini" href="#s-notes" data-open="notes"><svg class="i tile" aria-hidden="true"><use href="#i-notebook-pen"/></svg><div><h3>Notes App with RAG</h3><p>Ask a question and get an answer from your own notes.</p></div><ul class="tags"><li>pgvector</li><li>Gemini</li><li>React</li></ul></a></li>
+        <li data-tags="vision"><a class="mini" href="#s-faces" data-open="faces"><svg class="i tile" aria-hidden="true"><use href="#i-scan-face"/></svg><div><h3>Face detection and clustering</h3><p>Sorts a folder of photos by person, without being told who anyone is.</p></div><ul class="tags"><li>PyTorch</li><li>MTCNN</li><li>DBSCAN</li></ul></a></li>
+        <li data-tags="ai"><a class="mini" href="#s-agents" data-open="agents"><svg class="i tile" aria-hidden="true"><use href="#i-network"/></svg><div><h3>Multi-agent transaction checks</h3><p>Three AI agents review bank transactions and report what looks wrong.</p></div><ul class="tags"><li>CrewAI</li><li>FastAPI</li><li>Pydantic</li></ul></a></li>
+        <li data-tags="ai"><a class="mini" href="#s-voice" data-open="voice"><svg class="i tile" aria-hidden="true"><use href="#i-mic"/></svg><div><h3>AI voice interview practice</h3><p>Practise an HR interview out loud and get a score for every answer.</p></div><ul class="tags"><li>FastAPI</li><li>Web Speech API</li></ul></a></li>
+        <li data-tags="ai web"><a class="mini" href="#s-fake" data-open="fake"><svg class="i tile" aria-hidden="true"><use href="#i-user-search"/></svg><div><h3>Fake account detection</h3><p>Estimates whether a social media account is real, and says what looks odd.</p></div><ul class="tags"><li>XGBoost</li><li>FastAPI</li><li>React</li></ul></a></li>
+        <li data-tags="web"><a class="mini" href="#s-coop" data-open="coop"><svg class="i tile" aria-hidden="true"><use href="#i-languages"/></svg><div><h3>Co-operative bank website</h3><p>A public website for a co-operative bank, in English and Tamil.</p></div><ul class="tags"><li>JavaScript</li><li>Security</li><li>Tamil</li></ul></a></li>
+        <li data-tags="web"><a class="mini" href="#s-bank" data-open="bank"><svg class="i tile" aria-hidden="true"><use href="#i-landmark"/></svg><div><h3>Bank management system</h3><p>Deposits, withdrawals and transfers, with an admin who approves new accounts.</p></div><ul class="tags"><li>Flask</li><li>MySQL</li></ul></a></li>
+        <li data-tags="ai vision web"><a class="mini all" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607?tab=repositories"><svg class="i tile" aria-hidden="true"><use href="#i-github"/></svg><div><h3>Everything on GitHub</h3><p>All of my public code, including practice projects and workshops.</p></div></a></li>
         </ul>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero" id="about">
-        <div class="hero-container">
-            <div class="hero-content">
-                <span class="hero-badge">
-                    <span class="dot"></span>
-                    Open to Work
-                </span>
-                <h1>
-                    Hi, I'm
-                    <span class="name">Rajesh S</span>
-                </h1>
-                <p class="role">Backend & AI Developer</p>
-                <p class="location">
-                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
-                        <path
-                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
-                    </svg>
-                    Chennai, Tamil Nadu
-                </p>
-                <p class="hero-description">
-                    Passionate about building things — from scalable backend systems to intelligent AI-powered
-                    applications. I love turning ideas into real, working products with clean code, thoughtful
-                    architecture, and end-to-end delivery.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path
-                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                        </svg>
-                        Let's Talk
-                    </a>
-                    <a href="#projects" class="btn btn-secondary">View Projects</a>
-                </div>
-                <div class="social-links">
-                    <a href="tel:+919790934031" class="social-link" title="Phone">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-                        </svg>
-                    </a>
-                    <a href="mailto:rajeshsv.182006@gmail.com" class="social-link" title="Email">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                        </svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/rajeshs0415/" target="_blank" class="social-link"
-                        title="LinkedIn">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                        </svg>
-                    </a>
-                    <a href="https://github.com/Rajesh-2607/" target="_blank" class="social-link" title="GitHub">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="hero-card">
-                    <div class="card-header">
-                        <div class="card-avatar">
-                            <!-- ADD YOUR IMAGE HERE: change src="profile.jpg" to your actual image file name (e.g. src="my_photo.png") -->
-                            <img src="img.jpeg" alt="Rajesh S" id="userProfileImg"
-                                onerror="this.style.display='none'; document.getElementById('fallbackInitials').style.display='flex';" />
-                            <span id="fallbackInitials" style="display: none;">RS</span>
-                        </div>
-                        <div class="card-info">
-                            <h3>Rajesh S</h3>
-                            <p>Backend & AI Developer</p>
-                        </div>
-                    </div>
-                    <div class="stat-row">
-                        <div class="stat-item">
-                            <div class="stat-value">5+</div>
-                            <div class="stat-label">Months Exp</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-value">8+</div>
-                            <div class="stat-label">Projects</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-value">1</div>
-                            <div class="stat-label">Role</div>
-                        </div>
-                    </div>
-                    <div class="tech-badges">
-                        <span class="tech-badge">Python</span>
-                        <span class="tech-badge">FastAPI</span>
-                        <span class="tech-badge">Flask</span>
-                        <span class="tech-badge">AWS</span>
-                        <span class="tech-badge">Docker</span>
-                    </div>
-                </div>
-                <div class="float-element">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                    </svg>
-                    <span>Backend APIs</span>
-                </div>
-                <div class="float-element">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                        <path
-                            d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z" />
-                    </svg>
-                    <span>Cloud Deploy</span>
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- Stats Section -->
-    <section class="stats-section">
-        <div class="stats-container">
-            <div class="stat-card fade-in">
-                <div class="number" data-count="5">0</div>
-                <div class="label">Months Experience</div>
-            </div>
-            <div class="stat-card fade-in">
-                <div class="number" data-count="1">0</div>
-                <div class="label">Work Role</div>
-            </div>
-            <div class="stat-card fade-in">
-                <div class="number" data-count="8">0</div>
-                <div class="label">Projects Built</div>
-            </div>
-            <div class="stat-card fade-in">
-                <div class="number" data-count="4">0</div>
-                <div class="label">Hackathons</div>
-            </div>
-        </div>
+    <section class="wrap" id="experience" aria-labelledby="h-exp">
+      <div class="split">
+        <div class="head"><h2 id="h-exp">Experience</h2><p>Three roles since August 2025, alongside my degree.</p><div class="btns"><a class="btn" target="_blank" rel="noopener" href="resume/Rajesh_S_AI_Engineer.pdf"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>AI engineer résumé</a><a class="btn" target="_blank" rel="noopener" href="resume/Rajesh_S_Developer.pdf"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>Developer résumé</a></div></div>
+        <ol class="jobs">
+          <li><p class="when">2026</p><div class="job"><h3>Full-stack developer</h3><p>Cocreat Business OS, Chennai</p><ul class="did"><li>Designed, built and deployed the whole platform alone: database, API, web app and hosting.</li><li>Kept every business’s data separate inside the database itself, with automated tests that check it.</li><li>Made each save safe to repeat, so a weak signal never records the same sale twice.</li><li>Set up checks for style, types and tests that run on every change.</li></ul><ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>GitHub Actions</li></ul></div></li>
+          <li><p class="when">November 2025 to January 2026</p><div class="job"><h3>Backend developer intern</h3><p>Upstride, Chennai</p><ul class="did"><li>Built more than 10 REST APIs in FastAPI to support machine learning work.</li><li>Prepared data and evaluated models for production tasks.</li><li>Built React components that show the models’ results.</li><li>Set up automated testing and deployment, and documented the data pipelines and APIs.</li></ul><ul class="tags"><li>Python</li><li>FastAPI</li><li>pandas</li><li>scikit-learn</li><li>React</li><li>Docker</li></ul></div></li>
+          <li><p class="when">August to September 2025</p><div class="job"><h3>AI chatbot developer</h3><p>Loyola Institute of Business Administration, Chennai</p><ul class="did"><li>Built the retrieval behind the institute’s website chatbot, from page content to finished answer.</li><li>Deployed it on an AWS EC2 server, with a health check and safe handling when the index fails to load.</li><li>Worked in a team of three.</li></ul><ul class="tags"><li>Python</li><li>Flask</li><li>GPT-4o</li><li>FAISS</li><li>AWS EC2</li></ul></div></li>
+        </ol>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <div class="skills-container">
-            <div class="section-header">
-                <span class="section-tag">Tech Stack</span>
-                <h2 class="section-title">Skills & Technologies</h2>
-                <p class="section-subtitle">Tools I use to build scalable backend and AI-powered systems</p>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                            </svg>
-                        </div>
-                        <h3>Programming Languages</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">Python</span>
-                        <span class="skill-item">Java</span>
-                        <span class="skill-item">C</span>
-                        <span class="skill-item">SQL</span>
-                        <span class="skill-item">PL/SQL</span>
-                    </div>
-                </div>
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path
-                                    d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6z" />
-                            </svg>
-                        </div>
-                        <h3>Frameworks</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">FastAPI</span>
-                        <span class="skill-item">Flask</span>
-                        <span class="skill-item">React</span>
-                        <span class="skill-item">REST APIs</span>
-                        <span class="skill-item">YOLOv8</span>
-                        <span class="skill-item">OpenCV</span>
-                    </div>
-                </div>
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path
-                                    d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
-                            </svg>
-                        </div>
-                        <h3>Tools & Technologies</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">Docker</span>
-                        <span class="skill-item">AWS</span>
-                        <span class="skill-item">Git</span>
-                        <span class="skill-item">Postman</span>
-                        <span class="skill-item">MySQL</span>
-                        <span class="skill-item">MongoDB</span>
-                    </div>
-                </div>
-                <div class="skill-category fade-in">
-                    <div class="skill-header">
-                        <div class="skill-icon">
-                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path
-                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-                            </svg>
-                        </div>
-                        <h3>Soft Skills</h3>
-                    </div>
-                    <div class="skills-list">
-                        <span class="skill-item">Leadership</span>
-                        <span class="skill-item">Time Management</span>
-                        <span class="skill-item">Communication</span>
-                        <span class="skill-item">Growth Mindset</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="wrap" id="skills" aria-labelledby="h-skills">
+      <div class="head"><h2 id="h-skills">Skills</h2><p>Choose one to see where I’ve used it.</p></div>
+      <div class="sets">
+          <section class="set"><h3><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg>AI and data</h3><div class="pills"><button type="button" aria-pressed="false" data-in="liba">GPT-4o</button><button type="button" aria-pressed="false" data-in="resq fraud testgen notes fake">Gemini</button><button type="button" aria-pressed="false" data-in="agents">CrewAI</button><button type="button" aria-pressed="false" data-in="@langchain">LangChain</button><button type="button" aria-pressed="false" data-in="liba">FAISS</button><button type="button" aria-pressed="false" data-in="notes">pgvector</button><button type="button" aria-pressed="false" data-in="faces">PyTorch</button><button type="button" aria-pressed="false" data-in="cctv">YOLOv8</button><button type="button" aria-pressed="false" data-in="cctv">OpenCV</button><button type="button" aria-pressed="false" data-in="fraud fake">XGBoost</button><button type="button" aria-pressed="false" data-in="fraud">SHAP</button><button type="button" aria-pressed="false" data-in="fraud fake @upstride">scikit-learn</button></div></section>
+          <section class="set"><h3><svg class="i" aria-hidden="true"><use href="#i-workflow"/></svg>Backend</h3><div class="pills"><button type="button" aria-pressed="false" data-in="cocreat resq liba fraud testgen cctv notes faces agents voice fake bank">Python</button><button type="button" aria-pressed="false" data-in="cocreat resq testgen cctv notes agents voice fake @upstride">FastAPI</button><button type="button" aria-pressed="false" data-in="liba bank">Flask</button><button type="button" aria-pressed="false" data-in="order table">Node.js</button><button type="button" aria-pressed="false" data-in="cocreat resq notes">PostgreSQL</button><button type="button" aria-pressed="false" data-in="order table">SQLite</button><button type="button" aria-pressed="false" data-in="cctv">MongoDB</button><button type="button" aria-pressed="false" data-in="bank">MySQL</button><button type="button" aria-pressed="false" data-in="resq">Redis</button><button type="button" aria-pressed="false" data-in="resq">Socket.IO</button></div></section>
+          <section class="set"><h3><svg class="i" aria-hidden="true"><use href="#i-code-xml"/></svg>Web</h3><div class="pills"><button type="button" aria-pressed="false" data-in="cocreat resq testgen cctv notes fake @upstride">React</button><button type="button" aria-pressed="false" data-in="cocreat resq testgen notes">TypeScript</button><button type="button" aria-pressed="false" data-in="order table coop voice">JavaScript</button><button type="button" aria-pressed="false" data-in="cocreat resq notes cctv">Tailwind</button></div></section>
+          <section class="set"><h3><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Cloud and tools</h3><div class="pills"><button type="button" aria-pressed="false" data-in="resq @upstride">Docker</button><button type="button" aria-pressed="false" data-in="cocreat resq">GitHub Actions</button><button type="button" aria-pressed="false" data-in="liba">AWS EC2</button><button type="button" aria-pressed="false" data-in="cocreat order">Render</button><button type="button" aria-pressed="false" data-in="cocreat">Cloudflare Pages</button></div></section>
+      </div>
+      <p class="also">I also know Java, C, PL/SQL, Git and Postman.</p>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience">
-        <div class="experience-container">
-            <div class="section-header">
-                <span class="section-tag">Career</span>
-                <h2 class="section-title">Work Experience</h2>
-                <p class="section-subtitle">My journey in backend and AI development</p>
-            </div>
-            <div class="exp-timeline">
-                <div class="exp-item fade-in">
-                    <div class="exp-dot"></div>
-                    <div class="exp-card">
-                        <div class="exp-header">
-                            <span class="exp-role">Backend Developer Intern</span>
-                            <span class="exp-company">Upstride</span>
-                        </div>
-                        <p class="exp-date">Nov 2025 - Jan 2026 &nbsp;·&nbsp; Chennai, India</p>
-                        <div class="exp-tech">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>Pandas</span>
-                            <span>NumPy</span>
-                            <span>Scikit-learn</span>
-                            <span>React</span>
-                            <span>REST APIs</span>
-                            <span>Docker</span>
-                        </div>
-                        <ul class="exp-points">
-                            <li>Built and maintained production-grade REST APIs using Python and FastAPI to power
-                                backend ML workflows</li>
-                            <li>Performed data preprocessing and feature engineering for real-world ML tasks including
-                                cleaning, scaling, and transformation</li>
-                            <li>Evaluated, tuned, and optimised ML models improving accuracy and reliability for
-                                deployment</li>
-                            <li>Developed React frontend components with component-based design and GenUI integration to
-                                surface model insights</li>
-                            <li>Conducted unit testing and debugging to ensure robust, production-ready backend features
-                            </li>
-                            <li>Documented data pipelines, model workflows, and API endpoints for team maintainability
-                                and reference</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="exp-item fade-in">
-                    <div class="exp-dot"></div>
-                    <div class="exp-card">
-                        <div class="exp-header">
-                            <span class="exp-role">AI Chatbot Developer</span>
-                            <span class="exp-company">Loyola Institute of Business Administration (LIBA)</span>
-                        </div>
-                        <p class="exp-date">Aug 2025 - Sep 2025 &nbsp;·&nbsp; Chennai, India</p>
-                        <div class="exp-tech">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>GPT-4o</span>
-                            <span>FAISS</span>
-                            <span>AWS EC2</span>
-                        </div>
-                        <ul class="exp-points">
-                            <li>Architected and deployed a production RAG-based FAQ chatbot on liba.edu, reducing manual query handling by ~30% through API design and cloud deployment on AWS EC2.</li>
-                            <li>Integrated GPT-4o for NLU and FAISS vector search for context retrieval; improved chatbot response accuracy by ~20% via prompt tuning and context ranking.</li>
-                            <li>Designed microservices-style query processing pipeline with fallback handling; conducted unit testing to ensure robust, production-ready responses.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="wrap" id="education" aria-labelledby="h-edu">
+      <div class="head"><h2 id="h-edu">Education</h2></div>
+      <div class="pair">
+        <article class="card"><svg class="i tile" aria-hidden="true"><use href="#i-graduation-cap"/></svg><h3>Loyola College of Engineering and Technology</h3><p>B.Tech, Artificial Intelligence and Data Science</p><p class="when">June 2024 to May 2028, Chennai</p></article>
+        <article class="card"><svg class="i tile" aria-hidden="true"><use href="#i-school"/></svg><h3>Madras Christian College Higher Secondary School</h3><p>Classes 6 to 12, science stream</p><p class="when">Chennai</p></article>
+      </div>
+
+      <div class="head"><h2>Beyond code</h2></div>
+      <div class="beyond">
+        <article class="card"><svg class="i tile" aria-hidden="true"><use href="#i-trophy"/></svg><h3>Hackathons</h3><p>Smart India Hackathon, the Google Gemini hackathon, a 30-hour hackathon, and SRM Kattankulathur’s hackathon in the IoT track.</p></article>
+        <article class="card"><svg class="i tile" aria-hidden="true"><use href="#i-heart-handshake"/></svg><h3>NSS volunteer</h3><p>Orphanage visits, school and village outreach, and community awareness campaigns.</p></article>
+        <article class="card"><svg class="i tile" aria-hidden="true"><use href="#i-megaphone"/></svg><h3>Digital marketing</h3><p>My hobby. I make short promo videos for local shops.</p></article>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="projects-container">
-            <div class="section-header">
-                <span class="section-tag">Portfolio</span>
-                <h2 class="section-title">Projects</h2>
-                <p class="section-subtitle">Real-world applications I've built</p>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                        </svg>
-                    </div>
-                    <h3>AI Smart CCTV &amp; Hazard Detection</h3>
-                    <div class="project-tech">
-                        <span>YOLOv8</span>
-                        <span>OpenCV</span>
-                        <span>FastAPI</span>
-                        <span>React</span>
-                        <span>MongoDB</span>
-                    </div>
-                    <div class="project-description">
-                        <p>End-to-end computer vision pipeline transforming smartphones into IP network cameras with
-                            zero latency AI processing</p>
-                        <p>Real-time hazard detection using YOLOv8, storing incident metadata and triggering instant
-                            Telegram bot alerts</p>
-                        <p>Features a live React dashboard for history monitoring and concurrent stream viewing</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                        </svg>
-                    </div>
-                    <h3>Enterprise Fraud Risk Intelligence Platform</h3>
-                    <div class="project-tech">
-                        <span>XGBoost</span>
-                        <span>SHAP</span>
-                        <span>Streamlit</span>
-                        <span>Scikit-learn</span>
-                        <span>SMOTE</span>
-                        <span>Python</span>
-                    </div>
-                    <div class="project-description">
-                        <p>End-to-end fraud detection system generating a Fraud Risk Score (0–100%) with explainable AI
-                            via SHAP per-transaction narratives</p>
-                        <p>Tuned XGBoost model achieving ROC-AUC 0.973, PR-AUC 0.819 using RandomizedSearchCV and early
-                            stopping</p>
-                        <p>Built drift monitoring (PSI + KS tests) and a 5-page interactive Streamlit dashboard for
-                            analysts</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                            <path
-                                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                        </svg>
-                    </div>
-                    <h3>Face Detection &amp; Clustering System</h3>
-                    <div class="project-tech">
-                        <span>MTCNN</span>
-                        <span>PyTorch</span>
-                        <span>InceptionResnetV1</span>
-                        <span>DBSCAN</span>
-                        <span>t-SNE / UMAP</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Automated pipeline detecting faces with MTCNN and clustering them into person-specific
-                            folders using 512-dim deep embeddings</p>
-                        <p>Supports DBSCAN, Hierarchical and Chinese Whispers clustering with silhouette, NMI &amp; ARI
-                            evaluation metrics</p>
-                        <p>Generates t-SNE / UMAP visualizations and a summary dashboard for result analysis</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
-                        </svg>
-                    </div>
-                    <h3>AI Voice Assistant – HR Interview System</h3>
-                    <div class="project-tech">
-                        <span>FastAPI</span>
-                        <span>Python</span>
-                        <span>Web Speech API</span>
-                        <span>Pydantic</span>
-                        <span>Uvicorn</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Voice-based HR interview simulator with adaptive question flow across Beginner, Intermediate,
-                            and Advanced difficulty levels</p>
-                        <p>Scores answers using keyword matching, STAR method structure, response length and clarity —
-                            delivering a real-time performance report</p>
-                        <p>Backend served via FastAPI; frontend uses browser-native Web Speech API for fully hands-free
-                            interaction</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" />
-                        </svg>
-                    </div>
-                    <h3>Hybrid Fake Social Media Account Detection</h3>
-                    <div class="project-tech">
-                        <span>XGBoost</span>
-                        <span>FastAPI</span>
-                        <span>React</span>
-                        <span>Scikit-learn</span>
-                        <span>Python</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Full-stack AI system detecting fake/bot social media accounts from behavioural features with
-                            a risk score and confidence level</p>
-                        <p>XGBoost classifier trained on follower ratios, engagement rate, account age, and username
-                            patterns</p>
-                        <p>Production-ready React frontend + FastAPI backend with modular, scalable architecture</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-                        </svg>
-                    </div>
-                    <h3>AI TestGen – Test Case &amp; Automation Generator</h3>
-                    <div class="project-tech">
-                        <span>LLMs (GPT-4 / Gemini)</span>
-                        <span>FastAPI</span>
-                        <span>LangChain</span>
-                        <span>React</span>
-                        <span>Selenium / Playwright</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Generative AI system that converts BRD / SRS documents into structured test cases and
-                            executable automation scripts</p>
-                        <p>Supports Selenium, Playwright, Cypress, REST Assured in Python, Java, JS/TS with Page Object
-                            Model patterns</p>
-                        <p>Presented at TN-IMPACT @ KIT (Mar 2026) — achieved 60–80% faster test preparation vs manual
-                            methods</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
-                        </svg>
-                    </div>
-                    <h3>Bank Management System</h3>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>MySQL</span>
-                        <span>HTML/CSS</span>
-                    </div>
-                    <div class="project-description">
-                        <p>Web-based banking application with Flask backend and MySQL for secure transactional data
-                            management</p>
-                        <p>Features admin approval workflow for account creation, deposit, withdrawal, and inter-account
-                            money transfers</p>
-                        <p>Reliable handling of user data, session management and full transaction history logging</p>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                        </svg>
-                    </div>
-                    <h3>LIBA Website FAQ Chatbot</h3>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>GPT-4o API</span>
-                        <span>FAISS</span>
-                        <span>AWS EC2</span>
-                    </div>
-                    <div class="project-description">
-                        <p>AI-powered FAQ chatbot for the LIBA website automating responses to common queries using RAG
-                            architecture</p>
-                        <p>Integrated GPT-4o API for natural language understanding and FAISS for efficient vector-based
-                            FAQ retrieval</p>
-                        <p>Deployed on AWS EC2 in a team of 3 — live and accessible on the official LIBA website</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="wrap" id="contact" aria-labelledby="h-contact">
+      <div class="talk">
+        <h2 id="h-contact">Let’s build something together</h2>
+        <p>I’m open to internships, roles and project work.</p>
+        <div class="mail"><a href="mailto:rajeshsv.182006@gmail.com">rajeshsv.182006@gmail.com</a><button type="button" class="btn" id="copy"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+        <ul>
+          <li><a href="tel:+919790934031"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>+91 97909 34031</a></li>
+          <li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/rajeshs0415/"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+          <li><a target="_blank" rel="noopener" href="https://github.com/Rajesh-2607"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+          <li><a target="_blank" rel="noopener" href="resume/Rajesh_S_AI_Engineer.pdf"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>AI engineer résumé</a></li>
+          <li><a target="_blank" rel="noopener" href="resume/Rajesh_S_Developer.pdf"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>Developer résumé</a></li>
+        </ul>
+      </div>
     </section>
+  </main>
 
-    <!-- Education Section -->
-    <section id="education">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Academics</span>
-                <h2 class="section-title">Education</h2>
-                <p class="section-subtitle">My academic background</p>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:25px; max-width:700px; margin:0 auto;">
-                <div class="education-card fade-in">
-                    <div class="education-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path d="M12 14l9-5-9-5-9 5 9 5z" />
-                            <path
-                                d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-                        </svg>
-                    </div>
-                    <h3>Loyola College of Engineering and Technology</h3>
-                    <p class="degree">B.Tech – Artificial Intelligence and Data Science</p>
-                    <p class="duration">Jun 2024 – May 2028 &nbsp;·&nbsp; Chennai, India</p>
-                </div>
-                <div class="education-card fade-in">
-                    <div class="education-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                        </svg>
-                    </div>
-                    <h3>Madras Christian College Higher Secondary School</h3>
-                    <p class="degree">Class 6 – 12 &nbsp;·&nbsp; Science Stream</p>
-                    <p class="duration">Chennai, Tamil Nadu</p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <footer><p>Crafted by <b>Rajesh S</b></p></footer>
 
-    <!-- Extracurricular Section -->
-    <section id="honours">
-        <div class="honours-container">
-            <div class="section-header">
-                <span class="section-tag">Beyond Code</span>
-                <h2 class="section-title">Extracurricular</h2>
-                <p class="section-subtitle">Activities and achievements beyond academics</p>
-            </div>
-            <div class="honours-grid">
-                <div class="honour-card fade-in">
-                    <div class="honour-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                        </svg>
-                    </div>
-                    <div class="honour-content">
-                        <h4>Hackathon Enthusiast</h4>
-                        <p>Actively participated in multiple hackathons including Google Gemini Hackathon, 30Hrs
-                            Hackathon, Smart India Hackathon, and SRM Kattankulathur Hackathon (IoT domain).</p>
-                    </div>
-                </div>
-                <div class="honour-card fade-in">
-                    <div class="honour-icon">
-                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path
-                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-                        </svg>
-                    </div>
-                    <div class="honour-content">
-                        <h4>NSS Volunteer</h4>
-                        <p>Participated in orphanage visits, village and school outreach, and community awareness
-                            campaigns</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <nav class="dock" aria-label="Sections"><a href="#projects"><svg class="i" aria-hidden="true"><use href="#i-layout-grid"/></svg><span>Projects</span></a><a href="#experience"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg><span>Experience</span></a><a href="#skills"><svg class="i" aria-hidden="true"><use href="#i-code-xml"/></svg><span>Skills</span></a><a href="#contact"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Contact</span></a></nav>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="contact-container">
-            <div class="section-header">
-                <span class="section-tag">Connect</span>
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's build something amazing together</p>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-card fade-in">
-                    <a href="tel:+919790934031">
-                        <div class="contact-icon">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-                            </svg>
-                        </div>
-                        <h4>Phone</h4>
-                        <p>+91 9790934031</p>
-                    </a>
-                </div>
-                <div class="contact-card fade-in">
-                    <a href="mailto:rajeshsv.182006@gmail.com">
-                        <div class="contact-icon">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                            </svg>
-                        </div>
-                        <h4>Email</h4>
-                        <p>rajeshsv.182006@gmail.com</p>
-                    </a>
-                </div>
-                <div class="contact-card fade-in">
-                    <a href="https://www.linkedin.com/in/rajeshs0415/" target="_blank">
-                        <div class="contact-icon">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                            </svg>
-                        </div>
-                        <h4>LinkedIn</h4>
-                        <p>Connect with me</p>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>Crafted by <span class="brand">Rajesh S</span></p>
-    </footer>
-
-    <!-- Scroll to Top -->
-    <div class="scroll-top" id="scrollTop">
-        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M5 10l7-7m0 0l7 7m-7-7v18" />
-        </svg>
+  <dialog class="sheet cocreat" id="s-cocreat" aria-labelledby="s-cocreat-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-receipt-indian-rupee"/></svg>
+        <h2 id="s-cocreat-t">Cocreat Business OS</h2>
+        <p>Billing, stock and accounts for wholesale traders in Chennai’s markets, in Tamil and English.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://cocreat.onrender.com"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Live app</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Coceat_App"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Wholesalers at Koyambedu and Madhavaram sell fast, often on credit and on patchy mobile data. They need bills, stock, crates and balances to agree, on the phone they already carry and in the language they work in.</p>
+        <ol class="way" aria-label="How a request travels"><li><svg class="i" aria-hidden="true"><use href="#i-smartphone"/></svg><b>Trader’s phone</b><span>Tamil or English</span></li><li><svg class="i" aria-hidden="true"><use href="#i-key-round"/></svg><b>Unique key</b><span>One for every save</span></li><li><svg class="i" aria-hidden="true"><use href="#i-server"/></svg><b>FastAPI</b><span>Checks who is asking</span></li><li><svg class="i" aria-hidden="true"><use href="#i-database"/></svg><b>PostgreSQL</b><span>Saves it all together</span></li><li><svg class="i" aria-hidden="true"><use href="#i-printer"/></svg><b>GST bill</b><span>A4 or thermal</span></li></ol><div class="strip phone" tabindex="0" role="group" aria-label="Screens"><figure><img src="shots/cocreat-1.webp" width="824" height="1784" alt="Cocreat home screen in Tamil, showing today’s sales, stock and balances" loading="lazy" decoding="async"><figcaption>See the whole day</figcaption></figure><figure><img src="shots/cocreat-2.webp" width="824" height="1784" alt="A bill being made, with items, GST and the total" loading="lazy" decoding="async"><figcaption>Make a bill in a few taps</figcaption></figure><figure><img src="shots/cocreat-3.webp" width="824" height="1784" alt="The finished bill with its number and payment" loading="lazy" decoding="async"><figcaption>Save everything together</figcaption></figure></div>
+        <div class="cells"><div><h4>Each business sees only its own data</h4><p>PostgreSQL itself keeps businesses apart with row-level security, and automated tests check it.</p></div><div><h4>A lost signal never doubles a sale</h4><p>Every save carries a unique key. If the phone tries again, the server recognises it and records the sale once.</p></div><div><h4>Everything agrees</h4><p>Bill, stock and ledger are saved in one database transaction: all of it, or none of it.</p></div><div><h4>History can’t be quietly changed</h4><p>Ledgers only ever grow. A mistake is fixed with a reversing entry, the way an accountant would do it.</p></div><div><h4>No rounding errors</h4><p>Money is stored in whole paise and weight in whole grams.</p></div><div><h4>Bills people can use</h4><p>GST bills print on A4 or an 80 mm thermal printer, in English and Tamil.</p></div></div>
+        <dl class="facts"><div><dt>My role</dt><dd>Sole developer, 2026</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, PostgreSQL, React, TypeScript</dd></div><div><dt>Where it stands</dt><dd>Version 1 is built and deployed. An accountant’s review of the GST rules, live SMS and load testing come next, before traders use it for real business. The screens show demo data, and the live app needs a login.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-bank" data-open="bank"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Bank management system</span></a><a href="#s-resq" data-open="resq"><span>resQ Siren</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
     </div>
+  </dialog>
+  <dialog class="sheet resq" id="s-resq" aria-labelledby="s-resq-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-siren"/></svg>
+        <h2 id="s-resq-t">resQ Siren</h2>
+        <p>One request finds the nearest ambulance, the nearest hospital and the fastest road between them.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/ResQSiren"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">In an emergency, a caller has to explain where they are, someone has to find a free ambulance, and nobody knows whether the hospital can take the patient until they arrive. Each step costs minutes.</p>
+        <ol class="way" aria-label="How a request travels"><li><svg class="i" aria-hidden="true"><use href="#i-map-pin"/></svg><b>Caller</b><span>Shares a location</span></li><li><svg class="i" aria-hidden="true"><use href="#i-server"/></svg><b>Dispatch</b><span>Picks ambulance and hospital</span></li><li><svg class="i" aria-hidden="true"><use href="#i-route"/></svg><b>Fastest road</b><span>From Mapbox or OSRM</span></li><li><svg class="i" aria-hidden="true"><use href="#i-radio-tower"/></svg><b>Live position</b><span>Redis and Socket.IO</span></li><li><svg class="i" aria-hidden="true"><use href="#i-hospital"/></svg><b>Hospital</b><span>Accepts, or the next is chosen</span></li></ol><div class="strip phone" tabindex="0" role="group" aria-label="Screens"><figure><img src="shots/resq-1.webp" width="824" height="1784" alt="resQ Siren asking what is happening, with three levels of urgency" loading="lazy" decoding="async"><figcaption>Say what’s wrong</figcaption></figure><figure><img src="shots/resq-2.webp" width="824" height="1784" alt="A map of Chennai with the route to the chosen hospital" loading="lazy" decoding="async"><figcaption>Get the nearest help</figcaption></figure><figure><img src="shots/resq-3.webp" width="824" height="1784" alt="The ambulance moving along the route, with the hospital confirmed" loading="lazy" decoding="async"><figcaption>Follow it live</figcaption></figure></div>
+        <div class="cells"><div><h4>It chooses for you</h4><p>The nearest free ambulance and the nearest hospital taking emergencies are picked automatically.</p></div><div><h4>If a hospital says no, it moves on</h4><p>The next nearest is chosen, and the caller’s screen updates by itself.</p></div><div><h4>Live, without refreshing</h4><p>Redis keeps each ambulance’s latest position for 30 seconds, and Socket.IO sends every change to the screen.</p></div><div><h4>Signed dispatches</h4><p>Each one carries an HMAC signature, so a traffic junction can check that a priority request is real.</p></div><div><h4>The most serious case goes first</h4><p>When two ambulances reach the same junction, priority follows severity.</p></div><div><h4>The hospital is told what to expect</h4><p>Gemini writes a patient summary for the hospital, with a fixed template as backup.</p></div></div>
+        <dl class="facts"><div><dt>My role</dt><dd>Dispatch backend, in a team. Smart India Hackathon 2026, problem statement 25132</dd></div><div><dt>Built with</dt><dd>FastAPI, PostgreSQL, Redis, Socket.IO, React</dd></div><div><dt>Where it stands</dt><dd>A working hackathon prototype that runs with Docker. It isn’t connected to real ambulance services or traffic signals, and the hospital shown is made up.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-cocreat" data-open="cocreat"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Cocreat</span></a><a href="#s-liba" data-open="liba"><span>LIBA chatbot</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet liba" id="s-liba" aria-labelledby="s-liba-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-bot-message-square"/></svg>
+        <h2 id="s-liba-t">LIBA chatbot</h2>
+        <p>A chatbot that answers visitors to a business school’s website, using the school’s own pages.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://liba.edu"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Visit liba.edu</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/LIBA_WEBSITE_CHATBOT"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Visitors keep asking the same questions about courses, admissions and campus life. The answers exist, but they are spread over many pages, so staff end up replying by hand.</p>
+        <ol class="way" aria-label="How a request travels"><li><svg class="i" aria-hidden="true"><use href="#i-message-circle"/></svg><b>Question</b><span>In the visitor’s words</span></li><li><svg class="i" aria-hidden="true"><use href="#i-binary"/></svg><b>Turned to numbers</b><span>With an open model</span></li><li><svg class="i" aria-hidden="true"><use href="#i-file-search"/></svg><b>FAISS search</b><span>Ten closest passages</span></li><li><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg><b>GPT-4o</b><span>Writes from them</span></li><li><svg class="i" aria-hidden="true"><use href="#i-message-circle-check"/></svg><b>Answer</b><span>Shown in the chat</span></li></ol><div class="strip chat" tabindex="0" role="group" aria-label="Screens"><figure><img src="shots/liba-1.webp" width="900" height="1000" alt="LIBA chat window with the question: When was LIBA founded?" loading="lazy" decoding="async"><figcaption>Ask in your own words</figcaption></figure><figure><img src="shots/liba-2.webp" width="900" height="1000" alt="The chatbot’s answer about when LIBA was founded" loading="lazy" decoding="async"><figcaption>Find the right passages</figcaption></figure><figure><img src="shots/liba-3.webp" width="900" height="1000" alt="A second question about the PGDM and its answer" loading="lazy" decoding="async"><figcaption>Answer from those pages</figcaption></figure></div>
+        <div class="cells"><div><h4>Answers come from real pages</h4><p>Every question goes to the model with the ten closest passages from the school’s own website.</p></div><div><h4>It searches by meaning</h4><p>Pages are split into passages and stored as vectors, so a question doesn’t need the exact words.</p></div><div><h4>Nothing is cut in half</h4><p>Passages overlap, so an answer that crosses a boundary survives.</p></div><div><h4>No extra database to run</h4><p>A compact open model and a FAISS index do the search on the same server.</p></div><div><h4>One simple connection</h4><p>The chat window talks to the service through a single endpoint.</p></div><div><h4>Deployed with a health check</h4><p>It was set up on an AWS EC2 server, with a health check for monitoring.</p></div></div>
+        <dl class="facts"><div><dt>My role</dt><dd>Retrieval pipeline and deployment, in a team of three. August to September 2025</dd></div><div><dt>Built with</dt><dd>GPT-4o, FAISS, Sentence-Transformers, Flask, AWS EC2</dd></div><div><dt>Where it stands</dt><dd>Built and deployed for the institute’s website during a two-month engagement. The conversation shown is an example.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-resq" data-open="resq"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>resQ Siren</span></a><a href="#s-order" data-open="order"><span>Scan &amp; Order</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet order" id="s-order" aria-labelledby="s-order-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-qr-code"/></svg>
+        <h2 id="s-order-t">Scan &amp; Order</h2>
+        <p>Cinema snacks ordered from the seat and collected at the counter, with no interval queue.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://scan-and-order-demo.onrender.com/"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Try the demo</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/OrderBooking"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">A cinema interval is short, and most of it is spent in the snack queue. People miss the start of the second half, and the counter loses everyone who gives up.</p>
+        <ol class="way" aria-label="How a request travels"><li><svg class="i" aria-hidden="true"><use href="#i-qr-code"/></svg><b>Scan</b><span>The menu opens</span></li><li><svg class="i" aria-hidden="true"><use href="#i-credit-card"/></svg><b>Pay</b><span>UPI through Razorpay</span></li><li><svg class="i" aria-hidden="true"><use href="#i-shield-check"/></svg><b>Confirm</b><span>Checked by the server</span></li><li><svg class="i" aria-hidden="true"><use href="#i-chef-hat"/></svg><b>Kitchen</b><span>One total per item</span></li><li><svg class="i" aria-hidden="true"><use href="#i-ticket-check"/></svg><b>Counter</b><span>A code turns green</span></li></ol><div class="strip phone" tabindex="0" role="group" aria-label="Screens"><figure><img src="shots/order-1.webp" width="824" height="1784" alt="Snack menu with popcorn and a Pepsi added" loading="lazy" decoding="async"><figcaption>Scan and choose</figcaption></figure><figure><img src="shots/order-2.webp" width="824" height="1784" alt="The cart with a total of 230 rupees and a pay button" loading="lazy" decoding="async"><figcaption>Pay from the seat</figcaption></figure><figure><img src="shots/order-3.webp" width="824" height="1784" alt="Order code 025, marked ready to collect" loading="lazy" decoding="async"><figcaption>Collect with a code</figcaption></figure></div>
+        <div class="cells"><div><h4>No fake orders</h4><p>The kitchen sees an order only after the payment is confirmed.</p></div><div><h4>Prices can’t be tampered with</h4><p>The server reads every price from its own database and ignores anything the phone sends.</p></div><div><h4>Paid once, counted once</h4><p>Razorpay confirms through the browser and a webhook. Receiving both is harmless.</p></div><div><h4>One list for the kitchen</h4><p>Items are totalled across orders, so staff see 13 caramel popcorns, not a pile of tickets.</p></div><div><h4>A board for the counter</h4><p>Codes that are ready appear in large numbers. Staff tap one when it is handed over.</p></div><div><h4>Private by default</h4><p>Order links use random IDs, and phone numbers are masked on staff screens.</p></div></div>
+        <dl class="facts"><div><dt>My role</dt><dd>Sole developer, 2026</dd></div><div><dt>Built with</dt><dd>Node.js, SQLite, Razorpay, HTML, CSS and JavaScript</dd></div><div><dt>Where it stands</dt><dd>A working pilot with a public demo. The demo uses simulated payments and can take a minute to wake up.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-liba" data-open="liba"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>LIBA chatbot</span></a><a href="#s-fraud" data-open="fraud"><span>Fraud Risk Intelligence Platform</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-fraud" aria-labelledby="s-fraud-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-shield-alert"/></svg>
+        <h2 id="s-fraud-t">Fraud Risk Intelligence Platform</h2>
+        <p>Scores a card payment from 0 to 100% and explains the reason.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Fraud_Detection_System"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Most fraud models only say yes or no. An analyst can’t see why, and nobody notices when the model slowly goes out of date. This one gives a score, a reason and a warning.</p>
+        
+        <div class="cells"><div><h4>A score, not a verdict</h4><p>Under 30% a payment is allowed, from 30% a person reviews it, and from 70% it is blocked. The limits can be changed.</p></div><div><h4>Reasons in plain words</h4><p>SHAP shows which details pushed the score up or down, and Gemini turns them into a short explanation.</p></div><div><h4>Trained for rare cases</h4><p>Fraud is a tiny share of payments, so the training data is rebalanced with SMOTE and the model is tuned for precision and recall.</p></div><div><h4>It checks itself</h4><p>Two statistical tests compare new payments with the training data and say when the model needs retraining.</p></div></div>
+        <dl class="facts"><div><dt>Results</dt><dd>ROC-AUC 0.973 and PR-AUC 0.819, with 91.1% precision and 75.8% recall</dd></div><div><dt>Built with</dt><dd>Python, XGBoost, SHAP, scikit-learn, Gemini, Streamlit</dd></div><div><dt>Where it stands</dt><dd>A working project with a five-page dashboard, trained on a card-payment dataset.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-order" data-open="order"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Scan &amp; Order</span></a><a href="#s-testgen" data-open="testgen"><span>AI TestGen</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-testgen" aria-labelledby="s-testgen-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-list-checks"/></svg>
+        <h2 id="s-testgen-t">AI TestGen</h2>
+        <p>Reads a requirements document, then drafts the test cases and scripts.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/AI_TestGen"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Testers read long requirement documents and write test cases by hand. Edge cases get missed, and the work starts again when a requirement changes. AI TestGen writes the first draft, and a person reviews it.</p>
+        
+        <div class="cells"><div><h4>Requirements first</h4><p>Gemini reads the document and lists each requirement with its own ID.</p></div><div><h4>Three kinds of test</h4><p>Every requirement gets positive, negative and boundary cases.</p></div><div><h4>Nothing floats free</h4><p>Each test case points back to its requirement, so gaps are easy to spot.</p></div><div><h4>Scripts to start from</h4><p>It writes scripts for Selenium, Playwright, Cypress, REST Assured or Appium, packed in one ZIP file.</p></div></div>
+        <dl class="facts"><div><dt>Shown at</dt><dd>TN-IMPACT @ KIT, March 2026</dd></div><div><dt>Built with</dt><dd>Gemini, FastAPI, React, TypeScript</dd></div><div><dt>Where it stands</dt><dd>A working prototype from the event.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-fraud" data-open="fraud"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Fraud Risk Intelligence Platform</span></a><a href="#s-cctv" data-open="cctv"><span>Smart CCTV and PPE detection</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-cctv" aria-labelledby="s-cctv-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-cctv"/></svg>
+        <h2 id="s-cctv-t">Smart CCTV and PPE detection</h2>
+        <p>Turns an ordinary phone into a camera that spots missing safety gear.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Industry_Worker_Safety"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Work sites have cameras, but nobody can watch them all day. This one watches for a basic risk: a worker without a hardhat, mask or safety vest.</p>
+        
+        <div class="cells"><div><h4>A phone is the camera</h4><p>It streams over Wi-Fi, so there is no special hardware to buy.</p></div><div><h4>A model trained for the job</h4><p>A custom YOLOv8 model looks for missing hardhats, masks and vests in the live video.</p></div><div><h4>It tells someone</h4><p>Each incident is saved with a picture and sent out on Telegram and WhatsApp.</p></div><div><h4>Light on storage</h4><p>Pictures stay on disk. The database keeps only the time, the hazard and where the picture is.</p></div></div>
+        <dl class="facts"><div><dt>Built with</dt><dd>YOLOv8, OpenCV, FastAPI, MongoDB, React</dd></div><div><dt>Where it stands</dt><dd>A working prototype with a live dashboard and an incident history.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-testgen" data-open="testgen"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>AI TestGen</span></a><a href="#s-table" data-open="table"><span>Table Scan &amp; Order</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-table" aria-labelledby="s-table-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-utensils"/></svg>
+        <h2 id="s-table-t">Table Scan &amp; Order</h2>
+        <p>Guests order from a QR code on the table and pay at the counter.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Restaurant_Ordering"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">This is the restaurant version of Scan &amp; Order. There is no app to install and nothing to pay in advance, so it has to be careful about mistakes and pranks.</p>
+        
+        <div class="cells"><div><h4>The counter says yes first</h4><p>The kitchen sees an order only after the counter accepts it.</p></div><div><h4>One table, one bill</h4><p>Every round a table orders joins the same bill until it is paid.</p></div><div><h4>Codes that can be replaced</h4><p>Each table’s QR code holds a random token. If one is copied, a new one replaces it and the old one stops working.</p></div><div><h4>A daily report for the owner</h4><p>Sales, top items, rush hours and kitchen speed, with days counted in Indian time.</p></div></div>
+        <dl class="facts"><div><dt>My role</dt><dd>Sole developer, December 2026</dd></div><div><dt>Built with</dt><dd>Node.js, SQLite, JavaScript</dd></div><div><dt>Where it stands</dt><dd>The first version is finished, with 84 automated tests.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-cctv" data-open="cctv"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Smart CCTV and PPE detection</span></a><a href="#s-notes" data-open="notes"><span>Notes App with RAG</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-notes" aria-labelledby="s-notes-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-notebook-pen"/></svg>
+        <h2 id="s-notes-t">Notes App with RAG</h2>
+        <p>Ask a question and get an answer from your own notes.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Notes_App"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Notes are easy to write and hard to find again. Here you ask in normal words. If your notes don’t cover it, the app says so instead of guessing.</p>
+        
+        <div class="cells"><div><h4>It names its sources</h4><p>Every answer lists the notes it came from.</p></div><div><h4>Only your notes</h4><p>The search is limited to the person who is signed in.</p></div><div><h4>Always up to date</h4><p>A note is indexed again whenever it changes.</p></div><div><h4>Written by hand</h4><p>I built each retrieval step without a framework, to learn how it works: split, embed, search, answer.</p></div></div>
+        <dl class="facts"><div><dt>Built with</dt><dd>FastAPI, Supabase, pgvector, Gemini, React, TypeScript</dd></div><div><dt>Where it stands</dt><dd>A working project I built to learn RAG from the inside.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-table" data-open="table"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Table Scan &amp; Order</span></a><a href="#s-faces" data-open="faces"><span>Face detection and clustering</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-faces" aria-labelledby="s-faces-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-scan-face"/></svg>
+        <h2 id="s-faces-t">Face detection and clustering</h2>
+        <p>Sorts a folder of photos by person, without being told who anyone is.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Face-Detectionand_Clustering"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">A shared folder can hold thousands of photos and no names. This pipeline finds the faces and puts the ones that belong together in the same folder.</p>
+        
+        <div class="cells"><div><h4>Find</h4><p>MTCNN finds every face in every photo and straightens it.</p></div><div><h4>Describe</h4><p>A neural network turns each face into 512 numbers. Similar faces get similar numbers.</p></div><div><h4>Group</h4><p>Three methods can be compared: DBSCAN, hierarchical clustering and Chinese Whispers.</p></div><div><h4>Check</h4><p>Quality scores and two kinds of map (t-SNE and UMAP) show how cleanly the groups separate.</p></div></div>
+        <dl class="facts"><div><dt>Built with</dt><dd>PyTorch, MTCNN, InceptionResnetV1</dd></div><div><dt>Where it stands</dt><dd>A complete pipeline, from a folder of photos to one folder per person.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-notes" data-open="notes"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Notes App with RAG</span></a><a href="#s-agents" data-open="agents"><span>Multi-agent transaction checks</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-agents" aria-labelledby="s-agents-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-network"/></svg>
+        <h2 id="s-agents-t">Multi-agent transaction checks</h2>
+        <p>Three AI agents review bank transactions and report what looks wrong.</p>
+        
+      </header>
+      <div class="body">
+        <p class="why">Checking a bank statement is several jobs at once. Here each agent has one of them, and together they turn a list of transactions into a report.</p>
+        
+        <div class="cells"><div><h4>The parser</h4><p>Reads the transactions, works out the averages and checks that each balance adds up.</p></div><div><h4>The fraud agent</h4><p>Looks for duplicate payments, runs of cash withdrawals and large round amounts.</p></div><div><h4>The analyst</h4><p>Flags payments far above the usual amount and writes the final report.</p></div><div><h4>You can watch it work</h4><p>Each run has its own status, and the agents’ logs appear on screen as they go.</p></div></div>
+        <dl class="facts"><div><dt>Built with</dt><dd>CrewAI, FastAPI, Pydantic, Python</dd></div><div><dt>Where it stands</dt><dd>A working project from 2026.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-faces" data-open="faces"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Face detection and clustering</span></a><a href="#s-voice" data-open="voice"><span>AI voice interview practice</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-voice" aria-labelledby="s-voice-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-mic"/></svg>
+        <h2 id="s-voice-t">AI voice interview practice</h2>
+        <p>Practise an HR interview out loud and get a score for every answer.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Virtual_HR"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Reading about interviews isn’t the same as speaking in one. This app asks the questions aloud, listens to the answers and says what to improve.</p>
+        
+        <div class="cells"><div><h4>It talks and listens</h4><p>The browser’s own speech tools read the questions and write down the answers, so it works hands-free.</p></div><div><h4>Thirty questions, three levels</h4><p>Behaviour, situations, technical topics, problem solving and general HR, from beginner to advanced.</p></div><div><h4>Scoring you can understand</h4><p>Keywords count for 30%, structure and clarity for 25% each, and length for 20%. Structure looks for situation, task, action and result.</p></div><div><h4>A report at the end</h4><p>It gives an overall grade, strengths and what to practise next.</p></div></div>
+        <dl class="facts"><div><dt>Built with</dt><dd>Python, FastAPI, Pydantic, JavaScript</dd></div><div><dt>Where it stands</dt><dd>A working project from February 2026.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-agents" data-open="agents"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Multi-agent transaction checks</span></a><a href="#s-fake" data-open="fake"><span>Fake account detection</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-fake" aria-labelledby="s-fake-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-user-search"/></svg>
+        <h2 id="s-fake-t">Fake account detection</h2>
+        <p>Estimates whether a social media account is real, and says what looks odd.</p>
+        <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://github.com/Rajesh-2607/Instagram_Fake_Account_Detection"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>See the code</a></div>
+      </header>
+      <div class="body">
+        <p class="why">Fake accounts are used for scams, impersonation and false popularity. They often give themselves away in small details that are easy to miss one at a time.</p>
+        
+        <div class="cells"><div><h4>It reads the signs</h4><p>Profile picture, digits in the username, bio, posts, and followers compared with following.</p></div><div><h4>A score with a confidence level</h4><p>An XGBoost model gives a risk score, and the app says how confident it is.</p></div><div><h4>It explains itself</h4><p>The result lists what counted against the account, such as an empty bio or a strange follower ratio.</p></div><div><h4>It reads the words too</h4><p>Suspicious phrases in the bio are flagged, and Gemini adds a short summary.</p></div></div>
+        <dl class="facts"><div><dt>Built with</dt><dd>XGBoost, scikit-learn, FastAPI, React, Gemini</dd></div><div><dt>Where it stands</dt><dd>A working project from 2026.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-voice" data-open="voice"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>AI voice interview practice</span></a><a href="#s-coop" data-open="coop"><span>Co-operative bank website</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-coop" aria-labelledby="s-coop-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-languages"/></svg>
+        <h2 id="s-coop-t">Co-operative bank website</h2>
+        <p>A public website for a co-operative bank, in English and Tamil.</p>
+        
+      </header>
+      <div class="body">
+        <p class="why">A bank’s customers should be able to read about their money in their own language, on a site that is hard to misuse.</p>
+        
+        <div class="cells"><div><h4>Two languages, every page</h4><p>One switch changes the whole site between English and Tamil, and it remembers the choice.</p></div><div><h4>Locked-down pages</h4><p>A strict security policy stops the browser from running any script that isn’t the site’s own.</p></div><div><h4>Safer forms</h4><p>Names and phone numbers no longer end up in the page address, where they could be logged.</p></div><div><h4>612 KB lighter</h4><p>Eight script files that no page used were removed.</p></div></div>
+        <dl class="facts"><div><dt>My role</dt><dd>Language switch, security and fixes, with a teammate. December 2026</dd></div><div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div><div><dt>Where it stands</dt><dd>Being prepared for launch.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-fake" data-open="fake"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Fake account detection</span></a><a href="#s-bank" data-open="bank"><span>Bank management system</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="sheet plain" id="s-bank" aria-labelledby="s-bank-t">
+    <div class="page">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <header>
+        <svg class="i tile" aria-hidden="true"><use href="#i-landmark"/></svg>
+        <h2 id="s-bank-t">Bank management system</h2>
+        <p>Deposits, withdrawals and transfers, with an admin who approves new accounts.</p>
+        
+      </header>
+      <div class="body">
+        <p class="why">An early project where I learned how money should move in software: nothing half-finished, and a record of everything.</p>
+        
+        <div class="cells"><div><h4>New accounts need approval</h4><p>A customer asks, an admin approves, and only then can money go in.</p></div><div><h4>Both sides or neither</h4><p>A transfer updates the two balances and both records in one step.</p></div><div><h4>A minimum balance</h4><p>A withdrawal or transfer that would leave less than 500 rupees is refused.</p></div><div><h4>A full history</h4><p>Every deposit, withdrawal and transfer is listed for the customer.</p></div></div>
+        <dl class="facts"><div><dt>Built with</dt><dd>Python, Flask, MySQL</dd></div><div><dt>Where it stands</dt><dd>A finished learning project from 2025.</dd></div></dl>
+        <nav aria-label="Other projects"><a href="#s-coop" data-open="coop"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Co-operative bank website</span></a><a href="#s-cocreat" data-open="cocreat"><span>Cocreat</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></nav>
+      </div>
+    </div>
+  </dialog>
 
-    <script src="main.js"></script>
+  <script>window.PROJECTS = {"cocreat": "Cocreat", "resq": "resQ Siren", "liba": "LIBA chatbot", "order": "Scan & Order", "fraud": "Fraud Risk Intelligence Platform", "testgen": "AI TestGen", "cctv": "Smart CCTV and PPE detection", "table": "Table Scan & Order", "notes": "Notes App with RAG", "faces": "Face detection and clustering", "agents": "Multi-agent transaction checks", "voice": "AI voice interview practice", "fake": "Fake account detection", "coop": "Co-operative bank website", "bank": "Bank management system"}</script>
+  <script src="page.js" defer></script>
 </body>
-
 </html>
