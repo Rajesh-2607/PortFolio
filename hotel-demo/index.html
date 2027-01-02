@@ -101,7 +101,7 @@ h1{font-size:clamp(40px,5.4vw,66px);max-width:11em}
 #stage .pin::after{content:"";position:absolute;left:50%;bottom:-7px;width:14px;height:14px;background:inherit;transform:translateX(-50%) rotate(45deg);border-radius:2px}
 #stage .pin[aria-pressed=true]{background:var(--pink);color:#fff}
 #stage.near .pin[aria-pressed=false]{display:none}#whole{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);min-height:46px;padding:4px 20px;border:0;border-radius:6px;background:var(--leaf);color:#fff;font:600 16px Catamaran,"Noto Sans Tamil",sans-serif;cursor:pointer}#whole[hidden]{display:none}
-#wait{position:absolute;inset:0;display:grid;place-items:center;font-weight:600}
+#wait{position:absolute;inset:0;display:grid;place-items:center;font-weight:600}#wait img{width:100%;height:100%;object-fit:contain}
 </style>
 <section class="band" id="tour"><div class="in">
   <div class="top"><h2>Turn the farm around</h2><p>Drag to look from any side. Tap a name to fly to that room.</p></div>
@@ -319,7 +319,8 @@ if(!still)document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'
 <script>
 { // The farm in 3D
 const stage=document.getElementById('stage'),wait=document.getElementById('wait'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const fail=()=>{wait.textContent='The 3D view cannot open on this device. The room photos are just above.'};
+const fail=()=>{stage.querySelectorAll('canvas,.pin,#whole').forEach(e=>e.remove());stage.style.cursor='default';stage.removeAttribute('tabindex');stage.setAttribute('aria-label','Picture of the farm');
+ if(!wait.isConnected)stage.append(wait);wait.innerHTML='<img src="img/farm.webp" alt="The farm seen from above: cottages, a hut on stilts, a pond and tea rows" width="1200" height="697">';const p=document.querySelector('#tour .top p');p.textContent=document.documentElement.lang==='ta'?'மேலிருந்து தோட்டத்தின் காட்சி.':'The cottages, the hut and the dining hall, seen from above.'};
 const build=()=>{
  const T=THREE,R=new T.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.outputEncoding=T.sRGBEncoding;
  const S=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,200);
